@@ -134,6 +134,28 @@
     "store_id": "5b20cfecf8"
   },
   {
+    "id": "c91a67983684",
+    "date": "2026-11-23",
+    "time": "21:29",
+    "store": "ジアス南大沢",
+    "machine": "eリコリス・リコイル",
+    "machine_type": "pachinko",
+    "slot_number": "440",
+    "text": "440番台 ✨eリコリス・リコイル✨ 🎉コンプリート達成🎉 おめでとうございます😆 #ジアス南大沢 #コンプリート",
+    "x_url": "https://x.com/ZIATH_m/status/2124842771945304138",
+    "store_handle": "ziath_m",
+    "store_x_url": "https://x.com/ZIATH_m",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-11-28T22:06:17Z",
+    "images": [
+      "https://pbs.twimg.com/media/HXz1GzFbUAAFERE?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HXz1GzFbUAAFERE?format=jpg&name=large",
+    "machine_id": "9ac47d6a-d02f-48fc-82d0-993a00c03f35",
+    "store_id": "7ce79e031d"
+  },
+  {
     "id": "c993c04e2a2a",
     "date": "2026-11-23",
     "time": "21:10",
@@ -550,29 +572,5 @@
     "source_account_type": "unknown",
     "collected_at": "2026-11-25T16:30:02Z",
     "machine_id": "11111111-1111-1111-1111-000000000028"
-  },
-  {
-    "id": "37642bd497fc",
-    "date": "2026-11-23",
-    "time": "00:10",
-    "store": "パーラースーパーセブン新中野店",
-    "machine": "Lパチスロ からくりサーカス2",
-    "machine_type": "slot",
-    "slot_number": "",
-    "text": "11月22日『日曜日』  ラグナドール606番台㊗️コンプリート ヴァルヴレイヴ2㊗️コンプリート 10000枚over⇩ ゴジエヴァ2 ラグナドール 戦国乙女5 東京喰種 からくりサーカス2 ワールドダイスター 聖闘士星矢1018番台・1017番台 となりました‼️ 明日はゲンキーさん来店❗️ 皆様のご来店お待ちしております❗️",
-    "x_url": "https://x.com/project_s7/status/2124520986733404166",
-    "store_handle": "project_s7",
-    "store_x_url": "https://x.com/project_s7",
-    "manager_x_url": "",
-    "source_account_type": "store_official",
-    "collected_at": "2026-11-28T22:37:36Z",
-    "images": [
-      "https://pbs.twimg.com/media/HXvQi-6bAAAPp1F?format=jpg&name=large",
-      "https://pbs.twimg.com/media/HXvQi-8b0AEuSJe?format=jpg&name=large",
-      "https://pbs.twimg.com/media/HXvQjAUbwAAqb2v?format=jpg&name=large"
-    ],
-    "image_url": "https://pbs.twimg.com/media/HXvQi-6bAAAPp1F?format=jpg&name=large",
-    "machine_id": "50a8867c-f0f0-4e60-9274-06d1435ebf1a",
-    "store_id": "e840315d14"
   }
 ]
