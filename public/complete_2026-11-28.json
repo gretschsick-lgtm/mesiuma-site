@@ -1,27 +1,5 @@
 [
   {
-    "id": "9942a9852a92",
-    "date": "2026-11-28",
-    "time": "22:32",
-    "store": "M&K岡崎店",
-    "machine": "e地獄少女7500Ver.",
-    "machine_type": "pachinko",
-    "slot_number": "",
-    "text": "1060番台(1.25円) コンプリートおめでとうございます🎉 #ｅ地獄少女7500Ver👘 #コンプリート #mk岡崎",
-    "x_url": "https://x.com/MKokazaki/status/2126670536315191427",
-    "store_handle": "mkokazaki",
-    "store_x_url": "https://x.com/mkokazaki",
-    "manager_x_url": "",
-    "source_account_type": "store_official",
-    "collected_at": "2026-11-29T03:07:45Z",
-    "images": [
-      "https://pbs.twimg.com/media/HYNzlILbsAAkZeY?format=jpg&name=large"
-    ],
-    "image_url": "https://pbs.twimg.com/media/HYNzlILbsAAkZeY?format=jpg&name=large",
-    "machine_id": "56716ba3-409f-465c-8b03-009fd905bcc4",
-    "store_id": "341c9ef1a4"
-  },
-  {
     "id": "a02973bc93de",
     "date": "2026-11-28",
     "time": "19:27",
@@ -66,6 +44,27 @@
     "store_id": "3917e74a54"
   },
   {
+    "id": "bf7f20e60403",
+    "date": "2026-11-28",
+    "time": "18:42",
+    "store": "キコーナ海老名店 中の人",
+    "machine": "e 北斗の拳11 暴凶星",
+    "machine_type": "pachinko",
+    "slot_number": "545",
+    "text": "こんばんは🌙 キコーナ海老名店です‼️  4円パチンコ  🔥e北斗の拳11暴凶星🔥  📸【545番台】コンプリート達成📸  ㊗️おめでとうございます㊗️ この後のご来店も お待ちしております‼️   #海老名  #つぶやキコーナ",
+    "x_url": "https://x.com/Kicona_ebina/status/2126612574292877358",
+    "store_handle": "kicona_ebina",
+    "store_x_url": "",
+    "manager_x_url": "https://x.com/kicona_ebina",
+    "source_account_type": "store_manager",
+    "collected_at": "2026-11-29T03:33:48Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYM-yh_bsAAWRRA?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYM-yh_bsAAWRRA?format=jpg&name=large",
+    "machine_id": "4b7631e5-c602-47c2-a90b-c2c68609e371"
+  },
+  {
     "id": "870eef628211",
     "date": "2026-11-28",
     "time": "18:11",
@@ -86,6 +85,50 @@
     "image_url": "https://pbs.twimg.com/media/HYM3OJQbIAA9KrR?format=jpg&name=large",
     "machine_id": "b82cd024-1b5f-43cb-b717-b51184135f21",
     "store_id": "ecfbf63642"
+  },
+  {
+    "id": "7701793fccd4",
+    "date": "2026-11-28",
+    "time": "17:32",
+    "store": "マルハンメガシティ柏",
+    "machine": "e牙狼12",
+    "machine_type": "pachinko",
+    "slot_number": "",
+    "text": "👑マルハンメガシティ柏👑 パチンコ・スロット地域最大級設置  ㊗コンプリート速報㊗ 📢6番台　e牙狼12  コンプリート達成😍‼ 🎊おめでとうございます🎊",
+    "x_url": "https://x.com/maruhankashiwa/status/2126594993284665699",
+    "store_handle": "maruhankashiwa",
+    "store_x_url": "https://x.com/maruhankashiwa",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-11-29T04:04:26Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYMuXprbwAEba27?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYMuXprbwAEba27?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000029",
+    "store_id": "e5e18632fd"
+  },
+  {
+    "id": "633813606354",
+    "date": "2026-11-28",
+    "time": "17:20",
+    "store": "オーギヤ磐田店",
+    "machine": "Lミリオンゴッド神々の軌跡",
+    "machine_type": "slot",
+    "slot_number": "",
+    "text": "Lミリオンゴッドから コンプリート達成！！！🎉🎉🎉  おめでとうございます🥳🎊",
+    "x_url": "https://x.com/ogiya_iwata/status/2126592085671526562",
+    "store_handle": "ogiya_iwata",
+    "store_x_url": "",
+    "manager_x_url": "",
+    "source_account_type": "unknown",
+    "collected_at": "2026-11-29T04:04:26Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYMsN5casAAarzn?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYMsN5casAAarzn?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000004",
+    "store_id": "58f5d0f957"
   },
   {
     "id": "a851f2c9ff34",
@@ -216,29 +259,5 @@
     ],
     "image_url": "https://pbs.twimg.com/media/HYMA8AwaAAAThZs?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000029"
-  },
-  {
-    "id": "4b69dd94aa20",
-    "date": "2026-11-28",
-    "time": "12:00",
-    "store": "ベガスベガス名掛丁店",
-    "machine": "L甲鉄城のカバネリ海門決戦",
-    "machine_type": "slot",
-    "slot_number": "",
-    "text": "ベガスベガス名掛丁店です！ 11月27日金曜日！ けっかはっぴょーーーーーーう🤩 　 マイジャグＶ529番台、アイムジャグラー 607番台1⃣0⃣0⃣ペカ達成！ Ｌカバネリ海門決戦347番台 コンプリート達成！ 皆様おめでとうございます🎊 　 12月は「ベガスが○○⁉️」 #ジャグラー　#100ペカ",
-    "x_url": "https://x.com/BDian55346/status/2126511409160692184",
-    "store_handle": "bdian55346",
-    "store_x_url": "https://x.com/bdian55346",
-    "manager_x_url": "",
-    "source_account_type": "store_official",
-    "collected_at": "2026-11-29T02:58:56Z",
-    "images": [
-      "https://pbs.twimg.com/media/HYJHJpkbAAACSmf?format=jpg&name=large",
-      "https://pbs.twimg.com/media/HYJHL3XbMAAxhq2?format=jpg&name=large",
-      "https://pbs.twimg.com/media/HYJHNeGboAAOMt2?format=jpg&name=large"
-    ],
-    "image_url": "https://pbs.twimg.com/media/HYJHJpkbAAACSmf?format=jpg&name=large",
-    "machine_id": "11111111-1111-1111-1111-000000000005",
-    "store_id": "b02201d0b9"
   }
 ]
