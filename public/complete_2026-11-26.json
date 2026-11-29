@@ -23,6 +23,27 @@
     "store_id": "dd02f6f68a"
   },
   {
+    "id": "df35663b3d1f",
+    "date": "2026-11-26",
+    "time": "22:38",
+    "store": "キコーナ堺本店",
+    "machine": "Lパチスロ からくりサーカス2",
+    "machine_type": "slot",
+    "slot_number": "810",
+    "text": "🔱キクヤ堺本店1515🔱  👑⚡コンプリートのご報告⚡👑  💎810番台 【Lからくりサーカス2】  コンプリート機能が発動致しました！！  ご遊技されていたお客様おめでとうございます‼ 🎉🎊🎉🎊🎉🎊🎉🎊🎉🎊🎉🎊",
+    "x_url": "https://x.com/ksakaihonten/status/2125947252267172049",
+    "store_handle": "ksakaihonten",
+    "store_x_url": "https://x.com/ksakaihonten",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-11-29T22:50:29Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYDhwPzacAAZ390?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYDhwPzacAAZ390?format=jpg&name=large",
+    "machine_id": "50a8867c-f0f0-4e60-9274-06d1435ebf1a"
+  },
+  {
     "id": "cd4b78f1f1d3",
     "date": "2026-11-26",
     "time": "22:13",
@@ -67,6 +88,29 @@
     "store_id": "8a50aa8a40"
   },
   {
+    "id": "13115258698e",
+    "date": "2026-11-26",
+    "time": "22:00",
+    "store": "ダイナム栃木佐野高萩店Since2015.12.05",
+    "machine": "いざ！番長",
+    "machine_type": "slot",
+    "slot_number": "13",
+    "text": "こんばんは～🤗🤗🤗  本日のコンプリート台‼️ 💥13番台 #いざ番長💥 おめでとうございます👏  #ダイナム #いざ番",
+    "x_url": "https://x.com/dynam_00411/status/2125937737119248566",
+    "store_handle": "dynam_00411",
+    "store_x_url": "https://x.com/dynam_00411",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-11-29T22:35:13Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYDZF8BWoAAt81l?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYDZGGQWEAAdCPa?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYDZGYYWkAAbKwI?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYDZF8BWoAAt81l?format=jpg&name=large",
+    "machine_id": "4f1e0833-9c1c-4b53-918b-90d3f3a5d0ed"
+  },
+  {
     "id": "14d5aedb9cdb",
     "date": "2026-11-26",
     "time": "21:35",
@@ -87,6 +131,49 @@
     "image_url": "https://pbs.twimg.com/media/HYDTcbjb0AExkhC?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000028",
     "store_id": "5a18003e2d"
+  },
+  {
+    "id": "8cc4a4953bad",
+    "date": "2026-11-26",
+    "time": "21:33",
+    "store": "ウイング金場店",
+    "machine": "L東京喰種",
+    "machine_type": "slot",
+    "slot_number": "541",
+    "text": "コンプリート機能発動✨❗️❗️ 5円スロット＋より❗️ 🎉㊗️541番台　L東京喰種㊗️🎉  達成されましたお客様おめでとうございます🤩❤️‍🔥",
+    "x_url": "https://x.com/wing_kaneba/status/2125930983753179614",
+    "store_handle": "wing_kaneba",
+    "store_x_url": "https://x.com/wing_kaneba",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-11-29T23:07:43Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYDS9SwbkAAvFbu?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYDS9SwbkAAvFbu?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000006",
+    "store_id": "f4a4b6537d"
+  },
+  {
+    "id": "f4ba67ec0d8f",
+    "date": "2026-11-26",
+    "time": "20:48",
+    "store": "キコーナ堺本店",
+    "machine": "L革命機ヴァルヴレイヴ2",
+    "machine_type": "slot",
+    "slot_number": "712",
+    "text": "🔱キクヤ堺本店1515🔱 👑⚡コンプリートのご報告⚡👑 💎712番台 【L革命機ヴァルヴレイヴ2】 コンプリート機能が発動致しました！！ ご遊技されていたお客様おめでとうございます‼ 🎉🎊🎉🎊🎉🎊🎉🎊🎉🎊🎉🎊",
+    "x_url": "https://x.com/ksakaihonten/status/2125919622302208125",
+    "store_handle": "ksakaihonten",
+    "store_x_url": "https://x.com/ksakaihonten",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-11-29T22:52:49Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYDIliBbMAAXqcq?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYDIliBbMAAXqcq?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000002"
   },
   {
     "id": "11cd670b9a53",
