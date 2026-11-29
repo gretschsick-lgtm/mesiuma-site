@@ -20,5 +20,27 @@
     "image_url": "https://pbs.twimg.com/media/HYS0BT2aAAESGI0?format=jpg&name=large",
     "machine_id": "b82cd024-1b5f-43cb-b717-b51184135f21",
     "store_id": "2b4d471207"
+  },
+  {
+    "id": "7afaf4a3ef47",
+    "date": "2026-11-29",
+    "time": "18:59",
+    "store": "楽園蒲田店",
+    "machine": "スマスロ モンスターハンターライズ",
+    "machine_type": "slot",
+    "slot_number": "2084",
+    "text": "先程 2084番台 モンスターハンター サンブレイクにて、 コンプリート達成されました！  ご遊技台は停止させて頂いております。  この後のお時間も 楽園蒲田店でお楽しみください。",
+    "x_url": "https://x.com/rakuen_kamata/status/2126979352697204903",
+    "store_handle": "rakuen_kamata",
+    "store_x_url": "https://x.com/rakuen_kamata",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-11-29T21:58:16Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYSMRDQbgAAtO-5?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYSMRDQbgAAtO-5?format=jpg&name=large",
+    "machine_id": "0d652db7-1bf6-49d3-8e48-8293e3debd0d",
+    "store_id": "bdd2e55ff9"
   }
 ]
