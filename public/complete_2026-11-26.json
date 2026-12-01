@@ -111,6 +111,28 @@
     "machine_id": "4f1e0833-9c1c-4b53-918b-90d3f3a5d0ed"
   },
   {
+    "id": "8f666ad1e93d",
+    "date": "2026-11-26",
+    "time": "21:39",
+    "store": "田原加治屋店",
+    "machine": "e牙狼12",
+    "machine_type": "pachinko",
+    "slot_number": "266",
+    "text": "🎉🎉266番台「e牙狼12」コンプリート達成おめでとうございます🎉🎉",
+    "x_url": "https://x.com/29_ootawara/status/2125932358641881342",
+    "store_handle": "29_ootawara",
+    "store_x_url": "https://x.com/29_ootawara",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-01T11:39:17Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYDUMqQa0AABzSt?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYDUMqQa0AABzSt?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000029",
+    "store_id": "5d87041776"
+  },
+  {
     "id": "14d5aedb9cdb",
     "date": "2026-11-26",
     "time": "21:35",
