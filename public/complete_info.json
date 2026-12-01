@@ -1,5 +1,71 @@
 [
   {
+    "id": "3288a74994af",
+    "date": "2026-12-01",
+    "time": "14:01",
+    "store": "マルハン袋井店",
+    "machine": "eリコリス・リコイル",
+    "machine_type": "pachinko",
+    "slot_number": "389",
+    "text": "389番台　eリコリス・リコイル  ㊗️コンプリート達成㊗️ おめでとうございます🎉",
+    "x_url": "https://x.com/maruhan_fukuroi/status/2127629036574892356",
+    "store_handle": "maruhan_fukuroi",
+    "store_x_url": "https://x.com/maruhan_fukuroi",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-01T09:12:25Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYbbSBGbYAAoFF_?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYbbSBGbYAAoFF_?format=jpg&name=large",
+    "machine_id": "9ac47d6a-d02f-48fc-82d0-993a00c03f35",
+    "store_id": "1f0627c183"
+  },
+  {
+    "id": "723681bcd975",
+    "date": "2026-11-30",
+    "time": "22:23",
+    "store": "DSGアリーナ高岡",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "",
+    "text": "🎉🎉コンプリート達成🎉🎉  11月最終日の有終の美👏 #e牙狼12黄金騎士極限 おめでとうございます㊗️  #ＬＩＭＩＴＳＴＯＰ #我が名は牙狼  明日は１２月１日の月替わり 月が替われば、ツキハジメ⁉ 12月もやっぱ、たかあり‼",
+    "x_url": "https://x.com/dsgarenatakaoka/status/2127393076679430242",
+    "store_handle": "dsgarenatakaoka",
+    "store_x_url": "https://x.com/dsgarenatakaoka",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-01T09:09:24Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYYEqxTaMAAinEp?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYYEqxTaMAAinEp?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "c774e988a7"
+  },
+  {
+    "id": "e906b58db701",
+    "date": "2026-11-30",
+    "time": "20:21",
+    "store": "楽園蒲田店",
+    "machine": "スロット ソードアート・オンラインⅡ",
+    "machine_type": "slot",
+    "slot_number": "3249",
+    "text": "先程 3249番台 Lソードアート・オンラインⅡにて、 コンプリート達成されました！  ご遊技台は停止させて頂いております。  この後のお時間も 楽園蒲田店でお楽しみください。",
+    "x_url": "https://x.com/rakuen_kamata/status/2127362393131164091",
+    "store_handle": "rakuen_kamata",
+    "store_x_url": "https://x.com/rakuen_kamata",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-01T09:12:33Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYXojDjaIAAcwiH?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYXojDjaIAAcwiH?format=jpg&name=large",
+    "machine_id": "7f31c780-0a35-4301-ba71-a8d829fa79aa",
+    "store_id": "bdd2e55ff9"
+  },
+  {
     "id": "0d5000a62873",
     "date": "2026-11-30",
     "time": "20:11",
@@ -43,6 +109,28 @@
     "image_url": "https://pbs.twimg.com/media/HYXWX4QbYAAoX9N?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000010",
     "store_id": "5d635be117"
+  },
+  {
+    "id": "25fa26b42f5b",
+    "date": "2026-11-30",
+    "time": "15:32",
+    "store": "ＭＪアリーナ干隈店",
+    "machine": "L革命機ヴァルヴレイヴ2",
+    "machine_type": "slot",
+    "slot_number": "228",
+    "text": "🎉🎉🎉本日11月30日🎉🎉🎉  こんな早い時間にぃぃ‼️👏 🤖L革命機ヴァルヴレイヴ2　228番台🤖  🎊🎊🎊コンプリート達成🎊🎊🎊  ㊗️㊗️おめでとうございます㊗️㊗️",
+    "x_url": "https://x.com/mjhosikuma/status/2127289548308971755",
+    "store_handle": "mjhosikuma",
+    "store_x_url": "https://x.com/mjhosikuma",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-01T09:10:44Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYWmkWPbQAATaNf?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYWmkWPbQAATaNf?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000002",
+    "store_id": "2b4d471207"
   },
   {
     "id": "ebab081b58df",
@@ -969,6 +1057,28 @@
     ],
     "image_url": "https://pbs.twimg.com/media/HYM3sG2bQAAKTyw?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000002"
+  },
+  {
+    "id": "e583cb104897",
+    "date": "2026-11-28",
+    "time": "17:51",
+    "store": "ワンダーランド1188鹿児島新栄店",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "1442",
+    "text": "コンプリート速報～📢  1442番台　牙狼12～黄金騎士極限～  極限ですね～",
+    "x_url": "https://x.com/wl_kshinei/status/2126599757250630006",
+    "store_handle": "wl_kshinei",
+    "store_x_url": "https://x.com/wl_kshinei",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-01T09:11:38Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYMyufiacAA_eqD?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYMyufiacAA_eqD?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "3b4b2e74d4"
   },
   {
     "id": "7701793fccd4",
