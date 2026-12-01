@@ -1,5 +1,27 @@
 [
   {
+    "id": "c3acdb51d5f9",
+    "date": "2026-11-24",
+    "time": "23:05",
+    "store": "パーラー太陽デュオ店",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "508",
+    "text": "e牙狼黄金騎士極限５０８番台 コンプリート達成！！ おめでとうございます！  #ぱちんこ #スロット #厚別",
+    "x_url": "https://x.com/taiyo_duo/status/2125229269471338651",
+    "store_handle": "taiyo_duo",
+    "store_x_url": "https://x.com/taiyo_duo",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-01T04:53:20Z",
+    "images": [
+      "https://pbs.twimg.com/media/HX5UGFobMAA5twF?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HX5UGFobMAA5twF?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "098aa7ba32"
+  },
+  {
     "id": "b080a68f4551",
     "date": "2026-11-24",
     "time": "22:44",
