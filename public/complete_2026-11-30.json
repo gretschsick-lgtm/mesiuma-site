@@ -111,6 +111,29 @@
     "store_id": "2eabd788e9"
   },
   {
+    "id": "3b01c5865e79",
+    "date": "2026-11-30",
+    "time": "16:07",
+    "store": "SUPER CONCORDE",
+    "machine": "e東京喰種",
+    "machine_type": "pachinko",
+    "slot_number": "1620",
+    "text": "コンプリート報告🎉  先程、ｅ東京喰種　1620番台にて コンプリート機能が作動いたしました‼️ ご遊技されていた『コスギって言うなっ！』様 おめでとうございます🎉 コメント：めちゃくちゃ感動しました！  11月最後もまだまだスパコンでお楽しみください♪",
+    "x_url": "https://x.com/SUPER_CONCORDE/status/2127298518343926181",
+    "store_handle": "super_concorde",
+    "store_x_url": "https://x.com/super_concorde",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-01T22:02:27Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYWus1XaEAAz3Vt?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYRN9SgbgAAcvAS?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYWus1XaEAAz3Vt?format=jpg&name=large",
+    "machine_id": "b82cd024-1b5f-43cb-b717-b51184135f21",
+    "store_id": "94cb46d6fb"
+  },
+  {
     "id": "25fa26b42f5b",
     "date": "2026-11-30",
     "time": "15:32",
