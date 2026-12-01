@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:48:44+09:00",
+  "generated_at": "2026-12-01T20:06:49+09:00",
   "monthly": [
     {
       "month": "2026-12",
@@ -25,7 +25,7 @@
     {
       "month": "2026-11",
       "label": "2026年11月",
-      "total_count": 709,
+      "total_count": 710,
       "stores": [
         {
           "rank": 1,
@@ -1350,7 +1350,7 @@
       {
         "rank": 10,
         "name": "スマスロ攻殻機動隊",
-        "count": 110
+        "count": 111
       }
     ],
     "pachinko_machines": [
@@ -1405,7 +1405,7 @@
         "count": 23
       }
     ],
-    "total_count": 5734
+    "total_count": 5735
   },
   "store_complete_counts": {
     "ダイナム岐阜関緑町店~Since2023.12.28~": 121,
@@ -1500,6 +1500,7 @@
     "SuperD'station39女神店": 14,
     "テキサス段原店": 14,
     "ベガビック1130豊川店": 14,
+    "楽園柏店": 14,
     "ユーコーラッキー37太宰府店": 14,
     "ーク出水店": 14,
     "ダイナム滋賀彦根店～Since2025.7.18～": 14,
@@ -1510,7 +1511,6 @@
     "M&K岡崎店": 13,
     "SUPER COSMO PREMIUM大東店": 13,
     "クラブハウス本店": 13,
-    "楽園柏店": 13,
     "スーパーD'ステーション39佐々インター店": 13,
     "マルハンメガシティ静岡": 13,
     "キャッスル記念橋南店": 12,
@@ -2341,7 +2341,7 @@
     "ガイア弘前スロット館": 1
   },
   "store_id_coverage": {
-    "records_with_store_id": 4935,
+    "records_with_store_id": 4936,
     "records_without_store_id": 799,
     "canonical_store_ids": 688
   }
