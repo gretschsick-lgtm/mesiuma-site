@@ -1,5 +1,90 @@
 [
   {
+    "id": "0a07c526167b",
+    "date": "2026-12-01",
+    "time": "17:47",
+    "store": "キコーナ堺本店",
+    "machine": "Re:ゼロから始める異世界生活",
+    "machine_type": "slot",
+    "slot_number": "1457",
+    "text": "🔱キクヤ堺本店1515🔱  👑⚡コンプリートのご報告⚡👑  💎1457番台 【e Ｒｅ：ゼロから始める異世界生活鬼がかり２】  コンプリート機能が発動致しました！！  ご遊技されていたお客様おめでとうございます‼ 🎉🎊🎉🎊🎉🎊🎉🎊🎉🎊🎉🎊",
+    "x_url": "https://x.com/ksakaihonten/status/2127686043273204200",
+    "store_handle": "ksakaihonten",
+    "store_x_url": "https://x.com/ksakaihonten",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-02T22:24:46Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYcOeogaIAAa8pQ?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYcOeogaIAAa8pQ?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000019"
+  },
+  {
+    "id": "a65ea0e3afe2",
+    "date": "2026-12-01",
+    "time": "17:19",
+    "store": "マルハンメガシティ前橋インター",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "458",
+    "text": "12月1日（火）  458番台 ｅ牙狼１２ＸＸ－ＭＪ コンプリート達成✨  おめでとうございます🎉",
+    "x_url": "https://x.com/maenakanohito/status/2127679080405569629",
+    "store_handle": "maenakanohito",
+    "store_x_url": "",
+    "manager_x_url": "https://x.com/maenakanohito",
+    "source_account_type": "store_manager",
+    "collected_at": "2026-12-02T22:24:46Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYcI2D3bUAAIae4?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYcI2D3bUAAIae4?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "a53327ee54"
+  },
+  {
+    "id": "da14074f4176",
+    "date": "2026-12-01",
+    "time": "17:16",
+    "store": "SunLucky 茂原店",
+    "machine": "e牙狼12",
+    "machine_type": "pachinko",
+    "slot_number": "390",
+    "text": "こんにちは👋  今日から #１２月 スタート‼️ 12月も､よろしくお願いしま～す🤗🎶  ------------------------------------  ✨🎉  1 1 月 3 0 日 ( 月 ) 🎉✨  当店（ 390番台 ） 【 #e牙狼12 #黄金騎士極限 】にて #コンプリート達成 ‼️いたしました～👏✨  \\ (*･ω･) { おめでとうございます ) /",
+    "x_url": "https://x.com/moba65954721739/status/2127678115405332531",
+    "store_handle": "moba65954721739",
+    "store_x_url": "",
+    "manager_x_url": "",
+    "source_account_type": "unknown",
+    "collected_at": "2026-12-02T22:24:46Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYcH4h-bcAAfa1R?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYcH4h-bcAAfa1R?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000029"
+  },
+  {
+    "id": "8ceb08824c2c",
+    "date": "2026-12-01",
+    "time": "17:11",
+    "store": "楽園柏店",
+    "machine": "Re:ゼロから始める異世界生活",
+    "machine_type": "slot",
+    "slot_number": "766",
+    "text": "こんばんは‼️ 楽園柏店です。          ⏰17時05分⏰ 【766番台】 【e Re:ゼロから始める異世界生活鬼がかり2】 🎉コンプリート達成 ‼️🎉  🎊おめでとうございます🎊",
+    "x_url": "https://x.com/kashiwa_rakuen/status/2127677021245624328",
+    "store_handle": "kashiwa_rakuen",
+    "store_x_url": "https://x.com/kashiwa_rakuen",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-02T22:24:46Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYcG61-bgAA_a7B?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYcG61-bgAA_a7B?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000019"
+  },
+  {
     "id": "3288a74994af",
     "date": "2026-12-01",
     "time": "14:01",
