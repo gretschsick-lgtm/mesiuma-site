@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:41:13+09:00",
+  "generated_at": "2026-12-02T10:24:13+09:00",
   "monthly": [
     {
       "month": "2026-12",
@@ -25,12 +25,12 @@
     {
       "month": "2026-11",
       "label": "2026年11月",
-      "total_count": 717,
+      "total_count": 718,
       "stores": [
         {
           "rank": 1,
           "name": "キコーナ堺本店",
-          "count": 27,
+          "count": 28,
           "x_url": "https://x.com/ksakaihonten"
         },
         {
@@ -91,7 +91,7 @@
         {
           "rank": 1,
           "name": "L革命機ヴァルヴレイヴ2",
-          "count": 152
+          "count": 153
         },
         {
           "rank": 2,
@@ -1273,7 +1273,7 @@
       {
         "rank": 6,
         "name": "キコーナ堺本店",
-        "count": 86,
+        "count": 87,
         "x_url": "https://x.com/ksakaihonten"
       },
       {
@@ -1305,7 +1305,7 @@
       {
         "rank": 1,
         "name": "L革命機ヴァルヴレイヴ2",
-        "count": 1002
+        "count": 1003
       },
       {
         "rank": 2,
@@ -1405,7 +1405,7 @@
         "count": 23
       }
     ],
-    "total_count": 5742
+    "total_count": 5743
   },
   "store_complete_counts": {
     "ダイナム岐阜関緑町店~Since2023.12.28~": 121,
@@ -1413,7 +1413,7 @@
     "プレイランドキャッスル春日井店": 91,
     "楽園池袋店ゲートウェイ": 89,
     "キング観光サウザンド栄若宮大通店": 87,
-    "キコーナ堺本店": 86,
+    "キコーナ堺本店": 87,
     "メガフェイス1070菊陽": 83,
     "メガフェイス1450本山": 81,
     "テキサス小倉店": 76,
@@ -2342,7 +2342,7 @@
   },
   "store_id_coverage": {
     "records_with_store_id": 4943,
-    "records_without_store_id": 799,
+    "records_without_store_id": 800,
     "canonical_store_ids": 688
   }
 }
