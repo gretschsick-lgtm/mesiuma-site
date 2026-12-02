@@ -1,16 +1,22 @@
 {
-  "generated_at": "2026-12-02T22:15:34+09:00",
+  "generated_at": "2026-12-03T00:21:57+09:00",
   "monthly": [
     {
       "month": "2026-12",
       "label": "2026年12月",
-      "total_count": 1,
+      "total_count": 2,
       "stores": [
         {
           "rank": 1,
           "name": "マルハン袋井店",
           "count": 1,
           "x_url": "https://x.com/maruhan_fukuroi"
+        },
+        {
+          "rank": 2,
+          "name": "マルハン入間店 パワ店イッチー",
+          "count": 1,
+          "x_url": "https://x.com/marujagten"
         }
       ],
       "slot_machines": [],
@@ -18,6 +24,11 @@
         {
           "rank": 1,
           "name": "eリコリス・リコイル",
+          "count": 1
+        },
+        {
+          "rank": 2,
+          "name": "e牙狼12黄金騎士極限",
           "count": 1
         }
       ]
@@ -1357,7 +1368,7 @@
       {
         "rank": 1,
         "name": "e牙狼12黄金騎士極限",
-        "count": 788
+        "count": 789
       },
       {
         "rank": 2,
@@ -1405,7 +1416,7 @@
         "count": 23
       }
     ],
-    "total_count": 5748
+    "total_count": 5749
   },
   "store_complete_counts": {
     "ダイナム岐阜関緑町店~Since2023.12.28~": 121,
@@ -1517,6 +1528,7 @@
     "ディーボ小坂店【公式】アカウント": 12,
     "マルハン仙台新港店": 12,
     "ワンダーランド1188福岡東店": 12,
+    "マルハン入間店 パワ店イッチー": 12,
     "マルハン加島": 12,
     "コンコルド浜松木戸店": 12,
     "スーパーD'ステーション39福岡本店": 12,
@@ -1529,7 +1541,6 @@
     "ビックマーチ藤代店@店舗の仲間たち": 11,
     "パラッツォ大阪三国店": 11,
     "D'station浜野店": 11,
-    "マルハン入間店 パワ店イッチー": 11,
     "マルハン草薙アピア店 店長ひろゆき": 11,
     "ダイナム（自動発掘）": 11,
     "楽園相模原店": 11,
@@ -2343,7 +2354,7 @@
   },
   "store_id_coverage": {
     "records_with_store_id": 4947,
-    "records_without_store_id": 801,
+    "records_without_store_id": 802,
     "canonical_store_ids": 689
   }
 }
