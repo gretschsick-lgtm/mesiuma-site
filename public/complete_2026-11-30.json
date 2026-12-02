@@ -66,6 +66,28 @@
     "store_id": "c4803f7b0e"
   },
   {
+    "id": "9d4f2c6c8a71",
+    "date": "2026-11-30",
+    "time": "19:34",
+    "store": "キクヤ千葉店",
+    "machine": "L革命機ヴァルヴレイヴ2",
+    "machine_type": "slot",
+    "slot_number": "599",
+    "text": "【コンプリート報告‼️】  💎599番台 『革命機ヴァルブレイヴ2』  これぞヴヴヴ2のダイゴ味！  11月最終日に滑り込みの達成！  おめでとうございます🎉",
+    "x_url": "https://x.com/IPPON315/status/2127350551595901386",
+    "store_handle": "ippon315",
+    "store_x_url": "https://x.com/ippon315",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-02T11:32:23Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYXd6NwagAAk01X?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYXd6NwagAAk01X?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000002",
+    "store_id": "f52195c896"
+  },
+  {
     "id": "f3b307b5f4da",
     "date": "2026-11-30",
     "time": "19:20",
@@ -87,6 +109,27 @@
     "image_url": "https://pbs.twimg.com/media/HYXWX4QbYAAoX9N?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000010",
     "store_id": "5d635be117"
+  },
+  {
+    "id": "fbe310ffbb75",
+    "date": "2026-11-30",
+    "time": "17:45",
+    "store": "キング観光津店",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "566",
+    "text": "こんばんは❗️ #津キンです 本日11月26日【木】🦁 e牙狼12黄金騎士極限 566番台コンプリート達成です❗️❗️ おめでとうございます🎊  #コンプリート #キング観光サウザンド津店 #キング観光 #津",
+    "x_url": "https://x.com/tsukin777/status/2127323149113118731",
+    "store_handle": "tsukin777",
+    "store_x_url": "https://x.com/tsukin777",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-02T11:32:23Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYXFFVobIAAr-TQ?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYXFFVobIAAr-TQ?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028"
   },
   {
     "id": "8a423b741071",
@@ -132,6 +175,28 @@
     "image_url": "https://pbs.twimg.com/media/HYWus1XaEAAz3Vt?format=jpg&name=large",
     "machine_id": "b82cd024-1b5f-43cb-b717-b51184135f21",
     "store_id": "94cb46d6fb"
+  },
+  {
+    "id": "457e12d122a7",
+    "date": "2026-11-30",
+    "time": "15:43",
+    "store": "イエスランド吉田店",
+    "machine": "e牙狼12",
+    "machine_type": "pachinko",
+    "slot_number": "",
+    "text": "コンプリート報告です✨ 📷12時50分📷 e牙狼12　XXーMJ　から1台 コンプリートしました🎉 おめでとうございます🎉",
+    "x_url": "https://x.com/yesyoshida1188/status/2127292363429290354",
+    "store_handle": "yesyoshida1188",
+    "store_x_url": "",
+    "manager_x_url": "",
+    "source_account_type": "unknown",
+    "collected_at": "2026-12-02T11:32:07Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYWolfza0AAAvHg?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYWolfza0AAAvHg?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000029",
+    "store_id": "7990fc226e"
   },
   {
     "id": "25fa26b42f5b",
