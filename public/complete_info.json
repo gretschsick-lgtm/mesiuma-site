@@ -150,6 +150,72 @@
     "store_id": "1f0627c183"
   },
   {
+    "id": "a4664eb3dadb",
+    "date": "2026-12-01",
+    "time": "13:27",
+    "store": "楽園立川店",
+    "machine": "e牙狼12",
+    "machine_type": "pachinko",
+    "slot_number": "2614",
+    "text": "本日、12月1日(火)   2614番台  【e牙狼12 黄金騎士極限】 👏コンプリート達成でございます📷    本日は遊技台停止となります。  おめでとうございます！   明日のご来店もお待ちしております♪",
+    "x_url": "https://x.com/tachikawa_raku/status/2127620542715076666",
+    "store_handle": "tachikawa_raku",
+    "store_x_url": "https://x.com/tachikawa_raku",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-03T03:17:11Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYbTmz6a8AI-tge?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYbTmz6a8AI-tge?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000029",
+    "store_id": "32589dc2e6"
+  },
+  {
+    "id": "33aceb7a07d5",
+    "date": "2026-11-30",
+    "time": "22:52",
+    "store": "KEIZ尾張旭店",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "809",
+    "text": "e牙狼12黄金騎士極限  809番台  コンプリート達成。  #KEIZ尾張旭店",
+    "x_url": "https://x.com/KEIZowariasahi/status/2127400408645779814",
+    "store_handle": "keizowariasahi",
+    "store_x_url": "https://x.com/keizowariasahi",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-03T03:16:47Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYYLZQRaMAAJV_g?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYYLZQRaMAAJV_g?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "6d65efcf17"
+  },
+  {
+    "id": "056c4e38c234",
+    "date": "2026-11-30",
+    "time": "22:29",
+    "store": "キクヤ穂積店",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "380",
+    "text": "【コンプリート✨】 こんばんは❗️ キクヤ穂積店です❗️  コンプリート報告です🔥  380番台  e牙狼１２黄金騎士極限  コンプリート達成です✨ 本日2台目！！❤ おめでとうございます🎊",
+    "x_url": "https://x.com/hozumi1202/status/2127394644032180399",
+    "store_handle": "hozumi1202",
+    "store_x_url": "https://x.com/hozumi1202",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-03T03:16:47Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYYGJgBaMAAsjZR?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYYGJgBaMAAsjZR?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "c800581abf"
+  },
+  {
     "id": "723681bcd975",
     "date": "2026-11-30",
     "time": "22:23",
@@ -235,6 +301,23 @@
     "image_url": "https://pbs.twimg.com/media/HYX-YBIbIAANXd0?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000005",
     "store_id": "c800581abf"
+  },
+  {
+    "id": "e035c2bb8d97",
+    "date": "2026-11-30",
+    "time": "21:09",
+    "store": "マルハンアプリはこちら",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "900",
+    "text": "【900番台】【ｅ牙狼12ＸＸ-ＭＪ】 コンプリート達成🎉 おめでとうございます🎉 データを確認できるマルハンアプリはこちらから https://x.gd/VrSJie",
+    "x_url": "https://x.com/maruhanhakurin1/status/2127374374915424425",
+    "store_handle": "maruhanhakurin1",
+    "store_x_url": "",
+    "manager_x_url": "",
+    "source_account_type": "unknown",
+    "collected_at": "2026-12-03T03:17:03Z",
+    "machine_id": "11111111-1111-1111-1111-000000000028"
   },
   {
     "id": "e906b58db701",
@@ -324,6 +407,28 @@
     "image_url": "https://pbs.twimg.com/media/HYXWX4QbYAAoX9N?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000010",
     "store_id": "5d635be117"
+  },
+  {
+    "id": "1503967c9b3d",
+    "date": "2026-11-30",
+    "time": "17:55",
+    "store": "ニューヨーク",
+    "machine": "e牙狼12",
+    "machine_type": "pachinko",
+    "slot_number": "",
+    "text": "🎊姉妹店より嬉しいご報告⁉️🎊 ㊗️e牙狼12　コンプリート達成‼️  達成されたお客様おめでとうございます🎉  素晴らしい報告に拍手を！👏  #ニューヨーク出水店　#コンプリート達成　#牙狼12",
+    "x_url": "https://x.com/newyorkhyper15/status/2127325543561580741",
+    "store_handle": "newyorkhyper15",
+    "store_x_url": "https://x.com/newyorkhyper15",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-03T03:16:32Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYW26fOaMAA3S69?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYW26fOaMAA3S69?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000029",
+    "store_id": "0f82e81bc7"
   },
   {
     "id": "fbe310ffbb75",
@@ -434,6 +539,27 @@
     "image_url": "https://pbs.twimg.com/media/HYWmkWPbQAATaNf?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000002",
     "store_id": "2b4d471207"
+  },
+  {
+    "id": "9d3792bb3d6b",
+    "date": "2026-11-30",
+    "time": "12:00",
+    "store": "ダイナム榛原店",
+    "machine": "チバリヨ2",
+    "machine_type": "slot",
+    "slot_number": "471",
+    "text": "こんにちは！ ダイナム榛原店です😄 11月30日(月)　 471番台『Lチバリヨ２』 コンプリート達成🎉🎉 おめでとうございます‼️㊗️ #ダイナム　#コンプリート",
+    "x_url": "https://x.com/dynam_00155/status/2127598614918660455",
+    "store_handle": "dynam_00155",
+    "store_x_url": "https://x.com/dynam_00155",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-03T03:17:11Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYa_qWXW8AAqtIi?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYa_qWXW8AAqtIi?format=jpg&name=large",
+    "machine_id": "ff193d7c-5528-42f1-a2dc-8c18400b4912"
   },
   {
     "id": "18abb66be588",
@@ -2283,6 +2409,28 @@
     "image_url": "https://pbs.twimg.com/media/HYDw7P6aoAIZSr3?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000028",
     "store_id": "dd02f6f68a"
+  },
+  {
+    "id": "ea5817f6156e",
+    "date": "2026-11-26",
+    "time": "22:53",
+    "store": "ピーアーク北綾瀬駅前",
+    "machine": "L革命機ヴァルヴレイヴ2",
+    "machine_type": "slot",
+    "slot_number": "1001",
+    "text": "11/26（木） ピーアーク北綾瀬駅前  スロット Lヴァルヴレイヴ２ 1001番台  コンプリート達成⚡️  #スロット #ピーアーク北綾瀬駅前 #絶対に負けられねぇ #コンプリート",
+    "x_url": "https://x.com/ParkPkunGarden/status/2125951136435974265",
+    "store_handle": "parkpkungarden",
+    "store_x_url": "https://x.com/ParkPkunGarden",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-03T03:16:55Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYDlScqbUAEQBW9?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYDlScqbUAEQBW9?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000002",
+    "store_id": "2e05542225"
   },
   {
     "id": "df35663b3d1f",
