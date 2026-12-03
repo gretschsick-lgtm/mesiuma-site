@@ -1,85 +1,95 @@
 {
-  "generated_at": "2026-12-03T15:35:37+09:00",
+  "generated_at": "2026-12-04T06:01:14+09:00",
   "monthly": [
     {
       "month": "2026-12",
       "label": "2026年12月",
-      "total_count": 10,
+      "total_count": 18,
       "stores": [
         {
           "rank": 1,
+          "name": "SPACE(スペース444＆666)",
+          "count": 2,
+          "x_url": "https://x.com/space666tobata"
+        },
+        {
+          "rank": 2,
+          "name": "FACE1300小倉南店",
+          "count": 2,
+          "x_url": "https://x.com/face_1300"
+        },
+        {
+          "rank": 3,
+          "name": "メガフェイス1120豊崎本館＆豊崎Ⅱ",
+          "count": 1,
+          "x_url": "https://x.com/megaface_1120"
+        },
+        {
+          "rank": 4,
           "name": "キコーナ堺本店",
           "count": 1,
           "x_url": "https://x.com/ksakaihonten"
         },
         {
-          "rank": 2,
+          "rank": 5,
           "name": "マルハンメガシティ前橋インター",
           "count": 1,
           "x_url": "https://x.com/maenakanohito"
         },
         {
-          "rank": 3,
+          "rank": 6,
           "name": "SunLucky 茂原店",
           "count": 1
         },
         {
-          "rank": 4,
+          "rank": 7,
           "name": "楽園柏店",
           "count": 1,
           "x_url": "https://x.com/kashiwa_rakuen"
         },
         {
-          "rank": 5,
+          "rank": 8,
+          "name": "テキサス白島店",
+          "count": 1,
+          "x_url": "https://x.com/texashakushima"
+        },
+        {
+          "rank": 9,
           "name": "マルハン袋井店",
           "count": 1,
           "x_url": "https://x.com/maruhan_fukuroi"
         },
         {
-          "rank": 6,
+          "rank": 10,
           "name": "楽園立川店",
           "count": 1,
           "x_url": "https://x.com/tachikawa_raku"
-        },
-        {
-          "rank": 7,
-          "name": "パラッツォ鳩ヶ谷店",
-          "count": 1,
-          "x_url": "https://x.com/palazzo_hato"
-        },
-        {
-          "rank": 8,
-          "name": "マルハン入間店 パワ店イッチー",
-          "count": 1,
-          "x_url": "https://x.com/marujagten"
-        },
-        {
-          "rank": 9,
-          "name": "キャッスル記念橋南店",
-          "count": 1,
-          "x_url": "https://x.com/kinenbashi1010"
-        },
-        {
-          "rank": 10,
-          "name": "パラッツォ志村店",
-          "count": 1,
-          "x_url": "https://x.com/palazzo_shimura"
         }
       ],
       "slot_machines": [
         {
           "rank": 1,
+          "name": "L革命機ヴァルヴレイヴ2",
+          "count": 5
+        },
+        {
+          "rank": 2,
           "name": "Re:ゼロから始める異世界生活",
           "count": 2
         },
         {
-          "rank": 2,
+          "rank": 3,
           "name": "スマスロ バイオハザード5",
           "count": 1
         },
         {
-          "rank": 3,
+          "rank": 4,
           "name": "L戦国乙女5 業火を穿つ宿焔の双刃",
+          "count": 1
+        },
+        {
+          "rank": 5,
+          "name": "L革命機ヴァルヴレイヴ2",
           "count": 1
         }
       ],
@@ -87,7 +97,7 @@
         {
           "rank": 1,
           "name": "e牙狼12黄金騎士極限",
-          "count": 2
+          "count": 4
         },
         {
           "rank": 2,
@@ -109,7 +119,7 @@
     {
       "month": "2026-11",
       "label": "2026年11月",
-      "total_count": 740,
+      "total_count": 749,
       "stores": [
         {
           "rank": 1,
@@ -131,7 +141,7 @@
         {
           "rank": 4,
           "name": "ARROW浪速店",
-          "count": 16,
+          "count": 17,
           "x_url": "https://x.com/arrow_naniwa"
         },
         {
@@ -166,16 +176,16 @@
         },
         {
           "rank": 10,
-          "name": "ZENT名古屋北店",
+          "name": "マルハン川越店",
           "count": 11,
-          "x_url": "https://x.com/ZENTnagoyakita"
+          "x_url": "https://x.com/smaru_kawagoe"
         }
       ],
       "slot_machines": [
         {
           "rank": 1,
           "name": "L革命機ヴァルヴレイヴ2",
-          "count": 161
+          "count": 164
         },
         {
           "rank": 2,
@@ -185,7 +195,7 @@
         {
           "rank": 3,
           "name": "Lチバリヨ2ZB",
-          "count": 30
+          "count": 32
         },
         {
           "rank": 4,
@@ -210,7 +220,7 @@
         {
           "rank": 8,
           "name": "スロット ソードアート・オンラインⅡ",
-          "count": 14
+          "count": 15
         },
         {
           "rank": 9,
@@ -227,7 +237,7 @@
         {
           "rank": 1,
           "name": "e牙狼12黄金騎士極限",
-          "count": 127
+          "count": 130
         },
         {
           "rank": 2,
@@ -1333,7 +1343,7 @@
       {
         "rank": 2,
         "name": "ARROW浪速店",
-        "count": 117,
+        "count": 118,
         "x_url": "https://x.com/arrow_naniwa"
       },
       {
@@ -1381,7 +1391,7 @@
       {
         "rank": 10,
         "name": "キクヤ春日井店",
-        "count": 75,
+        "count": 76,
         "x_url": "https://x.com/315kasugai"
       }
     ],
@@ -1389,7 +1399,7 @@
       {
         "rank": 1,
         "name": "L革命機ヴァルヴレイヴ2",
-        "count": 1011
+        "count": 1019
       },
       {
         "rank": 2,
@@ -1414,12 +1424,12 @@
       {
         "rank": 6,
         "name": "Lチバリヨ2ZB",
-        "count": 154
+        "count": 156
       },
       {
         "rank": 7,
         "name": "スロット ソードアート・オンラインⅡ",
-        "count": 135
+        "count": 136
       },
       {
         "rank": 8,
@@ -1441,7 +1451,7 @@
       {
         "rank": 1,
         "name": "e牙狼12黄金騎士極限",
-        "count": 794
+        "count": 799
       },
       {
         "rank": 2,
@@ -1489,11 +1499,11 @@
         "count": 23
       }
     ],
-    "total_count": 5774
+    "total_count": 5791
   },
   "store_complete_counts": {
     "ダイナム岐阜関緑町店~Since2023.12.28~": 122,
-    "ARROW浪速店": 117,
+    "ARROW浪速店": 118,
     "プレイランドキャッスル春日井店": 91,
     "楽園池袋店ゲートウェイ": 90,
     "キング観光サウザンド栄若宮大通店": 89,
@@ -1501,29 +1511,29 @@
     "メガフェイス1070菊陽": 83,
     "メガフェイス1450本山": 81,
     "テキサス小倉店": 77,
-    "キクヤ春日井店": 75,
+    "キクヤ春日井店": 76,
     "マルハンメガシティ三島駿東": 75,
-    "楽園大宮店": 66,
-    "SPACE(スペース444＆666)": 60,
+    "楽園大宮店": 67,
+    "SPACE(スペース444＆666)": 62,
     "メガフェイス1300淀川": 57,
-    "プレイランドキャッスル熱田店": 50,
+    "FACE1300小倉南店": 52,
+    "プレイランドキャッスル熱田店": 51,
+    "メガフェイス1120豊崎本館＆豊崎Ⅱ": 50,
     "キクヤ一宮店": 49,
-    "FACE1300小倉南店": 49,
-    "メガフェイス1120豊崎本館＆豊崎Ⅱ": 48,
-    "マルハンメガシティ水戸赤塚": 48,
-    "マルハン川越店": 47,
-    "キクヤ穂積店": 44,
+    "マルハンメガシティ水戸赤塚": 49,
+    "マルハン川越店": 48,
+    "キクヤ穂積店": 45,
     "サガちゃんPARK": 44,
     "ビックマーチ東習志野店": 43,
+    "テキサス白島店": 43,
     "メガフェイス960飯塚": 42,
     "ダイナム長野上田店": 42,
-    "テキサス白島店": 42,
     "パラッツォ鳩ヶ谷店": 40,
     "プレイランドキャッスル高浜店": 34,
     "マルハンメガシティ柏": 34,
-    "パチンコの玉屋∞本店": 33,
+    "パチンコの玉屋∞本店": 34,
     "SUPER CONCORDE": 32,
-    "グランキコーナひたちなか店": 30,
+    "グランキコーナひたちなか店": 31,
     "キャッスル天白店": 29,
     "新ガーデン西浦和": 29,
     "ピーアーク北綾瀬駅前": 29,
@@ -2428,7 +2438,7 @@
     "イエスランド吉田店": 1
   },
   "store_id_coverage": {
-    "records_with_store_id": 4968,
+    "records_with_store_id": 4985,
     "records_without_store_id": 806,
     "canonical_store_ids": 691
   }
