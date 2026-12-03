@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T06:01:14+09:00",
+  "generated_at": "2026-12-04T07:56:58+09:00",
   "monthly": [
     {
       "month": "2026-12",
       "label": "2026年12月",
-      "total_count": 18,
+      "total_count": 19,
       "stores": [
         {
           "rank": 1,
@@ -79,17 +79,17 @@
         },
         {
           "rank": 3,
+          "name": "L革命機ヴァルヴレイヴ2",
+          "count": 2
+        },
+        {
+          "rank": 4,
           "name": "スマスロ バイオハザード5",
           "count": 1
         },
         {
-          "rank": 4,
-          "name": "L戦国乙女5 業火を穿つ宿焔の双刃",
-          "count": 1
-        },
-        {
           "rank": 5,
-          "name": "L革命機ヴァルヴレイヴ2",
+          "name": "L戦国乙女5 業火を穿つ宿焔の双刃",
           "count": 1
         }
       ],
@@ -1361,7 +1361,7 @@
       {
         "rank": 5,
         "name": "キング観光サウザンド栄若宮大通店",
-        "count": 89,
+        "count": 90,
         "x_url": "https://x.com/wakakin_tsujic"
       },
       {
@@ -1499,14 +1499,14 @@
         "count": 23
       }
     ],
-    "total_count": 5791
+    "total_count": 5792
   },
   "store_complete_counts": {
     "ダイナム岐阜関緑町店~Since2023.12.28~": 122,
     "ARROW浪速店": 118,
     "プレイランドキャッスル春日井店": 91,
     "楽園池袋店ゲートウェイ": 90,
-    "キング観光サウザンド栄若宮大通店": 89,
+    "キング観光サウザンド栄若宮大通店": 90,
     "キコーナ堺本店": 88,
     "メガフェイス1070菊陽": 83,
     "メガフェイス1450本山": 81,
@@ -2438,7 +2438,7 @@
     "イエスランド吉田店": 1
   },
   "store_id_coverage": {
-    "records_with_store_id": 4985,
+    "records_with_store_id": 4986,
     "records_without_store_id": 806,
     "canonical_store_ids": 691
   }
