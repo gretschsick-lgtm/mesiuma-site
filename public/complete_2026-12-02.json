@@ -41,5 +41,27 @@
     ],
     "image_url": "https://pbs.twimg.com/media/HYiM5cPagAABprB?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000028"
+  },
+  {
+    "id": "e3495c7373fc",
+    "date": "2026-12-02",
+    "time": "17:50",
+    "store": "キャッスル記念橋南店",
+    "machine": "eフィーバーキン肉マン",
+    "machine_type": "pachinko",
+    "slot_number": "708",
+    "text": "キャッスル記念橋南店 １２月２日（水）  パチンコ eフィーバーキン肉マン ７０８番台 コンプリート機能作動！！  明日の開放をお待ちくださいませ。",
+    "x_url": "https://x.com/kinenbashi1010/status/2128049200034394614",
+    "store_handle": "kinenbashi1010",
+    "store_x_url": "https://x.com/kinenbashi1010",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-03T05:57:05Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYhZYxCaYAAeyNj?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYhZYxCaYAAeyNj?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000031",
+    "store_id": "e5a3df2192"
   }
 ]
