@@ -45,5 +45,27 @@
     "image_url": "https://pbs.twimg.com/media/HYmz2iraAAA9HuH?format=jpg&name=large",
     "machine_id": "3612602b-f7fe-4dac-b103-fd0fe06ede94",
     "store_id": "18425371bb"
+  },
+  {
+    "id": "8059a52774b3",
+    "date": "2026-12-03",
+    "time": "17:39",
+    "store": "マルハン川越店",
+    "machine": "e女神のカフェテラス",
+    "machine_type": "pachinko",
+    "slot_number": "117",
+    "text": "こんばんは！ マルハン川越店です！  e女神のカフェテラス　117番台 🚨コンプリート機能発動🚨 👏🎉おめでとうございます🎉👏",
+    "x_url": "https://x.com/Smaru_kawagoe/status/2128408740764459462",
+    "store_handle": "smaru_kawagoe",
+    "store_x_url": "https://x.com/smaru_kawagoe",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-04T02:02:03Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYmgXbLbAAAgr-y?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYmgXbLbAAAgr-y?format=jpg&name=large",
+    "machine_id": "5c155c22-eedf-481e-824f-6b5d9073b0a7",
+    "store_id": "3917e74a54"
   }
 ]

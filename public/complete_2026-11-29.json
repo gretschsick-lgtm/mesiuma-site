@@ -351,6 +351,29 @@
     "store_id": "dd50e1f7e7"
   },
   {
+    "id": "d7ab58b033b1",
+    "date": "2026-11-29",
+    "time": "20:07",
+    "store": "スロットテキサス段原店",
+    "machine": "Lミリオンゴッド神々の軌跡",
+    "machine_type": "slot",
+    "slot_number": "",
+    "text": "こんばんは♪  さきほどコンプリート達成‼  今回の機種はこちら 　　↓　　　↓ #Lミリオンゴッド神々の軌跡 おめでとうございます🎊🎊  本日も２２時４５分頃まで営業中です🎶 また、明日も全館９時開店‼️  皆様のご来店心よりお待ちしております🥰",
+    "x_url": "https://x.com/SloTexasDanbara/status/2126996509216649300",
+    "store_handle": "slotexasdanbara",
+    "store_x_url": "https://x.com/slotexasdanbara",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-04T02:14:44Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYSb_PRa8AALgHJ?format=jpg&name=large",
+      "https://pbs.twimg.com/amplify_video_thumb/2126695105864343552/img/u7nYSRYqQy2rT4mk?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYSb_PRa8AALgHJ?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000004",
+    "store_id": "3e03550cdd"
+  },
+  {
     "id": "8a4b7e82b722",
     "date": "2026-11-29",
     "time": "19:41",
@@ -504,6 +527,50 @@
     "image_url": "https://pbs.twimg.com/media/HYSDkAkbkAAGlI8?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000029",
     "store_id": "ac9e0c0f5d"
+  },
+  {
+    "id": "2e3a4f147c4b",
+    "date": "2026-11-29",
+    "time": "18:16",
+    "store": "楽園川崎店",
+    "machine": "スマスロ北斗の拳転生の章2",
+    "machine_type": "slot",
+    "slot_number": "5030",
+    "text": "楽園川崎店です🎂  5030番台👊【スマスロ北斗の拳 転生の章2】👊 📸コンプリート機能作動の為📸 遊技台を停止させて頂きました‼️  #楽園川崎 #北斗転生2  #コンプリート",
+    "x_url": "https://x.com/kawasaki_rakuen/status/2126968522060533765",
+    "store_handle": "kawasaki_rakuen",
+    "store_x_url": "https://x.com/kawasaki_rakuen",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-04T02:00:13Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYSCR-zbMAALDSD?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYSCR-zbMAALDSD?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000001",
+    "store_id": "fe89782536"
+  },
+  {
+    "id": "8d7469f92771",
+    "date": "2026-11-29",
+    "time": "18:16",
+    "store": "楽園川崎店",
+    "machine": "スマスロ北斗の拳転生の章2",
+    "machine_type": "slot",
+    "slot_number": "",
+    "text": "楽園川崎店です🎂  5030番台👊【スマスロ北斗の拳 転生の章2】👊 📸コンプリート機能作動の為📸 遊技台を停止させて頂きました‼️  #楽園川崎 #北斗転生2  #コンプリート",
+    "x_url": "https://x.com/kawasaki_rakuen/status/2126968522060533765",
+    "store_handle": "kawasaki_rakuen",
+    "store_x_url": "https://x.com/kawasaki_rakuen",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-04T02:00:13Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYSCR-zbMAALDSD?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYSCR-zbMAALDSD?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000001",
+    "store_id": "fe89782536"
   },
   {
     "id": "8ffc16dbd669",
