@@ -47,6 +47,49 @@
     "store_id": "18425371bb"
   },
   {
+    "id": "ee9e7b1ffd57",
+    "date": "2026-12-03",
+    "time": "18:50",
+    "store": "マルハン橿原北店 おっちー店長",
+    "machine": "スマスロ攻殻機動隊",
+    "machine_type": "slot",
+    "slot_number": "827",
+    "text": "攻殻機動隊　827番台 コンプリート🎉  攻殻でコンプリートはすごい... おめでとうございます！",
+    "x_url": "https://x.com/billy_maruhan/status/2128426652132848060",
+    "store_handle": "billy_maruhan",
+    "store_x_url": "",
+    "manager_x_url": "https://x.com/billy_maruhan",
+    "source_account_type": "store_manager",
+    "collected_at": "2026-12-05T00:25:10Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYmwweZaAAANAJo?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYmwweZaAAANAJo?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000008"
+  },
+  {
+    "id": "82ee141190da",
+    "date": "2026-12-03",
+    "time": "18:44",
+    "store": "キコーナ鶴見",
+    "machine": "e東京喰種W",
+    "machine_type": "pachinko",
+    "slot_number": "",
+    "text": "e東京喰種Wにて コンプリート‼️  おめでとうございます🎊  #今日も感謝を込めて  #グランキコーナ鶴見",
+    "x_url": "https://x.com/gkicona_turumi/status/2128425245405258066",
+    "store_handle": "gkicona_turumi",
+    "store_x_url": "https://x.com/gkicona_turumi",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-05T00:25:01Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYmvc1La4AAArt8?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYmvc1La4AAArt8?format=jpg&name=large",
+    "machine_id": "c6514d9a-0dfc-4b7c-93d4-521a82c505c9",
+    "store_id": "cd7a76c703"
+  },
+  {
     "id": "8059a52774b3",
     "date": "2026-12-03",
     "time": "17:39",

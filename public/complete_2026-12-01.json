@@ -45,6 +45,51 @@
     "store_id": "f8132a1307"
   },
   {
+    "id": "7c2ce76763c1",
+    "date": "2026-12-01",
+    "time": "21:38",
+    "store": "テキサス段原店",
+    "machine": "eフィーバーキン肉マン",
+    "machine_type": "pachinko",
+    "slot_number": "258",
+    "text": "こんばんは‼️ ヤマリン です😎  　　#コンプリート 速報🎉   　　　　 ２５８番台 　　　 #ｅＦキン肉マン 　   ✨Congratulations✨  明日１２月２日水曜日も 全館朝9時オープン‼️ ご来店お待ちしております😌",
+    "x_url": "https://x.com/Texas_danbara/status/2127744209486791042",
+    "store_handle": "texas_danbara",
+    "store_x_url": "https://x.com/texas_danbara",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-05T00:25:24Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYdEE7za0AArD8o?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYdEE8AagAAqBmS?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYdEE7za0AArD8o?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000031",
+    "store_id": "cf70bb294d"
+  },
+  {
+    "id": "090d09296432",
+    "date": "2026-12-01",
+    "time": "21:15",
+    "store": "キコーナ鶴見",
+    "machine": "L戦国乙女5 業火を穿つ宿焔の双刃",
+    "machine_type": "slot",
+    "slot_number": "",
+    "text": "Ｌ戦国乙女５にて コンプリート‼️  おめでとうございます🥳 #今日も感謝を込めて  #グランキコーナ鶴見",
+    "x_url": "https://x.com/gkicona_turumi/status/2127738237259280417",
+    "store_handle": "gkicona_turumi",
+    "store_x_url": "https://x.com/gkicona_turumi",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-05T00:25:01Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYc96W9bgAEl2qr?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYc96W9bgAEl2qr?format=jpg&name=large",
+    "machine_id": "68dc490e-6079-4538-919d-7156151e6d7c",
+    "store_id": "cd7a76c703"
+  },
+  {
     "id": "3d92e4e0d8fb",
     "date": "2026-12-01",
     "time": "18:16",

@@ -22,6 +22,29 @@
     "store_id": "04138e2cd3"
   },
   {
+    "id": "27d5928913b8",
+    "date": "2026-12-02",
+    "time": "22:44",
+    "store": "マルハン袋井店",
+    "machine": "e東京喰種",
+    "machine_type": "pachinko",
+    "slot_number": "326",
+    "text": "326番台　e東京喰種　超デカ超一撃Ver  ㊗️コンプリート達成㊗️ おめでとうございます🎉",
+    "x_url": "https://x.com/maruhan_fukuroi/status/2128123064160530660",
+    "store_handle": "maruhan_fukuroi",
+    "store_x_url": "https://x.com/maruhan_fukuroi",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-05T00:25:08Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYicM1RbcAAZ_BE?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYbbSBGbYAAoFF_?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYicM1RbcAAZ_BE?format=jpg&name=large",
+    "machine_id": "b82cd024-1b5f-43cb-b717-b51184135f21",
+    "store_id": "1f0627c183"
+  },
+  {
     "id": "3aba3a375009",
     "date": "2026-12-02",
     "time": "22:42",
