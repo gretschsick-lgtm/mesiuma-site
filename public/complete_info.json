@@ -2614,6 +2614,28 @@
     "machine_id": "11111111-1111-1111-1111-000000000002"
   },
   {
+    "id": "c3b797b1604c",
+    "date": "2026-11-28",
+    "time": "18:53",
+    "store": "ウイング利府店",
+    "machine": "L革命機ヴァルヴレイヴ2",
+    "machine_type": "slot",
+    "slot_number": "535",
+    "text": "535番台　ヴァルヴレイヴ２ 🎉🎊✨コンプリート達成✨🎊🎉  『狙いを定めろ🎯』  本日も22:45分まで営業中💪 まだまだお待ちしてます🔥🔥🔥 #パチンコ　#スロット　#コンプリート #ヴァルヴレイヴ２",
+    "x_url": "https://x.com/wing_rifu/status/2126615373684576421",
+    "store_handle": "wing_rifu",
+    "store_x_url": "https://x.com/wing_rifu",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-05T03:24:42Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYNBWIEaAAAq4H1?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYNBWIEaAAAq4H1?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000002",
+    "store_id": "b04dfd4a2b"
+  },
+  {
     "id": "d295639d4812",
     "date": "2026-11-28",
     "time": "18:51",
@@ -2962,6 +2984,29 @@
     ],
     "image_url": "https://pbs.twimg.com/media/HYMoSvGbcAAzmZe?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000028"
+  },
+  {
+    "id": "efe4337f5285",
+    "date": "2026-11-28",
+    "time": "16:46",
+    "store": "コンコルド清水大曲店",
+    "machine": "e牙狼12",
+    "machine_type": "pachinko",
+    "slot_number": "",
+    "text": "🐬MARIN CONCORDE清水🐬   📢コンプリート速報📢  🐶e牙狼12🐶にて   コンプリート機能が作動いたしました‼️ 🎉おめでとうございます🎉  🌊この後のお時間もご来店お待ちしております🌊",
+    "x_url": "https://x.com/Concordeomagari/status/2126583404024262970",
+    "store_handle": "concordeomagari",
+    "store_x_url": "https://x.com/Concordeomagari",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-05T03:24:10Z",
+    "images": [
+      "https://pbs.twimg.com/amplify_video_thumb/2126582726186930176/img/1mxlWmZngzNqh0P7.jpg?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYMkEqIasAAX7ua?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/amplify_video_thumb/2126582726186930176/img/1mxlWmZngzNqh0P7.jpg?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000029",
+    "store_id": "5162fa58d2"
   },
   {
     "id": "07e2f14a3cc8",
