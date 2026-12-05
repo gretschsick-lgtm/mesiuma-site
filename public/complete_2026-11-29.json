@@ -1,28 +1,5 @@
 [
   {
-    "id": "6d82d039ea0c",
-    "date": "2026-11-29",
-    "time": "22:22",
-    "store": "ABC清水町長沢店",
-    "machine": "いざ！番長",
-    "machine_type": "slot",
-    "slot_number": "487",
-    "text": "こんばんは☺️  🎊 コンプリート速報 🎊  只今、20円スロット 487番台【Ｌいざ！番長】にて ✨コンプリート機能作動✨ おめでとうございます㊗️🎉👏",
-    "x_url": "https://x.com/ABC_nagasawa/status/2127030342636990946",
-    "store_handle": "abc_nagasawa",
-    "store_x_url": "",
-    "manager_x_url": "",
-    "source_account_type": "unknown",
-    "collected_at": "2026-12-05T21:59:28Z",
-    "images": [
-      "https://pbs.twimg.com/media/HYS6ZxEaYAAhQ-V?format=jpg&name=large",
-      "https://pbs.twimg.com/media/HYNR2A-a0AA1HaE?format=jpg&name=large"
-    ],
-    "image_url": "https://pbs.twimg.com/media/HYS6ZxEaYAAhQ-V?format=jpg&name=large",
-    "machine_id": "4f1e0833-9c1c-4b53-918b-90d3f3a5d0ed",
-    "store_id": "7cd69c82f0"
-  },
-  {
     "id": "18abb66be588",
     "date": "2026-11-29",
     "time": "22:04",
@@ -638,29 +615,6 @@
     "image_url": "https://pbs.twimg.com/media/HYR2DK6aIAADbUq?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000002",
     "store_id": "771f030669"
-  },
-  {
-    "id": "be816b75c48c",
-    "date": "2026-11-29",
-    "time": "17:04",
-    "store": "SUPER CONCORDE",
-    "machine": "e牙狼12",
-    "machine_type": "pachinko",
-    "slot_number": "736",
-    "text": "🎉コンプリート報告🎉 e牙狼12　736番台にて コンプリート機能が作動いたしました‼️ ご遊技されていた『HY』様  おめでとうございます😆  このあとのお時間もスパコンでお楽しみくださいませ♪",
-    "x_url": "https://x.com/SUPER_CONCORDE/status/2126950508833521720",
-    "store_handle": "super_concorde",
-    "store_x_url": "https://x.com/super_concorde",
-    "manager_x_url": "",
-    "source_account_type": "store_official",
-    "collected_at": "2026-12-05T21:59:28Z",
-    "images": [
-      "https://pbs.twimg.com/media/HYRyLBUbQAA9-qV?format=jpg&name=large",
-      "https://pbs.twimg.com/media/HYMQcjkasAAMP9Z?format=jpg&name=large"
-    ],
-    "image_url": "https://pbs.twimg.com/media/HYRyLBUbQAA9-qV?format=jpg&name=large",
-    "machine_id": "11111111-1111-1111-1111-000000000029",
-    "store_id": "94cb46d6fb"
   },
   {
     "id": "a4d7bda93b87",
