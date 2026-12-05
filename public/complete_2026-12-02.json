@@ -242,6 +242,29 @@
     "store_id": "de68290eab"
   },
   {
+    "id": "6c29d44cfe14",
+    "date": "2026-12-02",
+    "time": "19:50",
+    "store": "ピーアーク北千住エリア",
+    "machine": "L炎炎ノ消防隊2",
+    "machine_type": "slot",
+    "slot_number": "640",
+    "text": "12月2日（水） ピーアーク北千住SSS トリエス  640番台 L炎炎ノ消防隊2  コンプリート達成  らーとむ",
+    "x_url": "https://x.com/Kitasenjusss/status/2128079395294490719",
+    "store_handle": "kitasenjusss",
+    "store_x_url": "https://x.com/kitasenjusss",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-05T22:00:15Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYh07hSaQAAcmV0?format=jpg&name=large",
+      "https://pbs.twimg.com/amplify_video_thumb/2041742649577893891/img/VTFrO_9Z4ivoYGvb?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYh07hSaQAAcmV0?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000003",
+    "store_id": "8282115e87"
+  },
+  {
     "id": "32cba776826a",
     "date": "2026-12-02",
     "time": "19:45",
