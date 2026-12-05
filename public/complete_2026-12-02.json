@@ -88,6 +88,27 @@
     "machine_id": "11111111-1111-1111-1111-000000000028"
   },
   {
+    "id": "74b8dc18ff0f",
+    "date": "2026-12-02",
+    "time": "21:02",
+    "store": "記念橋南店",
+    "machine": "eフィーバーキン肉マン",
+    "machine_type": "pachinko",
+    "slot_number": "708",
+    "text": "eフィーバーキン肉マン ７０８番台  コンプリート機能発動しました！  明日の開放をお待ちください💪💪🐮🐮",
+    "x_url": "https://x.com/kimusankimu/status/2128097350279430398",
+    "store_handle": "kimusankimu",
+    "store_x_url": "",
+    "manager_x_url": "",
+    "source_account_type": "unknown",
+    "collected_at": "2026-12-05T02:27:08Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYiFKvNbIAACZot?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYiFKvNbIAACZot?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000031"
+  },
+  {
     "id": "9f23b802f4d2",
     "date": "2026-12-02",
     "time": "20:29",
