@@ -87,6 +87,49 @@
     "machine_id": "11111111-1111-1111-1111-000000000014"
   },
   {
+    "id": "f58b20c96248",
+    "date": "2026-12-05",
+    "time": "21:05",
+    "store": "ガーデンスロット上福岡",
+    "machine": "L真打吉宗",
+    "machine_type": "slot",
+    "slot_number": "142",
+    "text": "142番台 真打！吉宗 コンプリート達成👏 #ガーデンスロット上福岡",
+    "x_url": "https://x.com/g_kamifukuoka/status/2129185441626853604",
+    "store_handle": "g_kamifukuoka",
+    "store_x_url": "",
+    "manager_x_url": "",
+    "source_account_type": "unknown",
+    "collected_at": "2026-12-06T12:44:11Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYxil0lbQAAV-xv?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYxil0lbQAAV-xv?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000010"
+  },
+  {
+    "id": "44d3851f57d9",
+    "date": "2026-12-05",
+    "time": "20:50",
+    "store": "メガフェイス1450本山",
+    "machine": "スマスロ攻殻機動隊",
+    "machine_type": "slot",
+    "slot_number": "",
+    "text": "🚨 コンプリート速報 🚨  1⃣2⃣月5⃣日（土）  🌈 1 4 8 8 番台 🌈 🌟【 L 攻 殻 機 動 隊 】🌟 #コンプリート 達成です🎉  🎊おめでとうございます🎊  皆様のご来店お待ちしております😊  #メガフェイス1450本山 #L攻殻機動隊",
+    "x_url": "https://x.com/megaface_1450/status/2129181490345066568",
+    "store_handle": "megaface_1450",
+    "store_x_url": "https://x.com/megaface_1450",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-06T12:44:11Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYxZMWJbYAAi03x?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYxZMWJbYAAi03x?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000008",
+    "store_id": "44b996496f"
+  },
+  {
     "id": "89f1a0669561",
     "date": "2026-12-05",
     "time": "20:06",
@@ -107,6 +150,29 @@
     "image_url": "https://pbs.twimg.com/media/HYxVVWxbgAAXZb9?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000028",
     "store_id": "b42f5fe289"
+  },
+  {
+    "id": "44c38b8643ad",
+    "date": "2026-12-05",
+    "time": "19:31",
+    "store": "マルハン南アルプス店",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "179",
+    "text": "🎉コンプリート達成報告🎉  【ｅ牙狼12黄金騎士極限】179番台  👏おめでとうございます👏  この後のお時間もお楽しみください🎵",
+    "x_url": "https://x.com/Mminamialpsten/status/2129161721889874235",
+    "store_handle": "mminamialpsten",
+    "store_x_url": "",
+    "manager_x_url": "",
+    "source_account_type": "unknown",
+    "collected_at": "2026-12-06T12:44:27Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYxNSWOaMAEAppR?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYpvEWWawAAfrNl?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYxNSWOaMAEAppR?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "df15f3fa42"
   },
   {
     "id": "3385f1c04c61",
