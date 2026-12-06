@@ -21,6 +21,28 @@
     "machine_id": "11111111-1111-1111-1111-000000000028"
   },
   {
+    "id": "a4b5a317a532",
+    "date": "2026-12-05",
+    "time": "21:48",
+    "store": "ZENT可児店",
+    "machine": "eフィーバーキン肉マン",
+    "machine_type": "pachinko",
+    "slot_number": "",
+    "text": "eフィーバーキン肉マン コンプリート機能が作動しました📷 おめでとうございます🎊  #ZENT可児店",
+    "x_url": "https://x.com/ZENTkani/status/2129196109512036750",
+    "store_handle": "zentkani",
+    "store_x_url": "https://x.com/zentkani",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-06T01:25:49Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYxsY7SbAAAnSi2?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYxsY7SbAAAnSi2?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000031",
+    "store_id": "1a4b125e8f"
+  },
+  {
     "id": "dd89cb7d9ac7",
     "date": "2026-12-05",
     "time": "21:47",
@@ -85,6 +107,28 @@
     "image_url": "https://pbs.twimg.com/media/HYxVVWxbgAAXZb9?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000028",
     "store_id": "b42f5fe289"
+  },
+  {
+    "id": "3385f1c04c61",
+    "date": "2026-12-05",
+    "time": "18:58",
+    "store": "プラザ本店Ⅱ",
+    "machine": "L炎炎ノ消防隊2",
+    "machine_type": "slot",
+    "slot_number": "",
+    "text": "302番　L炎炎ノ消防隊2🔥  コンプリートおめでとうございます🎊🎊✨✨",
+    "x_url": "https://x.com/plaza0204/status/2129153381126357339",
+    "store_handle": "plaza0204",
+    "store_x_url": "https://x.com/plaza0204",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-06T01:22:01Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYxFto0aoAACxzc?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYxFto0aoAACxzc?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000003",
+    "store_id": "5e7b0db796"
   },
   {
     "id": "c27794abf09c",
