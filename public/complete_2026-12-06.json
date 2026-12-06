@@ -1,5 +1,27 @@
 [
   {
+    "id": "924fea15203c",
+    "date": "2026-12-06",
+    "time": "19:39",
+    "store": "ホームラン菰野店",
+    "machine": "スロット ソードアート・オンラインⅡ",
+    "machine_type": "slot",
+    "slot_number": "",
+    "text": "ホームラン菰野店より お知らせがございます。  本日 Lソードアート・オンラインⅡ  コンプリート機能が発動した為 遊技終了となります。  #コンプリート #コモホ #ホームラン菰野",
+    "x_url": "https://x.com/homerun_komono/status/2129526232354275700",
+    "store_handle": "homerun_komono",
+    "store_x_url": "https://x.com/homerun_komono",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-06T14:55:59Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY2Yzj9aoAAm6Nz?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY2Yzj9aoAAm6Nz?format=jpg&name=large",
+    "machine_id": "7f31c780-0a35-4301-ba71-a8d829fa79aa",
+    "store_id": "fc7cd3a3c8"
+  },
+  {
     "id": "8f5956b384bd",
     "date": "2026-12-06",
     "time": "15:15",

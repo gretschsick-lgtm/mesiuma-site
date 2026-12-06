@@ -1,5 +1,28 @@
 [
   {
+    "id": "efa47f6d0885",
+    "date": "2026-12-05",
+    "time": "23:22",
+    "store": "ABC甲府上阿原店",
+    "machine": "e東京喰種",
+    "machine_type": "pachinko",
+    "slot_number": "",
+    "text": "彼女お借りしますの一撃コンプから 閉店間際のギリギリセーフ‼ な、なんと最後はオススメe喰種でフィニッシュ💪 トリプルコンプリート‼わくわくが止まらない✨  明日も元気に営業します😁",
+    "x_url": "https://x.com/ABC_isawa/status/2129219925734748191",
+    "store_handle": "abc_isawa",
+    "store_x_url": "https://x.com/ABC_isawa",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-06T14:59:51Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYyCNovasAAHW1u?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYxeOoJbkAA2xYs?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYyCNovasAAHW1u?format=jpg&name=large",
+    "machine_id": "b82cd024-1b5f-43cb-b717-b51184135f21",
+    "store_id": "e936860a27"
+  },
+  {
     "id": "89695ddf7d3e",
     "date": "2026-12-05",
     "time": "22:20",
