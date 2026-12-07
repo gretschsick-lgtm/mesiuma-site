@@ -88,6 +88,54 @@
     "machine_id": "11111111-1111-1111-1111-000000000004"
   },
   {
+    "id": "82a6b17115a3",
+    "date": "2026-12-06",
+    "time": "00:11",
+    "store": "SAKURA有田店",
+    "machine": "e東京喰種",
+    "machine_type": "pachinko",
+    "slot_number": "",
+    "text": "🌸12/5出玉紹介🌸   e東京喰種 超一撃 🎉コンプリート達成🎉  🦁 L獣王 15,000枚 👁️ 東京喰種 10,000枚 👁️ 東京喰種 10,000枚 👁️ 東京喰種 7,500枚 👁️ 東京喰種 6,300枚 👁️ 東京喰種 5,500枚 🚂 カバネリ海門 5,500枚 🚤 モンキーターンⅤ 5,500枚  ご来店ありがとうございました！",
+    "x_url": "https://x.com/sakura3arita3/status/2129232114566774786",
+    "store_handle": "sakura3arita3",
+    "store_x_url": "https://x.com/sakura3arita3",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-07T01:38:36Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYyNSxGakAEspM7?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYyNSxAaAAEYUjB?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYyNSxPasAA9jlg?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYyNSxGakAEspM7?format=jpg&name=large",
+    "machine_id": "b82cd024-1b5f-43cb-b717-b51184135f21",
+    "store_id": "50ffaf7e81"
+  },
+  {
+    "id": "e34db8eaedff",
+    "date": "2026-12-06",
+    "time": "00:11",
+    "store": "SAKURA有田店",
+    "machine": "モンキーターンV",
+    "machine_type": "slot",
+    "slot_number": "",
+    "text": "🌸12/5出玉紹介🌸   e東京喰種 超一撃 🎉コンプリート達成🎉  🦁 L獣王 15,000枚 👁️ 東京喰種 10,000枚 👁️ 東京喰種 10,000枚 👁️ 東京喰種 7,500枚 👁️ 東京喰種 6,300枚 👁️ 東京喰種 5,500枚 🚂 カバネリ海門 5,500枚 🚤 モンキーターンⅤ 5,500枚  ご来店ありがとうございました！",
+    "x_url": "https://x.com/sakura3arita3/status/2129232114566774786",
+    "store_handle": "sakura3arita3",
+    "store_x_url": "https://x.com/sakura3arita3",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-07T01:38:36Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYyNSxGakAEspM7?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYyNSxAaAAEYUjB?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYyNSxPasAA9jlg?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYyNSxGakAEspM7?format=jpg&name=large",
+    "machine_id": "98adbcbb-6708-4b72-892a-e5c8d19e30b0",
+    "store_id": "50ffaf7e81"
+  },
+  {
     "id": "efa47f6d0885",
     "date": "2026-12-05",
     "time": "23:22",
@@ -242,6 +290,51 @@
     "store_id": "58111f872e"
   },
   {
+    "id": "c2f54b12916d",
+    "date": "2026-12-05",
+    "time": "21:45",
+    "store": "ABC清水町長沢店",
+    "machine": "L戦国乙女5 業火を穿つ宿焔の双刃",
+    "machine_type": "slot",
+    "slot_number": "745",
+    "text": "こんばんは☺️ ＼🎉コンプリート速報🎉／  先程、 🔥20円スロット 745番台🔥 【Ｌ戦国乙女5】にて 🎊コンプリート達成いたしました🎊 ✨おめでとうございます✨ ただいま長沢店は周年月間‼️ 明日以降もぜひ長沢店で お楽しみください😊",
+    "x_url": "https://x.com/ABC_nagasawa/status/2129195572691358162",
+    "store_handle": "abc_nagasawa",
+    "store_x_url": "",
+    "manager_x_url": "",
+    "source_account_type": "unknown",
+    "collected_at": "2026-12-07T01:35:35Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYxr-bCasAAlaJL?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYsW56TbkAEwNMS?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYxr-bCasAAlaJL?format=jpg&name=large",
+    "machine_id": "68dc490e-6079-4538-919d-7156151e6d7c",
+    "store_id": "7cd69c82f0"
+  },
+  {
+    "id": "a03af607c1d0",
+    "date": "2026-12-05",
+    "time": "21:34",
+    "store": "マルハンメガシティ柏",
+    "machine": "L戦国乙女5 業火を穿つ宿焔の双刃",
+    "machine_type": "slot",
+    "slot_number": "1115",
+    "text": "👑マルハンメガシティ柏👑 ✨👑新店長就任👑✨  📢コンプリート速報㊗　 1115番台 　戦国乙女5 からコンプリート！！ おめでとうございます🎊",
+    "x_url": "https://x.com/maruhankashiwa/status/2129192627249807509",
+    "store_handle": "maruhankashiwa",
+    "store_x_url": "https://x.com/maruhankashiwa",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-07T01:35:35Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYxpWcKbgAA0wl-?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYxpWcKbgAA0wl-?format=jpg&name=large",
+    "machine_id": "68dc490e-6079-4538-919d-7156151e6d7c",
+    "store_id": "e5e18632fd"
+  },
+  {
     "id": "576d522394f5",
     "date": "2026-12-05",
     "time": "21:09",
@@ -304,6 +397,27 @@
     "image_url": "https://pbs.twimg.com/media/HYxZMWJbYAAi03x?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000008",
     "store_id": "44b996496f"
+  },
+  {
+    "id": "409b73440db0",
+    "date": "2026-12-05",
+    "time": "20:18",
+    "store": "弘前安原店",
+    "machine": "スマスロ北斗の拳転生の章2",
+    "machine_type": "slot",
+    "slot_number": "96",
+    "text": "マルハン弘前安原店です！ 12/5（土）20時  96番台 Ｌ　スマスロ北斗の拳　転生の章２　ＭＷ  コンプリート達成 おめでとうございます！",
+    "x_url": "https://x.com/maruhantencho70/status/2129173494940500025",
+    "store_handle": "maruhantencho70",
+    "store_x_url": "",
+    "manager_x_url": "",
+    "source_account_type": "unknown",
+    "collected_at": "2026-12-07T01:35:19Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYxW1VrbMAANV6P?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYxW1VrbMAANV6P?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000001"
   },
   {
     "id": "89f1a0669561",
@@ -528,6 +642,29 @@
     "store_id": "85ed302b85"
   },
   {
+    "id": "782e8fe571da",
+    "date": "2026-12-04",
+    "time": "22:35",
+    "store": "ホール長後店",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "236",
+    "text": "閉店ギリギリの達成‼ 236番台　#e牙狼12黄金騎士極限 🎊コンプリート達成🎊 やっぱ #グランド。他もある。でも、結局ここ。 #コンプ　#パチンコ",
+    "x_url": "https://x.com/grand_chogo/status/2128845577773547549",
+    "store_handle": "grand_chogo",
+    "store_x_url": "https://x.com/grand_chogo",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-07T01:49:47Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYstqjybcAAu78J?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYstuaAbwAAXEsE?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYstqjybcAAu78J?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "4ccd1ee56f"
+  },
+  {
     "id": "e5c700aa1656",
     "date": "2026-12-04",
     "time": "22:12",
@@ -676,6 +813,28 @@
     "image_url": "https://pbs.twimg.com/media/HYr8h7oaAAEdSxQ?format=jpg&name=large",
     "machine_id": "7f31c780-0a35-4301-ba71-a8d829fa79aa",
     "store_id": "57d1273428"
+  },
+  {
+    "id": "b36fde673322",
+    "date": "2026-12-04",
+    "time": "18:33",
+    "store": "マルハンメガシティ柏",
+    "machine": "e牙狼12",
+    "machine_type": "pachinko",
+    "slot_number": "",
+    "text": "👑マルハンメガシティ柏👑 パチンコ・スロット地域最大級設置  ㊗コンプリート速報㊗ 📢4番台　e牙狼12 ご遊技のお客様！  一撃コンプリート達成Σ(ﾟДﾟ) 🎊おめでとうございます🎊",
+    "x_url": "https://x.com/maruhankashiwa/status/2128784675338588201",
+    "store_handle": "maruhankashiwa",
+    "store_x_url": "https://x.com/maruhankashiwa",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-07T01:35:43Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYr2Qs7aoAAiZ6x?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYr2Qs7aoAAiZ6x?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000029",
+    "store_id": "e5e18632fd"
   },
   {
     "id": "04bdb01ba3ea",

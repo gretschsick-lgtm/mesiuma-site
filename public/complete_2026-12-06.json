@@ -86,5 +86,53 @@
     ],
     "image_url": "https://pbs.twimg.com/media/HY1cEAhbMAEapDm?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000004"
+  },
+  {
+    "id": "82a6b17115a3",
+    "date": "2026-12-06",
+    "time": "00:11",
+    "store": "SAKURA有田店",
+    "machine": "e東京喰種",
+    "machine_type": "pachinko",
+    "slot_number": "",
+    "text": "🌸12/5出玉紹介🌸   e東京喰種 超一撃 🎉コンプリート達成🎉  🦁 L獣王 15,000枚 👁️ 東京喰種 10,000枚 👁️ 東京喰種 10,000枚 👁️ 東京喰種 7,500枚 👁️ 東京喰種 6,300枚 👁️ 東京喰種 5,500枚 🚂 カバネリ海門 5,500枚 🚤 モンキーターンⅤ 5,500枚  ご来店ありがとうございました！",
+    "x_url": "https://x.com/sakura3arita3/status/2129232114566774786",
+    "store_handle": "sakura3arita3",
+    "store_x_url": "https://x.com/sakura3arita3",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-07T01:38:36Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYyNSxGakAEspM7?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYyNSxAaAAEYUjB?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYyNSxPasAA9jlg?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYyNSxGakAEspM7?format=jpg&name=large",
+    "machine_id": "b82cd024-1b5f-43cb-b717-b51184135f21",
+    "store_id": "50ffaf7e81"
+  },
+  {
+    "id": "e34db8eaedff",
+    "date": "2026-12-06",
+    "time": "00:11",
+    "store": "SAKURA有田店",
+    "machine": "モンキーターンV",
+    "machine_type": "slot",
+    "slot_number": "",
+    "text": "🌸12/5出玉紹介🌸   e東京喰種 超一撃 🎉コンプリート達成🎉  🦁 L獣王 15,000枚 👁️ 東京喰種 10,000枚 👁️ 東京喰種 10,000枚 👁️ 東京喰種 7,500枚 👁️ 東京喰種 6,300枚 👁️ 東京喰種 5,500枚 🚂 カバネリ海門 5,500枚 🚤 モンキーターンⅤ 5,500枚  ご来店ありがとうございました！",
+    "x_url": "https://x.com/sakura3arita3/status/2129232114566774786",
+    "store_handle": "sakura3arita3",
+    "store_x_url": "https://x.com/sakura3arita3",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-07T01:38:36Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYyNSxGakAEspM7?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYyNSxAaAAEYUjB?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYyNSxPasAA9jlg?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYyNSxGakAEspM7?format=jpg&name=large",
+    "machine_id": "98adbcbb-6708-4b72-892a-e5c8d19e30b0",
+    "store_id": "50ffaf7e81"
   }
 ]

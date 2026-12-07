@@ -22,6 +22,29 @@
     "store_id": "85ed302b85"
   },
   {
+    "id": "782e8fe571da",
+    "date": "2026-12-04",
+    "time": "22:35",
+    "store": "ホール長後店",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "236",
+    "text": "閉店ギリギリの達成‼ 236番台　#e牙狼12黄金騎士極限 🎊コンプリート達成🎊 やっぱ #グランド。他もある。でも、結局ここ。 #コンプ　#パチンコ",
+    "x_url": "https://x.com/grand_chogo/status/2128845577773547549",
+    "store_handle": "grand_chogo",
+    "store_x_url": "https://x.com/grand_chogo",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-07T01:49:47Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYstqjybcAAu78J?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYstuaAbwAAXEsE?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYstqjybcAAu78J?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "4ccd1ee56f"
+  },
+  {
     "id": "e5c700aa1656",
     "date": "2026-12-04",
     "time": "22:12",
@@ -170,6 +193,28 @@
     "image_url": "https://pbs.twimg.com/media/HYr8h7oaAAEdSxQ?format=jpg&name=large",
     "machine_id": "7f31c780-0a35-4301-ba71-a8d829fa79aa",
     "store_id": "57d1273428"
+  },
+  {
+    "id": "b36fde673322",
+    "date": "2026-12-04",
+    "time": "18:33",
+    "store": "マルハンメガシティ柏",
+    "machine": "e牙狼12",
+    "machine_type": "pachinko",
+    "slot_number": "",
+    "text": "👑マルハンメガシティ柏👑 パチンコ・スロット地域最大級設置  ㊗コンプリート速報㊗ 📢4番台　e牙狼12 ご遊技のお客様！  一撃コンプリート達成Σ(ﾟДﾟ) 🎊おめでとうございます🎊",
+    "x_url": "https://x.com/maruhankashiwa/status/2128784675338588201",
+    "store_handle": "maruhankashiwa",
+    "store_x_url": "https://x.com/maruhankashiwa",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-07T01:35:43Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYr2Qs7aoAAiZ6x?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYr2Qs7aoAAiZ6x?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000029",
+    "store_id": "e5e18632fd"
   },
   {
     "id": "04bdb01ba3ea",

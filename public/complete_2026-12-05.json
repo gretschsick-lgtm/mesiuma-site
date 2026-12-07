@@ -154,6 +154,51 @@
     "store_id": "58111f872e"
   },
   {
+    "id": "c2f54b12916d",
+    "date": "2026-12-05",
+    "time": "21:45",
+    "store": "ABC清水町長沢店",
+    "machine": "L戦国乙女5 業火を穿つ宿焔の双刃",
+    "machine_type": "slot",
+    "slot_number": "745",
+    "text": "こんばんは☺️ ＼🎉コンプリート速報🎉／  先程、 🔥20円スロット 745番台🔥 【Ｌ戦国乙女5】にて 🎊コンプリート達成いたしました🎊 ✨おめでとうございます✨ ただいま長沢店は周年月間‼️ 明日以降もぜひ長沢店で お楽しみください😊",
+    "x_url": "https://x.com/ABC_nagasawa/status/2129195572691358162",
+    "store_handle": "abc_nagasawa",
+    "store_x_url": "",
+    "manager_x_url": "",
+    "source_account_type": "unknown",
+    "collected_at": "2026-12-07T01:35:35Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYxr-bCasAAlaJL?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYsW56TbkAEwNMS?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYxr-bCasAAlaJL?format=jpg&name=large",
+    "machine_id": "68dc490e-6079-4538-919d-7156151e6d7c",
+    "store_id": "7cd69c82f0"
+  },
+  {
+    "id": "a03af607c1d0",
+    "date": "2026-12-05",
+    "time": "21:34",
+    "store": "マルハンメガシティ柏",
+    "machine": "L戦国乙女5 業火を穿つ宿焔の双刃",
+    "machine_type": "slot",
+    "slot_number": "1115",
+    "text": "👑マルハンメガシティ柏👑 ✨👑新店長就任👑✨  📢コンプリート速報㊗　 1115番台 　戦国乙女5 からコンプリート！！ おめでとうございます🎊",
+    "x_url": "https://x.com/maruhankashiwa/status/2129192627249807509",
+    "store_handle": "maruhankashiwa",
+    "store_x_url": "https://x.com/maruhankashiwa",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-07T01:35:35Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYxpWcKbgAA0wl-?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYxpWcKbgAA0wl-?format=jpg&name=large",
+    "machine_id": "68dc490e-6079-4538-919d-7156151e6d7c",
+    "store_id": "e5e18632fd"
+  },
+  {
     "id": "576d522394f5",
     "date": "2026-12-05",
     "time": "21:09",
@@ -216,6 +261,27 @@
     "image_url": "https://pbs.twimg.com/media/HYxZMWJbYAAi03x?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000008",
     "store_id": "44b996496f"
+  },
+  {
+    "id": "409b73440db0",
+    "date": "2026-12-05",
+    "time": "20:18",
+    "store": "弘前安原店",
+    "machine": "スマスロ北斗の拳転生の章2",
+    "machine_type": "slot",
+    "slot_number": "96",
+    "text": "マルハン弘前安原店です！ 12/5（土）20時  96番台 Ｌ　スマスロ北斗の拳　転生の章２　ＭＷ  コンプリート達成 おめでとうございます！",
+    "x_url": "https://x.com/maruhantencho70/status/2129173494940500025",
+    "store_handle": "maruhantencho70",
+    "store_x_url": "",
+    "manager_x_url": "",
+    "source_account_type": "unknown",
+    "collected_at": "2026-12-07T01:35:19Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYxW1VrbMAANV6P?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYxW1VrbMAANV6P?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000001"
   },
   {
     "id": "89f1a0669561",
