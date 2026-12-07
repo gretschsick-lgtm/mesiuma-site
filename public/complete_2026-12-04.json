@@ -45,6 +45,27 @@
     "store_id": "4ccd1ee56f"
   },
   {
+    "id": "8902c63baf26",
+    "date": "2026-12-04",
+    "time": "22:16",
+    "store": "スーパーD'ステーション39筑紫野店",
+    "machine": "チバリヨ2",
+    "machine_type": "slot",
+    "slot_number": "1729",
+    "text": "🎉㊗️速報㊗️🎉   ✨1729番台✨   🔥Lチバリヨ2🔥  🎉✨コンプリート達成🎉✨  本日2台目😮 ご遊技されていたお客様、おめでとうございます！！ #Dステ  #筑紫野 #コンプリート",
+    "x_url": "https://x.com/sd_chikushino/status/2128840922838577339",
+    "store_handle": "sd_chikushino",
+    "store_x_url": "https://x.com/sd_chikushino",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-07T09:41:48Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYspf62bkAABIHC?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYspf62bkAABIHC?format=jpg&name=large",
+    "machine_id": "ff193d7c-5528-42f1-a2dc-8c18400b4912"
+  },
+  {
     "id": "e5c700aa1656",
     "date": "2026-12-04",
     "time": "22:12",
@@ -64,6 +85,27 @@
     ],
     "image_url": "https://pbs.twimg.com/media/HYsodo3agAA3K9i?format=jpg&name=large",
     "machine_id": "7f31c780-0a35-4301-ba71-a8d829fa79aa"
+  },
+  {
+    "id": "ca1f62c8dee2",
+    "date": "2026-12-04",
+    "time": "21:41",
+    "store": "10時開店",
+    "machine": "チバリヨ2",
+    "machine_type": "slot",
+    "slot_number": "584",
+    "text": "㊗️コンプリート情報㊗️ 21：00 Ｌチバリヨ２ 584番台 コンプリート達成👏👏👏 おめでとうございます🎉🎉🎉 #コンプリート #パラッツォ川越 #チバリヨ",
+    "x_url": "https://x.com/palazzo_kawagoe/status/2128831953935966654",
+    "store_handle": "palazzo_kawagoe",
+    "store_x_url": "https://x.com/palazzo_kawagoe",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-07T09:41:48Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYsW1NebkAEfl0y?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYsW1NebkAEfl0y?format=jpg&name=large",
+    "machine_id": "ff193d7c-5528-42f1-a2dc-8c18400b4912"
   },
   {
     "id": "473e2474b015",

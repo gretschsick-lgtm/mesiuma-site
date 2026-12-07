@@ -22,6 +22,28 @@
     "store_id": "ad0ceba11b"
   },
   {
+    "id": "3dc0de249dc8",
+    "date": "2026-12-06",
+    "time": "22:26",
+    "store": "マルハンメガシティ静岡",
+    "machine": "Lミリオンゴッド神々の軌跡",
+    "machine_type": "slot",
+    "slot_number": "788",
+    "text": "788番台　スマスロ ミリオンゴッド‐神々の軌跡‐ ㊗️コンプリート達成㊗ 🎊おめでとうございます🎊 ✨明日も是非！お待ちしております✨",
+    "x_url": "https://x.com/maruhanmegacity/status/2129568052320895277",
+    "store_handle": "maruhanmegacity",
+    "store_x_url": "https://x.com/maruhanmegacity",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-07T09:44:40Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY2-12CbkAAq0x_?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY2-12CbkAAq0x_?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000004",
+    "store_id": "cd9395b6ca"
+  },
+  {
     "id": "00e09ef3f7ea",
     "date": "2026-12-06",
     "time": "21:24",
@@ -66,6 +88,28 @@
     "store_id": "fc7cd3a3c8"
   },
   {
+    "id": "5221e569507d",
+    "date": "2026-12-06",
+    "time": "18:50",
+    "store": "ビックマーチ伊勢崎店",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "",
+    "text": "二度目のこんばんは🌛 ビックマーチ伊勢崎店です！  1台目のコンプリート達成からすぐに🤣  【e牙狼12黄金騎士極限】 にてコンプリート達成致しました🎉  コンプリートされた方、  おめでとうございます❣️  このあとのお時間もお待ちしております！  #ビックマーチ伊勢崎 #コンプリート #牙狼12",
+    "x_url": "https://x.com/bm_isesaki/status/2129513784737968367",
+    "store_handle": "bm_isesaki",
+    "store_x_url": "https://x.com/bm_isesaki",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-07T09:57:15Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY2NemHaoAA5sAw?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY2NemHaoAA5sAw?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "3c6c23c24f"
+  },
+  {
     "id": "8f5956b384bd",
     "date": "2026-12-06",
     "time": "15:15",
@@ -86,6 +130,28 @@
     ],
     "image_url": "https://pbs.twimg.com/media/HY1cEAhbMAEapDm?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000004"
+  },
+  {
+    "id": "ffdb0ef96d34",
+    "date": "2026-12-06",
+    "time": "09:40",
+    "store": "ダイナム栃木佐野高萩店Since2015.12.05",
+    "machine": "L革命機ヴァルヴレイヴ2",
+    "machine_type": "slot",
+    "slot_number": "122",
+    "text": "ジャジャジャジャーン😊 昨日12/5🎂誕生日🎂のご来店誠にありがとうございました🎉 なんと‼️ 122番台 #ヴァルヴレイヴ２ コンプリート👏 おめでとうございます🎉 そして閉店後の店内の様子もこんな感じ～☺️  【毎日色んな楽しさを】 本日のご来店もお待ちしております🥰 #ダイナム  #コンプリート",
+    "x_url": "https://x.com/dynam_00411/status/2129375483687235775",
+    "store_handle": "dynam_00411",
+    "store_x_url": "https://x.com/dynam_00411",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-07T09:58:10Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY0NBgEasAAR_Wm?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HY0NFJxbkAA1xPR?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY0NBgEasAAR_Wm?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000002"
   },
   {
     "id": "82a6b17115a3",
