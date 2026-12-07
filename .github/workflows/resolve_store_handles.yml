@@ -119,7 +119,9 @@ jobs:
             git reset --hard origin/main
 
             python3 -m py_compile scripts/resolve_store_handles.py scripts/test_store_handles_resolution.py
-            python3 scripts/test_store_handles_resolution.py
+            # 分類「前」ゲート: 実装回帰 + 構造安全性のみ。未分類(verification_status 欠落)は
+            # 構造破損ではなく本 job が解消する対象なので、ここでは要求しない（自己ロック解消）。
+            python3 scripts/test_store_handles_resolution.py --pre-classify
 
             set +e
             GATE_OUT=$(python3 /tmp/drift_gate.py gate); GATE_RC=$?
@@ -143,6 +145,7 @@ jobs:
 
             cp public/store_handles.json /tmp/store_handles.bak
             python3 scripts/resolve_store_handles.py --write
+            # 分類「後」品質監査: 引数なし=全件(未分類ゼロ含む)。未分類が残れば失敗し commit/push しない。
             python3 scripts/test_store_handles_resolution.py
 
             set +e

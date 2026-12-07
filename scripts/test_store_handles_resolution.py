@@ -18,6 +18,14 @@
      - manager 型は verified に混入しない（KPI 除外）
 
 実行: python3 scripts/test_store_handles_resolution.py  （成功 exit 0 / 失敗 exit 1）
+
+モード（自己ロック解消: 分類前の安全性チェックと分類後の品質監査を分離）:
+  （引数なし）      A,D,E,B + C(安全性) + C(品質監査) の全件。従来と同一の挙動。
+  --pre-classify    A,D,E,B + C(安全性のみ)。分類処理の「開始前」ゲート用。
+                    未分類(verification_status 欠落)は構造破損ではないので失敗にしない。
+                    JSON破損・不正type/status・重複キー・分類済みデータの破損は失敗にする。
+  --quality-audit   C(品質監査のみ)。分類処理の「完了後」に未分類ゼロを要求する。
+環境変数 STORE_HANDLES_PATH で C の対象 JSON を差し替え可能（回帰テスト用・既定は実データ）。
 """
 import os
 import sys
@@ -263,47 +271,121 @@ def test_B_apply_meta():
        "元 dict を破壊しない（非破壊マージ）")
 
 
-def test_C_real():
-    print("[C] 実 store_handles.json 出力不変条件")
-    p = ROOT / "public" / "store_handles.json"
-    d = json.load(open(p, encoding="utf-8"))
-    store_entries = {h: v for h, v in d.items() if isinstance(v, dict) and v.get("type") == "store"}
-    unclassified = [h for h, v in store_entries.items() if "verification_status" not in v]
-    ok(not unclassified, "store型 handle は全件分類済（未分類ゼロ）", f"{len(unclassified)}件未分類")
+VALID_TYPES = {"store", "manager", None}
+VALID_STATUS = {"verified", "candidate", "rejected", "excluded", "excluded_manager"}
+_VALID_EV = {"canonical_x_url", "official_chain_site", "official_store_site"}
 
-    verified = {h: v for h, v in d.items() if v.get("verification_status") == "verified"}
-    # verified の evidence は Tier A（公式サイト/チェーン/canonical x_url）のいずれか
-    _VALID_EV = {"canonical_x_url", "official_chain_site", "official_store_site"}
-    bad_v = [h for h, v in verified.items()
-             if not v.get("store_id") or v.get("evidence_type") not in _VALID_EV]
-    ok(not bad_v, "verified は store_id あり & Tier A evidence", f"{len(bad_v)}件")
-    # 公式サイト根拠の verified は evidence_url 必須
-    bad_url = [h for h, v in verified.items()
-               if v.get("evidence_type") in ("official_chain_site", "official_store_site")
-               and not v.get("evidence_url")]
-    ok(not bad_url, "公式サイト根拠 verified は evidence_url あり", f"{len(bad_url)}件")
 
-    # verified store_id ごと canonical_handle=true は 1 件
+def _no_dup_pairs(pairs):
+    keys = [k for k, _ in pairs]
+    dup = [k for k, c in collections.Counter(keys).items() if c > 1]
+    if dup:
+        raise ValueError(f"重複キー: {dup[:5]}")
+    return dict(pairs)
+
+
+def load_handles_strict(path):
+    """JSON 構造破損・重複キーを検出して読み込む。失敗時は ValueError。"""
+    try:
+        d = json.loads(Path(path).read_text(encoding="utf-8"), object_pairs_hook=_no_dup_pairs)
+    except (OSError, json.JSONDecodeError, UnicodeDecodeError) as e:
+        raise ValueError(f"JSON 読込不可: {e}")
+    if not isinstance(d, dict):
+        raise ValueError("トップレベルが object ではない")
+    return d
+
+
+def find_unclassified(d):
+    """store 型で verification_status 欠落のもの（＝未分類。構造破損ではない）。"""
+    return [h for h, v in d.items()
+            if isinstance(v, dict) and v.get("type") == "store" and "verification_status" not in v]
+
+
+def check_safety(d):
+    """分類前に満たすべき構造的安全条件。(category, message) の list を返す（未分類は含めない）。"""
+    bad = []
+    for h, v in d.items():
+        if not isinstance(v, dict):
+            bad.append(("schema", f"{h}: dict ではない")); continue
+        if v.get("type") not in VALID_TYPES:
+            bad.append(("schema", f"{h}: 不正type={v.get('type')!r}"))
+        if "verification_status" in v and v["verification_status"] not in VALID_STATUS:
+            bad.append(("schema", f"{h}: 不正verification_status={v['verification_status']!r}"))
+        if not isinstance(v.get("x_url"), str) or not v.get("x_url"):
+            bad.append(("schema", f"{h}: x_url 欠落"))
+    verified = {h: v for h, v in d.items() if isinstance(v, dict) and v.get("verification_status") == "verified"}
+    for h, v in verified.items():
+        if not v.get("store_id") or v.get("evidence_type") not in _VALID_EV:
+            bad.append(("verified", f"{h}: verified が store_id/Tier A evidence を欠く"))
+        if v.get("evidence_type") in ("official_chain_site", "official_store_site") and not v.get("evidence_url"):
+            bad.append(("evurl", f"{h}: 公式サイト根拠 verified が evidence_url 欠落"))
     per = collections.defaultdict(list)
     for h, v in verified.items():
-        per[v["store_id"]].append(v.get("canonical_handle"))
-    multi_true = {sid: cs for sid, cs in per.items() if sum(1 for c in cs if c) != 1}
-    ok(not multi_true, "verified store_idごと canonical_handle=true は1件", f"{len(multi_true)}店 不正")
+        if v.get("store_id"):
+            per[v["store_id"]].append(v.get("canonical_handle"))
+    for sid, cs in per.items():
+        if sum(1 for c in cs if c) != 1:
+            bad.append(("canon", f"store_id={sid}: canonical_handle=true が1件でない"))
+    for h, v in d.items():
+        if isinstance(v, dict) and v.get("type") == "manager" and v.get("verification_status") == "verified":
+            bad.append(("mgr", f"{h}: manager が verified に混入"))
+    return bad
 
-    # manager 型は verified に混入しない
-    mgr_verified = [h for h, v in d.items() if v.get("type") == "manager" and v.get("verification_status") == "verified"]
-    ok(not mgr_verified, "manager型は verified に混入しない（KPI除外）", f"{len(mgr_verified)}件")
 
-    verified_ids = {v["store_id"] for v in verified.values()}
-    print(f"    （参考）verified handle {len(verified)} / verified unique store_id {len(verified_ids)}）")
+def _real_path():
+    return Path(os.environ.get("STORE_HANDLES_PATH") or (ROOT / "public" / "store_handles.json"))
+
+
+def test_C_safety():
+    print("[C-safety] 実 store_handles.json 構造安全性（分類前ゲート・未分類は許容）")
+    try:
+        d = load_handles_strict(_real_path())
+    except ValueError as e:
+        ok(False, "JSON 構造（読込・重複キー）", str(e)); return
+    ok(True, "JSON 構造（読込・重複キー）")
+    bad = check_safety(d)
+    for cat, label in (("schema", "type/verification_status の許可値・x_url 必須（スキーマ）"),
+                       ("verified", "verified は store_id あり & Tier A evidence"),
+                       ("evurl", "公式サイト根拠 verified は evidence_url あり"),
+                       ("canon", "verified store_idごと canonical_handle=true は1件"),
+                       ("mgr", "manager型は verified に混入しない（KPI除外）")):
+        m = [x for c, x in bad if c == cat]
+        ok(not m, label, f"{len(m)}件 例:{m[:3]}")
+    verified = [v for v in d.values() if isinstance(v, dict) and v.get("verification_status") == "verified"]
+    print(f"    （参考）verified handle {len(verified)} / verified unique store_id "
+          f"{len({v.get('store_id') for v in verified})}）")
+
+
+def test_C_quality():
+    print("[C-quality] 実 store_handles.json 品質監査（分類後ゲート・未分類ゼロ必須）")
+    try:
+        d = load_handles_strict(_real_path())
+    except ValueError as e:
+        ok(False, "JSON 構造（読込・重複キー）", str(e)); return
+    unclassified = find_unclassified(d)
+    ok(not unclassified, "store型 handle は全件分類済（未分類ゼロ）", f"{len(unclassified)}件未分類")
+
+
+def test_C_real():
+    test_C_safety()
+    test_C_quality()
 
 
 def main():
-    test_A_classify()
-    test_D_preserve_store_id()
-    test_E_rejected_durability()
-    test_B_apply_meta()
-    test_C_real()
+    mode = sys.argv[1] if len(sys.argv) > 1 else ""
+    if mode not in ("", "--pre-classify", "--quality-audit"):
+        print(f"unknown mode: {mode}"); sys.exit(2)
+    if mode == "--quality-audit":
+        test_C_quality()
+    else:
+        test_A_classify()
+        test_D_preserve_store_id()
+        test_E_rejected_durability()
+        test_B_apply_meta()
+        if mode == "--pre-classify":
+            test_C_safety()
+        else:
+            test_C_real()
     print(f"\n=> PASS={PASS} FAIL={FAIL}")
     sys.exit(1 if FAIL else 0)
 
