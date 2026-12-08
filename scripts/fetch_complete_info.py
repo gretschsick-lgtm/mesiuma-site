@@ -101,6 +101,12 @@ def write_quality_summary(path) -> bool:
                 "git_sha":    os.environ.get("GITHUB_SHA"),
             },
         }
+        try:  # CC-HEALTH-1: counts とは別セクション（merge は counts のみ合算するため影響なし）
+            _hs = _HEALTH.summary()
+            if not _CH.assert_no_secret_material(_hs):
+                payload["health"] = _hs
+        except Exception:
+            pass
         Path(path).write_text(
             json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True),
             encoding="utf-8",
@@ -109,6 +115,63 @@ def write_quality_summary(path) -> bool:
     except Exception as e:
         log(f"⚠️  Quality summary 書き込みエラー（collector には影響なし）: {e}")
         return False
+
+# ---------------------------------------------------------------------------
+# CC-HEALTH-1: 収集の取得状態・job 品質テレメトリ（観測のみ。収集動作は変えない）
+# 判定ロジックは scripts/collection_health.py（純粋関数・外部通信なし）。
+# ここでは page からシグナルを集めて渡すだけで、観測の失敗は収集を止めない。
+# ---------------------------------------------------------------------------
+import collection_health as _CH
+
+_HEALTH = _CH.CollectionHealth()
+_QUERY_OUTCOME: dict = {"state": None}
+
+
+def _probe_search_page(page) -> dict:
+    """検索画面の準備状態シグナルを集める（本文・HTML は保存しない。失敗時は空シグナル）。
+    body_head は PROBE_JS が「投稿(article)を除いた画面本体」のテキストだけを返す。"""
+    try:
+        raw = page.evaluate(_CH.PROBE_JS)
+        head = raw.pop("body_head", "") if isinstance(raw, dict) else ""
+        return _CH.probe_signals_from_dom(raw if isinstance(raw, dict) else {}, head)
+    except Exception:
+        _HEALTH.note_observation_error("PROBE_EVALUATE_FAILED")
+        return {}
+
+
+def _health_now() -> str:
+    """UTC 現在時刻（ISO）。main() 内のローカル import による timezone 名の遮蔽を避けるため関数化。"""
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+_HEALTH_EMITTED = False
+
+
+def _emit_health(path=None) -> None:
+    """job の品質テレメトリをログ行・GITHUB_STEP_SUMMARY（・quality JSON）に出力する。
+    出力失敗は収集に影響しない（fail-open）が、観測失敗として記録する（HEALTHY にはしない）。
+    認証情報らしき語を検出した場合は出力を抑止する。全終了経路で 1 回だけ出力する。"""
+    global _HEALTH_EMITTED
+    try:
+        summary = _HEALTH.summary()
+        leaks = _CH.assert_no_secret_material(summary)
+        if leaks:
+            log(f"⚠️  health 出力に機密らしき語を検出したため出力を抑止: {leaks}")
+            return
+        _HEALTH_EMITTED = True
+        log(_CH.format_log_line(summary))
+        step_summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+        if step_summary_path:
+            with open(step_summary_path, "a", encoding="utf-8") as f:
+                f.write(_CH.format_step_summary(summary))
+    except Exception as e:
+        _HEALTH_EMITTED = True
+        try:
+            _HEALTH.note_observation_error("EMIT_FAILED")
+        except Exception:
+            pass
+        log(f"⚠️  health 出力エラー（collector には影響なし）: {e}")
+
 
 # ---------------------------------------------------------------------------
 # 検索クエリ（店舗投稿に特化）
@@ -1585,6 +1648,7 @@ def _extract_text_from_article(article) -> str:
 def scrape_query(page, query: str, today_str: str, max_tweets: int = 400) -> list[dict]:
     results = []
     seen_urls: set[str] = set()
+    _QUERY_OUTCOME["state"] = None  # CC-HEALTH-1: このクエリの取得状態（観測のみ）
 
     # 7日前〜翌日を収集（GitHub Actions 停止・週末・深夜・インデックス漏れを広くカバー）
     from datetime import date as _dt, timedelta
@@ -1599,11 +1663,13 @@ def scrape_query(page, query: str, today_str: str, max_tweets: int = 400) -> lis
         page.goto(url, timeout=15000, wait_until="domcontentloaded")
     except PlaywrightTimeout:
         log(f"  ⏱ Timeout: {query}")
+        _QUERY_OUTCOME["state"] = _CH.classify_search_outcome(None, goto_timeout=True)
         return results
 
     # ─── ログインページへのリダイレクト検出 ───────────────────────────────
     redir_url = page.url.lower()
     if "login" in redir_url or "/flow/" in redir_url or "twitter.com/i/flow" in redir_url:
+        _QUERY_OUTCOME["state"] = _CH.classify_search_outcome(None, login_redirect=True)
         raise RuntimeError("LOGIN_REQUIRED")
 
     try:
@@ -1622,8 +1688,27 @@ def scrape_query(page, query: str, today_str: str, max_tweets: int = 400) -> lis
 
     articles = page.query_selector_all('article[data-testid="tweet"]')
 
+    # CC-HEALTH-2: 取得状態の分類（画面準備状態のシグナルで判定。タイトルは使わない）。
+    # 認証異常/アクセス制限の明示は、古い投稿要素が残っていても結果ありより優先される。
+    _pc = {"found": 0, "url_missing": 0, "duplicate": 0, "extract_errors": 0,
+           "body_missing": 0, "not_target": 0, "parse_exceptions": 0, "accepted": 0}
+    try:
+        _sig = _probe_search_page(page)
+        if articles and not (isinstance(_sig, dict) and _sig.get("article_count")):
+            _sig = dict(_sig or {})
+            _sig["article_count"] = len(articles)   # 観測 evaluate が失敗しても実取得件数は反映
+        _st = _CH.classify_search_outcome(_sig)
+        _QUERY_OUTCOME["state"] = _st
+        if _st == _CH.UNKNOWN_EMPTY and isinstance(_sig, dict) and _sig.get("has_empty_state"):
+            _HEALTH.note_empty_candidate()   # 空状態らしき要素はあるが根拠が未確認 → UNKNOWN_EMPTY のまま
+    except Exception:
+        _HEALTH.note_observation_error("CLASSIFY_FAILED")
+
     for article in articles[:max_tweets]:
+        _done = False   # この投稿の最終結果を 1 つだけ計上するためのフラグ
+        _url_ok = False
         try:
+            _pc["found"] += 1
             text = _extract_text_from_article(article)
 
             tweet_url = ""
@@ -1639,9 +1724,14 @@ def scrape_query(page, query: str, today_str: str, max_tweets: int = 400) -> lis
                         tweet_url = f"https://x.com{href}" if href.startswith("/") else href
                         break
 
-            if not tweet_url or tweet_url in seen_urls:
+            if not tweet_url:
+                _pc["url_missing"] += 1; _done = True
+                continue
+            if tweet_url in seen_urls:
+                _pc["duplicate"] += 1; _done = True
                 continue
             seen_urls.add(tweet_url)
+            _url_ok = True
 
             tweet_date, tweet_time = get_tweet_datetime(article)
             # 作者表示名を取得（ツイートカードのUser-Name）
@@ -1654,6 +1744,12 @@ def scrape_query(page, query: str, today_str: str, max_tweets: int = 400) -> lis
                 pass
             _qcount("COLLECTED")
             parsed_entries = parse_tweet(text, tweet_url, today_str, tweet_date, tweet_time, author_name)
+            if parsed_entries:
+                _pc["accepted"] += 1; _done = True
+            elif not (text or "").strip():
+                _pc["body_missing"] += 1; _done = True     # 本文が取れていない（本文取得失敗）
+            else:
+                _pc["not_target"] += 1; _done = True       # 本文はあるがコンプリート報告ではない（正常な対象外）
             if parsed_entries:
                 # 画像URL取得（pbs.twimg.com の画像のみ・プロフィール画像除外）
                 images: list[str] = []
@@ -1681,8 +1777,18 @@ def scrape_query(page, query: str, today_str: str, max_tweets: int = 400) -> lis
                 log(f"    ✅ {store_label} / {machine_label}{slot} {entry['time']}{img_flag}")
 
         except Exception:
+            # CC-HEALTH-2: 例外は「正常な対象外」と区別して計上（従来どおり continue）
+            if not _done:
+                _pc["parse_exceptions" if _url_ok else "extract_errors"] += 1
             continue
 
+    try:
+        _HEALTH.add_post_counts(found=_pc["found"], url_missing=_pc["url_missing"],
+                                duplicate=_pc["duplicate"], extract_errors=_pc["extract_errors"],
+                                body_missing=_pc["body_missing"], not_target=_pc["not_target"],
+                                parse_exceptions=_pc["parse_exceptions"], accepted=_pc["accepted"])
+    except Exception:
+        _HEALTH.note_observation_error("POST_COUNT_FAILED")
     return results
 
 
@@ -1705,6 +1811,13 @@ def scrape_timeline(page, handle: str, today_str: str) -> list[dict]:
 
     redir_url = page.url.lower()
     if "login" in redir_url or "/flow/" in redir_url:
+        raise RuntimeError("LOGIN_REQUIRED")
+
+    # CC-HEALTH-2: 明示的な認証異常/アクセス制限を検出したら、追加アクセスをせずに呼び出し元へ伝える
+    _tl_state = _CH.classify_search_outcome(_probe_search_page(page))
+    if _tl_state == _CH.ACCESS_RESTRICTED:
+        raise RuntimeError("ACCESS_RESTRICTED")
+    if _tl_state == _CH.AUTH_REQUIRED:
         raise RuntimeError("LOGIN_REQUIRED")
 
     try:
@@ -2946,7 +3059,7 @@ def select_run_rotated_handles(active_handles: list, window: int, run_number) ->
     return rotated[:window]
 
 
-def main():
+def _main_impl():
     parser = argparse.ArgumentParser()
     parser.add_argument("--headless", action="store_true")
     parser.add_argument("--date", default=None)
@@ -2959,6 +3072,13 @@ def main():
     args = parser.parse_args()
 
     reset_quality_counters()  # CC-QUALITY-2M: プロセス内カウンタを明示的に初期状態から開始
+    # CC-HEALTH-1: job 品質テレメトリの初期化（観測のみ・値は ID/番号/モードのみ）
+    _HEALTH.reset()
+    global _HEALTH_EMITTED
+    _HEALTH_EMITTED = False
+    _health_started_at = _health_now()
+    _HEALTH.set_meta(run_id=os.environ.get("GITHUB_RUN_ID"),
+                     run_number=os.environ.get("GITHUB_RUN_NUMBER"), shard=args.mode)
 
     # playwright が必要な処理の場合はここで確認
     if not HAS_PLAYWRIGHT:
@@ -3056,6 +3176,8 @@ def main():
     log("=" * 60)
     log(f"🎰 コンプリート収集開始（店舗投稿のみ）  {today}  クエリ数={len(all_queries)} (mode:{args.mode}  keyword:{len(COMPLETE_QUERIES)} / handle:{len(handle_queries)})")
 
+    _HEALTH.set_plan(all_queries)  # CC-HEALTH-1: 予定クエリ/ハンドル数（未実行数の算出元）
+
     # ── Supabase: 実行開始を記録 ──────────────────────────────────────────
     sb_log_id = supabase_log_start("complete")
 
@@ -3081,6 +3203,8 @@ def main():
 
         page.set_extra_http_headers({"Accept-Language": "ja-JP,ja;q=0.9"})
 
+        _health_auth = None
+        _health_title_kind = None
         try:
             page.goto("https://x.com/home", timeout=30000, wait_until="domcontentloaded")
             page.wait_for_timeout(5000)
@@ -3091,6 +3215,8 @@ def main():
                 "login" in cur_url or "flow" in cur_url or
                 (title and any(t in title.lower() for t in LOGGED_OUT_TITLES))
             )
+            _health_title_kind = _CH.title_kind(title)
+            _health_auth = _CH.classify_login_check(_health_title_kind, logged_out=bool(is_logged_out))
             if is_logged_out:
                 log(f"⚠️  クッキー認証失敗 (url={page.url}, title={title!r})")
                 x_user = os.environ.get("X_USERNAME", "")
@@ -3100,20 +3226,35 @@ def main():
                         log("❌ 再ログイン失敗。収集を中止します")
                         ctx.close()
                         supabase_log_end(sb_log_id, "failed", 0, 0, 0, 1, "Xログイン失敗")
+                        _HEALTH.set_auth(_CH.AUTH_REQUIRED, _health_title_kind)
+                        _HEALTH.finish("AUTH_REQUIRED", elapsed_seconds=time.monotonic() - script_start,
+                                       started_at=_health_started_at)
+                        _emit_health()
                         return
                     _save_session(ctx)
                 else:
                     log("❌ X_USERNAME/X_PASSWORD 未設定。収集を中止します")
                     ctx.close()
                     supabase_log_end(sb_log_id, "failed", 0, 0, 0, 1, "Xログイン失敗（credentials未設定）")
+                    _HEALTH.set_auth(_CH.AUTH_REQUIRED, _health_title_kind)
+                    _HEALTH.finish("AUTH_REQUIRED", elapsed_seconds=time.monotonic() - script_start,
+                                   started_at=_health_started_at)
+                    _emit_health()
                     return
             else:
                 log(f"✅ Xログイン確認OK (title={title!r})")
                 _save_session(ctx)  # 成功のたびに最新クッキーを保存
         except PlaywrightTimeout:
             log("⚠️  ログイン確認タイムアウト — 続行")
+            _health_auth = _CH.classify_login_check(None, logged_out=False, check_timeout=True)
+            _health_title_kind = None
+
+        # CC-HEALTH-1: ログイン確認（認証状態）は検索可能状態とは別に記録する
+        _HEALTH.set_auth(_health_auth, _health_title_kind)
 
         login_lost = False
+        _access_restricted = False   # CC-HEALTH-2: 明示的なアクセス制限を検出したら追加アクセスを止める
+        _health_termination = "COMPLETED"
 
         # ── フェーズ0: タイムライン直接収集（X search インデックス漏れ補完）────────────
         # count >= 3 の実績豊富な上位アカウントのタイムラインを直接訪問して収集
@@ -3140,6 +3281,8 @@ def main():
             log(f"📅 バックフィル実行（{today}）: タイムライン収集をスキップ（時間節約）")
             timeline_handles = []
 
+        _HEALTH.timeline_handles_planned = len(timeline_handles)
+        _HEALTH.set_timeline_attempted(0)
         if timeline_handles and not login_lost:
             log(f"📡 タイムライン直接収集フェーズ: {len(timeline_handles)}アカウント")
             tl_total = 0
@@ -3148,6 +3291,7 @@ def main():
                 if elapsed_min >= MAX_RUNTIME_MIN - 5:  # 残り5分以上残す
                     log("⏰ タイムライン収集を打ち切り（残り時間不足）")
                     break
+                _HEALTH.timeline_handles_attempted = (_HEALTH.timeline_handles_attempted or 0) + 1
                 try:
                     tl_results = scrape_timeline(page, tl_handle, today)
                     all_new.extend(tl_results)
@@ -3156,60 +3300,109 @@ def main():
                     if "LOGIN_REQUIRED" in str(e):
                         log("❌ タイムライン収集中にセッション切れ")
                         login_lost = True
+                        _HEALTH.note_restriction(_CH.AUTH_REQUIRED)
+                        break
+                    if "ACCESS_RESTRICTED" in str(e):
+                        log("❌ タイムライン収集中にアクセス制限を検出 — 追加アクセスを停止します")
+                        _access_restricted = True
+                        query_errors += 1
+                        _HEALTH.note_restriction(_CH.ACCESS_RESTRICTED)
                         break
                 except Exception as e:
                     log(f"  ⚠️ timeline @{tl_handle} エラー: {e}")
             log(f"📡 タイムライン収集完了: 計{tl_total}件")
 
         for i, query in enumerate(all_queries, 1):
+            # CC-HEALTH-2: 明確な認証異常/アクセス制限の後は追加アクセスしない
+            if login_lost or _access_restricted:
+                _health_termination = _CH.AUTH_REQUIRED if login_lost else _CH.ACCESS_RESTRICTED
+                break
             # ── 時間制限チェック ──────────────────────────────────────────────
             elapsed_min = (time.monotonic() - script_start) / 60
             if elapsed_min >= MAX_RUNTIME_MIN:
                 log(f"⏰ {MAX_RUNTIME_MIN}分の時間制限に達しました "
                     f"({i-1}/{len(all_queries)}クエリ完了) — 保存して終了")
+                _health_termination = _CH.BUDGET_EXHAUSTED  # CC-HEALTH-1: 未実行クエリは not_attempted に計上
                 break
 
             log(f"  [{i}/{len(all_queries)}] 🔍 {query}  (経過{elapsed_min:.1f}分)")
 
             # ── クエリ実行（失敗時1回リトライ）─────────────────────────────
             query_result_count = 0
+            _hq_state = None            # CC-HEALTH-1: このクエリの最終的な取得状態
+            _hq_start = time.monotonic()
             for attempt in range(2):
                 try:
                     results = scrape_query(page, query, today)
                     query_result_count = len(results)
                     log(f"       → {query_result_count} 件（店舗投稿）")
                     all_new.extend(results)
+                    _hq_state = _QUERY_OUTCOME.get("state")
                     time.sleep(1)
                     break
                 except RuntimeError as e:
                     if "LOGIN_REQUIRED" in str(e):
                         log("❌ Xのログインセッション切れを検出 — 収集を中止します")
                         login_lost = True
+                        _hq_state = _CH.AUTH_REQUIRED
                         break
+                    _hq_state = _CH.classify_exception(e)
                     if attempt == 0:
                         log(f"  ⚠️ リトライします: {e}")
+                        _HEALTH.note_retry()
                         time.sleep(3)
                     else:
                         log(f"  ❌ スキップ: {e}")
                         query_errors += 1
                 except Exception as e:
+                    _hq_state = _CH.classify_exception(e)
                     if attempt == 0:
                         log(f"  ⚠️ リトライします: {e}")
+                        _HEALTH.note_retry()
                         time.sleep(3)
                     else:
                         log(f"  ❌ スキップ: {e}")
                         query_errors += 1
 
+            # CC-HEALTH-2: 取得状態を記録（観測のみ。失敗しても収集は継続）。
+            # 状態は scrape_query が画面シグナルから決めたものを使う。「結果が取れたから成功」と
+            # 上書きしない（古い投稿要素が残った制限画面を正常取得と誤判定しないため）。
+            # 状態が得られなかった場合のみ、取得件数から推定する（0 件は UNKNOWN_EMPTY）。
+            try:
+                if _hq_state is None:
+                    _hq_state = _CH.SUCCESS_WITH_RESULTS if query_result_count > 0 else _CH.UNKNOWN_EMPTY
+                _HEALTH.record_query(query, _hq_state, query_result_count,
+                                     int((time.monotonic() - _hq_start) * 1000))
+            except Exception:
+                _HEALTH.note_observation_error("RECORD_FAILED")
+
+            # 明確な認証異常/アクセス制限は 1 回の検出で追加アクセスを停止する（設定に関係なく常に有効）。
+            # 取得済みの正常レコードは all_new に保持され、この後の保存処理で通常どおり保存される。
+            _stop, _stop_reason = _CH.restriction_stop_decision(_hq_state)
+            if _stop:
+                if _stop_reason == _CH.AUTH_REQUIRED:
+                    login_lost = True
+                else:
+                    _access_restricted = True
+                    query_errors += 1
+                    log(f"❌ アクセス制限を検出 — 追加アクセスを停止します（{i}/{len(all_queries)}クエリ完了）")
             if login_lost:
+                _health_termination = _CH.AUTH_REQUIRED
+                break
+            if _access_restricted:
+                _health_termination = _CH.ACCESS_RESTRICTED
                 break
 
-            # ── 連続0件チェック（X側のレート制限検出）────────────────────────
-            # キーワードクエリ先頭のため、半数以上実行後に連続12件0件で終了
-            if query_result_count == 0:
+            # ── 連続の「明確な取得失敗」チェック（旧: 連続0件チェック）──────────────
+            # 旧処理は「0 件」を連続して数えており、正常なゼロ件や根拠不明の空も異常として数えていた。
+            # CC-HEALTH-2: 数える対象は明確な取得失敗（タイムアウト/ネットワーク/解析/不明な例外）のみ。
+            # 結果あり・正常ゼロ件・UNKNOWN_EMPTY・PAGE_NOT_READY は異常として数えず、連続も解消する。
+            if _hq_state in _CH.STREAK_ABNORMAL:
                 consecutive_zeros += 1
                 if i >= MIN_QUERIES_BEFORE_EARLY_STOP and consecutive_zeros >= MAX_CONSECUTIVE_ZEROS:
-                    log(f"⚠️ {consecutive_zeros}クエリ連続0件を検出 "
+                    log(f"⚠️ {consecutive_zeros}クエリ連続で取得失敗を検出 "
                         f"({i}/{len(all_queries)}クエリ完了) — X側制限の可能性、保存して終了")
+                    _health_termination = "CONSECUTIVE_FAILURE_STOP"
                     break
             else:
                 consecutive_zeros = 0
@@ -3223,6 +3416,8 @@ def main():
 
     # 重複除去（CC-QUALITY-3E3A: dropされたentryのtelemetry metadataも同時cleanup）
     deduped = _dedupe_entries_with_telemetry_cleanup(all_new)
+    _health_dups = max(0, len(all_new) - len(deduped))  # CC-HEALTH-1
+    _health_generated, _health_after_dedup = len(all_new), len(deduped)
 
     log(f"\n📊 収集: {len(deduped)} 件（店舗投稿・重複除去後）")
 
@@ -3231,7 +3426,12 @@ def main():
     if args.partial:
         # 部分収集モード: complete_partial_{mode}.json に書き出す
         if deduped:
-            json_added = save_partial(deduped, today, args.mode)
+            try:
+                json_added = save_partial(deduped, today, args.mode)
+            except Exception:
+                _HEALTH.set_save_status("FAILED")   # 保存失敗は collection_health に反映（例外は従来どおり再送出）
+                raise
+            _HEALTH.set_save_status("OK")
             log(f"✅ 部分保存: {json_added}件 → complete_partial_{args.mode}.json")
         else:
             log("ℹ️  新規の店舗投稿コンプリートが見つかりませんでした")
@@ -3249,6 +3449,16 @@ def main():
         # （raw text/画像/生ハンドルは _QUALITY に一切含まれない）。
         # 失敗しても collector の成否には一切影響しない（write_quality_summary は fail-open）。
         _quality_path = Path(__file__).parent.parent / f"public/complete_quality_{args.mode}.json"
+        # CC-HEALTH-1: job 品質テレメトリを確定して出力（quality JSON の health セクションにも入る）
+        try:
+            _HEALTH.finish(_health_termination, elapsed_seconds=time.monotonic() - script_start,
+                           records_saved=json_added, duplicates_removed=_health_dups,
+                           records_generated=_health_generated, records_after_dedup=_health_after_dedup,
+                           started_at=_health_started_at,
+                           ended_at=_health_now())
+        except Exception:
+            pass
+        _emit_health()
         write_quality_summary(_quality_path)
         supabase_log_end(
             sb_log_id, "success",
@@ -3259,7 +3469,12 @@ def main():
         return
     else:
         if deduped:
-            json_added = save_complete(deduped, today)
+            try:
+                json_added = save_complete(deduped, today)
+            except Exception:
+                _HEALTH.set_save_status("FAILED")
+                raise
+            _HEALTH.set_save_status("OK")
             log(f"✅ {json_added}件を新規追加")
         else:
             log("ℹ️  新規の店舗投稿コンプリートが見つかりませんでした")
@@ -3288,6 +3503,17 @@ def main():
     if deduped:  # 何か収集できていれば fetch_state を更新
         supabase_update_fetch_state("complete")
 
+    # CC-HEALTH-1: 非 partial 経路でも job 品質テレメトリを出力（観測のみ）
+    try:
+        _HEALTH.finish(_health_termination, elapsed_seconds=time.monotonic() - script_start,
+                       records_saved=json_added, duplicates_removed=_health_dups,
+                           records_generated=_health_generated, records_after_dedup=_health_after_dedup,
+                       started_at=_health_started_at,
+                       ended_at=_health_now())
+    except Exception:
+        pass
+    _emit_health()
+
     # ランキング更新（クラッシュしても収集データは保存済み→必ずexitコード0で終わらせる）
     try:
         update_ranking()
@@ -3295,6 +3521,32 @@ def main():
         log(f"⚠️ ランキング更新エラー（収集データは保存済み）: {_rank_err}")
 
     log("=" * 60)
+
+
+def main():
+    """収集本体（_main_impl）を呼び、どの終了経路でも job 品質テレメトリを 1 回だけ出力する。
+
+    未処理例外（途中例外・保存失敗など）の場合も termination_reason=UNHANDLED_EXCEPTION で出力してから、
+    例外はそのまま再送出する（既存の失敗挙動は変えない）。quality JSON への出力は partial 正常終了経路のみ
+    （未処理例外経路ではログ行と GITHUB_STEP_SUMMARY のみ）。"""
+    global _HEALTH_EMITTED
+    _HEALTH_EMITTED = False
+    try:
+        _main_impl()
+    except BaseException:
+        try:
+            if not _HEALTH_EMITTED:
+                _HEALTH.finish("UNHANDLED_EXCEPTION", started_at=None, ended_at=_health_now())
+                _emit_health()
+        except Exception:
+            pass
+        raise
+    else:
+        try:
+            if not _HEALTH_EMITTED:   # 想定外の経路（出力漏れ）でも必ず出力する
+                _emit_health()
+        except Exception:
+            pass
 
 
 if __name__ == "__main__":
