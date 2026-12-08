@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
+import { parseTableAt, usableImageUrl, type ParsedTable } from "@/lib/blogTable";
 
 type SettingImage = { url: string; caption: string };
 
@@ -37,8 +38,48 @@ function renderInline(text: string): React.ReactNode[] {
   return parts;
 }
 
+function renderTable(t: ParsedTable, key: number) {
+  const cell: React.CSSProperties = {
+    padding: "8px 10px", border: `1px solid ${C.border}`, textAlign: "left",
+    fontSize: 13, lineHeight: 1.6, verticalAlign: "top", color: C.sub,
+  };
+  return (
+    <div key={key} style={{ margin: "14px 0", overflowX: "auto", maxWidth: "100%" }}>
+      <table style={{ borderCollapse: "collapse", minWidth: "100%", background: C.white }}>
+        <thead>
+          <tr>
+            {t.header.map((h, ci) => (
+              <th key={ci} style={{ ...cell, background: C.red, color: "#ffffff", fontWeight: 800, border: `1px solid ${C.red}`, whiteSpace: "nowrap" }}>
+                {renderInline(h)}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {t.rows.map((r, ri) => (
+            <tr key={ri} style={{ background: ri % 2 === 0 ? C.white : "#f5f5f5" }}>
+              {r.map((c, ci) => <td key={ci} style={cell}>{renderInline(c)}</td>)}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 function renderContent(text: string) {
-  return text.split("\n").map((line, i) => {
+  const lines = text.split("\n");
+  const out: React.ReactNode[] = [];
+  for (let i = 0; i < lines.length; i++) {
+    const tbl = parseTableAt(lines, i);
+    if (tbl) { out.push(renderTable(tbl, i)); i += tbl.consumed - 1; continue; }
+    out.push(renderLine(lines[i], i));
+  }
+  return out;
+}
+
+function renderLine(line: string, i: number): React.ReactNode {
+  {
     if (line.startsWith("## ")) return (
       <h2 key={i} style={{
         color: C.text, fontSize: 18, fontWeight: 900,
@@ -88,7 +129,7 @@ function renderContent(text: string) {
       }
     }
     return <p key={i} style={{ margin: "0 0 12px", lineHeight: 1.85, color: C.sub }}>{renderInline(line)}</p>;
-  });
+  }
 }
 
 export default function BlogPostPage() {
@@ -159,7 +200,7 @@ export default function BlogPostPage() {
         <div style={{ color: C.muted, fontSize: 12, marginBottom: 24 }}>by {post.author}</div>
 
         {/* 機種画像 */}
-        {post.image && (
+        {usableImageUrl(post.image) && post.image && (
           <div style={{ marginBottom: 24, borderRadius: 10, overflow: "hidden", border: `1px solid ${C.border}`, background: "#f0f0f0", maxHeight: 320, display: "flex", alignItems: "center", justifyContent: "center" }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -197,14 +238,16 @@ export default function BlogPostPage() {
                   borderRadius: 8, overflow: "hidden",
                   display: "flex", flexDirection: "column",
                 }}>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={img.url}
-                    alt={img.caption}
-                    style={{ width: "100%", height: "auto", maxHeight: 220, objectFit: "contain", display: "block", background: "#f0f0f0" }}
-                    loading="lazy"
-                    onError={e => { (e.currentTarget as HTMLImageElement).parentElement!.style.display = "none"; }}
-                  />
+                  {usableImageUrl(img.url) && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      src={img.url}
+                      alt={img.caption}
+                      style={{ width: "100%", height: "auto", maxHeight: 220, objectFit: "contain", display: "block", background: "#f0f0f0" }}
+                      loading="lazy"
+                      onError={e => { (e.currentTarget as HTMLImageElement).parentElement!.style.display = "none"; }}
+                    />
+                  )}
                   <div style={{ padding: "6px 8px", fontSize: 11, color: C.muted, lineHeight: 1.4 }}>
                     {img.caption}
                   </div>
