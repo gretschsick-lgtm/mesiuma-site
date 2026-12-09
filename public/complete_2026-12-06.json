@@ -265,6 +265,28 @@
     "machine_id": "11111111-1111-1111-1111-000000000002"
   },
   {
+    "id": "acdd21dda294",
+    "date": "2026-12-06",
+    "time": "09:13",
+    "store": "ダイナム岐阜高山店",
+    "machine": "L革命機ヴァルヴレイヴ2",
+    "machine_type": "slot",
+    "slot_number": "903",
+    "text": "12/6(日) 🌟コンプリート達成🌟  903番台 L革命機ヴァルヴレイヴ2  おめでとうございます👏👏👏  #岐阜ダイナム #高山 #コンプリート",
+    "x_url": "https://x.com/dynam_00432/status/2129730871993270354",
+    "store_handle": "dynam_00432",
+    "store_x_url": "https://x.com/dynam_00432",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-09T07:32:40Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY5S8SQWEAAQEu3?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY5S8SQWEAAQEu3?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000002",
+    "store_id": "ab833f2c6e"
+  },
+  {
     "id": "ad1842b5a8c4",
     "date": "2026-12-06",
     "time": "03:39",
