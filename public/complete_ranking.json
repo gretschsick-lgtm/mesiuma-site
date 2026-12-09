@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T17:10:46+09:00",
+  "generated_at": "2026-12-09T22:00:17+09:00",
   "monthly": [
     {
       "month": "2026-12",
       "label": "2026年12月",
-      "total_count": 139,
+      "total_count": 140,
       "stores": [
         {
           "rank": 1,
@@ -71,7 +71,7 @@
         {
           "rank": 1,
           "name": "L革命機ヴァルヴレイヴ2",
-          "count": 25
+          "count": 26
         },
         {
           "rank": 2,
@@ -1450,7 +1450,7 @@
       {
         "rank": 1,
         "name": "L革命機ヴァルヴレイヴ2",
-        "count": 1044
+        "count": 1045
       },
       {
         "rank": 2,
@@ -1550,7 +1550,7 @@
         "count": 23
       }
     ],
-    "total_count": 5950
+    "total_count": 5951
   },
   "store_complete_counts": {
     "ダイナム岐阜関緑町店~Since2023.12.28~": 125,
@@ -1576,7 +1576,7 @@
     "キクヤ穂積店": 47,
     "メガフェイス960飯塚": 45,
     "サガちゃんPARK": 45,
-    "ビックマーチ東習志野店": 43,
+    "ビックマーチ東習志野店": 44,
     "ダイナム長野上田店": 43,
     "テキサス白島店": 43,
     "パラッツォ鳩ヶ谷店": 40,
@@ -2506,7 +2506,7 @@
     "MGM国領店": 1
   },
   "store_id_coverage": {
-    "records_with_store_id": 5113,
+    "records_with_store_id": 5114,
     "records_without_store_id": 837,
     "canonical_store_ids": 702
   }
