@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T00:54:48+09:00",
+  "generated_at": "2026-12-09T14:05:12+09:00",
   "monthly": [
     {
       "month": "2026-12",
       "label": "2026年12月",
-      "total_count": 117,
+      "total_count": 121,
       "stores": [
         {
           "rank": 1,
@@ -14,57 +14,57 @@
         },
         {
           "rank": 2,
+          "name": "メガフェイス960飯塚",
+          "count": 3,
+          "x_url": "https://x.com/megaface_960"
+        },
+        {
+          "rank": 3,
+          "name": "ARROW浪速店",
+          "count": 3,
+          "x_url": "https://x.com/arrow_naniwa"
+        },
+        {
+          "rank": 4,
           "name": "マルハン入間店 パワ店イッチー",
           "count": 3,
           "x_url": "https://x.com/marujagten"
         },
         {
-          "rank": 3,
+          "rank": 5,
           "name": "メガフェイス1070菊陽",
           "count": 3,
           "x_url": "https://x.com/megaface_1070"
         },
         {
-          "rank": 4,
+          "rank": 6,
           "name": "FACE1300小倉南店",
           "count": 3,
           "x_url": "https://x.com/face_1300"
         },
         {
-          "rank": 5,
+          "rank": 7,
           "name": "メガフェイス1120豊崎本館＆豊崎Ⅱ",
           "count": 2,
           "x_url": "https://x.com/megaface_1120"
         },
         {
-          "rank": 6,
-          "name": "メガフェイス960飯塚",
-          "count": 2,
-          "x_url": "https://x.com/megaface_960"
-        },
-        {
-          "rank": 7,
+          "rank": 8,
           "name": "SPACE(スペース444＆666)",
           "count": 2,
           "x_url": "https://x.com/space666tobata"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "キコーナ鶴見",
           "count": 2,
           "x_url": "https://x.com/gkicona_turumi"
         },
         {
-          "rank": 9,
-          "name": "テキサス小倉店",
-          "count": 2,
-          "x_url": "https://x.com/texas_kokura"
-        },
-        {
           "rank": 10,
-          "name": "楽園柏店",
+          "name": "楽園池袋店ゲートウェイ",
           "count": 2,
-          "x_url": "https://x.com/kashiwa_rakuen"
+          "x_url": "https://x.com/rakuenikebukuro"
         }
       ],
       "slot_machines": [
@@ -80,12 +80,12 @@
         },
         {
           "rank": 3,
-          "name": "Lミリオンゴッド神々の軌跡",
-          "count": 5
+          "name": "L革命機ヴァルヴレイヴ2",
+          "count": 6
         },
         {
           "rank": 4,
-          "name": "L革命機ヴァルヴレイヴ2",
+          "name": "Lミリオンゴッド神々の軌跡",
           "count": 5
         },
         {
@@ -123,7 +123,7 @@
         {
           "rank": 1,
           "name": "e牙狼12黄金騎士極限",
-          "count": 20
+          "count": 21
         },
         {
           "rank": 2,
@@ -138,16 +138,16 @@
         {
           "rank": 4,
           "name": "eリコリス・リコイル",
-          "count": 3
+          "count": 4
         },
         {
           "rank": 5,
-          "name": "e東京喰種",
-          "count": 3
+          "name": "e東京喰種W",
+          "count": 4
         },
         {
           "rank": 6,
-          "name": "e東京喰種W",
+          "name": "e東京喰種",
           "count": 3
         },
         {
@@ -1394,13 +1394,13 @@
       {
         "rank": 2,
         "name": "ARROW浪速店",
-        "count": 120,
+        "count": 121,
         "x_url": "https://x.com/arrow_naniwa"
       },
       {
         "rank": 3,
         "name": "楽園池袋店ゲートウェイ",
-        "count": 93,
+        "count": 94,
         "x_url": "https://x.com/rakuenikebukuro"
       },
       {
@@ -1502,7 +1502,7 @@
       {
         "rank": 1,
         "name": "e牙狼12黄金騎士極限",
-        "count": 820
+        "count": 821
       },
       {
         "rank": 2,
@@ -1517,12 +1517,12 @@
       {
         "rank": 4,
         "name": "e東京喰種W",
-        "count": 158
+        "count": 159
       },
       {
         "rank": 5,
         "name": "eリコリス・リコイル",
-        "count": 121
+        "count": 122
       },
       {
         "rank": 6,
@@ -1550,12 +1550,12 @@
         "count": 23
       }
     ],
-    "total_count": 5928
+    "total_count": 5932
   },
   "store_complete_counts": {
     "ダイナム岐阜関緑町店~Since2023.12.28~": 124,
-    "ARROW浪速店": 120,
-    "楽園池袋店ゲートウェイ": 93,
+    "ARROW浪速店": 121,
+    "楽園池袋店ゲートウェイ": 94,
     "プレイランドキャッスル春日井店": 92,
     "キング観光サウザンド栄若宮大通店": 91,
     "キコーナ堺本店": 91,
@@ -1574,8 +1574,8 @@
     "マルハン川越店": 50,
     "マルハンメガシティ水戸赤塚": 49,
     "キクヤ穂積店": 47,
+    "メガフェイス960飯塚": 45,
     "サガちゃんPARK": 45,
-    "メガフェイス960飯塚": 44,
     "ビックマーチ東習志野店": 43,
     "ダイナム長野上田店": 43,
     "テキサス白島店": 43,
@@ -1588,9 +1588,9 @@
     "キャッスル天白店": 30,
     "キコーナ鶴見": 30,
     "ビックマーチ水戸本店": 29,
+    "SuperD'station東金店": 29,
     "新ガーデン西浦和": 29,
     "ピーアーク北綾瀬駅前": 29,
-    "SuperD'station東金店": 28,
     "メガフェイス1250": 28,
     "マルハン小山千駄塚店": 27,
     "イーグルアールワン南8条店": 26,
@@ -2505,7 +2505,7 @@
     "キコーナ四條畷店": 1
   },
   "store_id_coverage": {
-    "records_with_store_id": 5094,
+    "records_with_store_id": 5098,
     "records_without_store_id": 834,
     "canonical_store_ids": 701
   }
