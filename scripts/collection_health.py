@@ -72,6 +72,22 @@ EMPTY_STATE_PATTERNS = (
     re.compile(r"検索結果(が|は)?(ありません|見つかりません)"),
 )
 
+# 画面種別の観測専用パターン（画面本体の先頭のみ・文言は保存しない）。
+# これらは screen_kind の集計にだけ使い、AUTH_REQUIRED / ACCESS_RESTRICTED の判定には使わない
+# （画面の文言だけで認証失効や制限と断定しないため）。
+LOGIN_PROMPT_PATTERNS = (
+    re.compile(r"sign in to x", re.I),
+    re.compile(r"log in to x", re.I),
+    re.compile(r"xにログイン"),
+    re.compile(r"ログインしてください"),
+)
+SERVICE_ERROR_PATTERNS = (
+    re.compile(r"something went wrong", re.I),
+    re.compile(r"問題が発生しました"),
+    re.compile(r"try again", re.I),
+    re.compile(r"再試行"),
+)
+
 # SUCCESS_EMPTY（正常なゼロ件）の根拠となる「空状態の要素/文言」が、実際の X 画面で確認済みか。
 # 現時点では実画面のマークアップを確認していない（推定したセレクタのみ）ため False。
 # False の間は、空状態らしき要素を見つけても SUCCESS_EMPTY とは確定せず UNKNOWN_EMPTY とする
@@ -112,6 +128,10 @@ PROBE_JS = r"""() => {
     has_empty_state_el: !!q('[data-testid="emptyState"]'),
     has_spinner: !!q('[role="progressbar"]'),
     has_login_form: !!(q('input[autocomplete="username"]') || q('[data-testid="LoginForm_Login_Button"]')),
+    has_react_root: !!q('#react-root'),
+    has_sidebar: !!q('[data-testid="sidebarColumn"]'),
+    has_nav: !!q('nav[role="navigation"]'),
+    chrome_len: chrome.length,
     body_head: chrome
   };
 }"""
@@ -137,7 +157,75 @@ def probe_signals_from_dom(raw: dict | None, body_head: str = "") -> dict:
         "has_spinner": raw.get("has_spinner"),
         "has_login_form": bool(raw.get("has_login_form")),
         "access_restricted_text": any(p.search(head) for p in ACCESS_RESTRICTED_PATTERNS),
+        # 以下は観測専用（classify_search_outcome の判定には使わない）
+        "login_prompt_text": any(p.search(head) for p in LOGIN_PROMPT_PATTERNS),
+        "service_error_text": any(p.search(head) for p in SERVICE_ERROR_PATTERNS),
+        "has_react_root": raw.get("has_react_root"),
+        "has_sidebar": raw.get("has_sidebar"),
+        "has_nav": raw.get("has_nav"),
+        "chrome_len_bucket": _len_bucket(raw.get("chrome_len")),
     }
+
+
+def _len_bucket(n) -> str | None:
+    """画面本体テキスト長の粗い区分（本文そのものは保持しない）。"""
+    if not isinstance(n, int) or isinstance(n, bool) or n < 0:
+        return None
+    if n == 0:
+        return "0"
+    if n < 200:
+        return "1-199"
+    if n < 1000:
+        return "200-999"
+    return "1000+"
+
+
+def not_ready_reason(signals: dict | None) -> str | None:
+    """PAGE_NOT_READY の内訳（classify_search_outcome の未準備条件と同じ順で 1 つ返す）。未準備でなければ None。"""
+    s = signals or {}
+    if not s or s.get("article_count") is None:
+        return None
+    if s.get("has_primary_column") is False:
+        return "NO_PRIMARY_COLUMN"
+    if s.get("has_spinner"):
+        return "SPINNER"
+    if s.get("ready_state") not in (None, "complete", "interactive"):
+        return "DOC_NOT_COMPLETE"
+    return None
+
+
+SCREEN_KINDS = (
+    "TIMELINE_WITH_POSTS", "LOGIN_FORM", "ACCESS_RESTRICTED_TEXT", "LOGIN_PROMPT_TEXT", "SERVICE_ERROR_TEXT",
+    "LOADING_SPINNER", "DOC_LOADING", "EMPTY_STATE_CANDIDATE", "BLANK_PAGE", "NO_PRIMARY_COLUMN_WITH_CONTENT",
+    "PRIMARY_COLUMN_NO_POSTS", "UNOBSERVED",
+)
+
+
+def screen_kind(signals: dict | None) -> str:
+    """画面の種別（固定コード・観測専用）。認証失効やアクセス制限の断定には使わない。
+    画面タイトルは使わない。判定不能は UNOBSERVED。"""
+    s = signals or {}
+    if not s or s.get("article_count") is None:
+        return "UNOBSERVED"
+    if isinstance(s.get("article_count"), int) and s["article_count"] > 0:
+        return "TIMELINE_WITH_POSTS"
+    if s.get("has_login_form"):
+        return "LOGIN_FORM"
+    if s.get("access_restricted_text"):
+        return "ACCESS_RESTRICTED_TEXT"
+    if s.get("login_prompt_text"):
+        return "LOGIN_PROMPT_TEXT"
+    if s.get("service_error_text"):
+        return "SERVICE_ERROR_TEXT"
+    if s.get("has_spinner"):
+        return "LOADING_SPINNER"
+    if s.get("ready_state") not in (None, "complete", "interactive"):
+        return "DOC_LOADING"
+    if s.get("has_empty_state"):
+        return "EMPTY_STATE_CANDIDATE"
+    if s.get("has_primary_column") is False:
+        return "BLANK_PAGE" if s.get("chrome_len_bucket") == "0" else "NO_PRIMARY_COLUMN_WITH_CONTENT"
+    return "PRIMARY_COLUMN_NO_POSTS"
 
 
 def classify_search_outcome(signals: dict | None, *, goto_timeout: bool = False,
@@ -239,6 +327,31 @@ def early_stop_decision(enabled: bool, consecutive_access_restricted: int) -> tu
     return False, None
 
 
+# PAGE_NOT_READY の連続による縮退停止（既定で無効）。
+# 2026-12-08 の本番 1 run（クエリ 551 件中 504 件が PAGE_NOT_READY）の観測だけでは、原因が一時的な読込遅延か
+# 恒常的な取得不能かを区別できない。そのため既定では停止しない。運用者が環境変数に正の整数を設定した場合のみ、
+# その回数だけ連続した PAGE_NOT_READY（結果あり・正常ゼロ・UNKNOWN_EMPTY が挟まれば解消）で追加アクセスを止める。
+# 明示的な AUTH_REQUIRED / ACCESS_RESTRICTED の 1 回停止（restriction_stop_decision）とは別物で、既存の収集結果は保存される。
+NOT_READY_STOP_ENV = "COMPLETE_HEALTH_NOT_READY_STOP"
+NOT_READY_STOP_REASON = "NOT_READY_STREAK_STOP"
+
+
+def not_ready_stop_threshold(env_value: str | None) -> int | None:
+    """環境変数の値から閾値を返す。未設定・空・非整数・0 以下は None（無効）。"""
+    try:
+        n = int(str(env_value).strip()) if env_value is not None else 0
+    except (ValueError, TypeError):
+        return None
+    return n if n > 0 else None
+
+
+def not_ready_stop_decision(threshold: int | None, consecutive_not_ready: int) -> tuple[bool, str | None]:
+    """threshold が None（既定）なら常に停止しない。有効時は PAGE_NOT_READY の連続数だけを根拠にする。"""
+    if threshold is not None and consecutive_not_ready >= threshold:
+        return True, NOT_READY_STOP_REASON
+    return False, None
+
+
 class CollectionHealth:
     """job 単位の収集品質テレメトリ。整数・列挙値のみを保持する。
 
@@ -301,6 +414,8 @@ class CollectionHealth:
         self.consecutive_unknown_empty_max = 0
         self.consecutive_access_restricted = 0
         self.empty_state_candidates_unverified = 0
+        self.screen_kind_counts: dict[str, int] = {}
+        self.not_ready_reason_counts: dict[str, int] = {}
         self.restriction_seen: str | None = None
         self.posts_found: int | None = None
         self.posts_url_missing: int | None = None
@@ -354,6 +469,14 @@ class CollectionHealth:
 
     def note_retry(self) -> None:
         self.retry_attempts += 1
+
+    def note_screen(self, signals: dict | None) -> None:
+        """画面種別と未準備の内訳を件数だけ記録する（観測専用。収集動作・判定は変えない）。"""
+        k = screen_kind(signals)
+        self.screen_kind_counts[k] = self.screen_kind_counts.get(k, 0) + 1
+        r = not_ready_reason(signals)
+        if r:
+            self.not_ready_reason_counts[r] = self.not_ready_reason_counts.get(r, 0) + 1
 
     def note_empty_candidate(self) -> None:
         """空状態らしき要素を見たが根拠が未確認のため UNKNOWN_EMPTY とした回数。"""
@@ -567,6 +690,8 @@ class CollectionHealth:
             "retry_attempts": self.retry_attempts,
             "consecutive_unknown_empty_max": self.consecutive_unknown_empty_max,
             "empty_state_candidates_unverified": self.empty_state_candidates_unverified,
+            "screen_kind_counts": dict(self.screen_kind_counts),
+            "not_ready_reason_counts": dict(self.not_ready_reason_counts),
             "query_duration_ms_total": self.query_duration_ms_total,
             "handles_planned": self.handles_planned,
             "handles_attempted": self.handles_attempted,
@@ -631,6 +756,7 @@ def format_step_summary(summary: dict) -> str:
               "queries_with_results", "queries_confirmed_empty", "queries_unknown_empty",
               "queries_page_not_ready", "queries_failed", "retry_attempts",
               "consecutive_unknown_empty_max", "empty_state_candidates_unverified",
+              "screen_kind_counts", "not_ready_reason_counts",
               "handles_planned", "handles_attempted", "handles_completed", "handles_not_attempted",
               "posts_found", "posts_body_missing", "posts_not_target", "posts_parse_exceptions",
               "records_generated", "records_after_dedup", "records_saved", "save_status",
