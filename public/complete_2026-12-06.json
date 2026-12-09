@@ -177,6 +177,50 @@
     "store_id": "3c6c23c24f"
   },
   {
+    "id": "53ac95fa952b",
+    "date": "2026-12-06",
+    "time": "17:22",
+    "store": "MGM国領店",
+    "machine": "L東京喰種",
+    "machine_type": "slot",
+    "slot_number": "715",
+    "text": "本日のご来店  ありがとうございますルマです👱‍♀️  遅くなりましたがご報告📢  🌈昨日1⃣2⃣月6⃣日🌈  🎰L東京喰種🎰 ✨715番台✨ 🎉コンプリート達成🎉 おめでとうございます 👏",
+    "x_url": "https://x.com/ruma_kokuryo/status/2129854116423975092",
+    "store_handle": "ruma_kokuryo",
+    "store_x_url": "",
+    "manager_x_url": "",
+    "source_account_type": "unknown",
+    "collected_at": "2026-12-09T07:01:15Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY7C6ruasAAt-Xz?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY7C6ruasAAt-Xz?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000006",
+    "store_id": "e77a85e9b5"
+  },
+  {
+    "id": "a14109c91070",
+    "date": "2026-12-06",
+    "time": "16:50",
+    "store": "プレイランドキャッスル高浜店",
+    "machine": "スマスロ攻殻機動隊",
+    "machine_type": "slot",
+    "slot_number": "719",
+    "text": "西三河最大級１００３台 【アソビの殿堂】から速報！ スマスロ 攻殻機動隊 　　【719番台】にて ≪コンプリート機能発動≫ ※明日店休日となりますので 　　　　開放は12/8予定です！ さすが公安9課…(笑)  今日は萬さん  @MANKAITEN  来店中！ この後も是非 キャッスル高浜店で お楽しみください！",
+    "x_url": "https://x.com/Hara_Strong/status/2129483544955375676",
+    "store_handle": "hara_strong",
+    "store_x_url": "https://x.com/hara_strong",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-09T06:31:26Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY1x3I9bUAAWYww?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY1x3I9bUAAWYww?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000008",
+    "store_id": "4af5cc0d0b"
+  },
+  {
     "id": "8f5956b384bd",
     "date": "2026-12-06",
     "time": "15:15",
