@@ -1,5 +1,502 @@
 {
   "schema_version": 1,
   "_description": "公式資料から人が確認した値。fact_id、machine_key、fact_key(例: setting6.at_prob)、normalized_value(または value_digest)、conditions、source_id、locator、verified_at、verification_method(human_read/text_layer/ocr)、ocr_review、reviewer、confidence。初期状態は空（公式値の自動登録はしない）。",
-  "facts": []
+  "facts": [
+    {
+      "fact_id": "F-BASILISK4-NAME",
+      "machine_key": "slot-basilisk4",
+      "fact_key": "official_name",
+      "normalized_value": {
+        "kind": "official_name_text",
+        "text": "スマスロ バジリスク~甲賀忍法帖~IV"
+      },
+      "conditions": "公式製品ページ本文の表記どおり",
+      "source_id": "SRC-UNIV-BASILISK4-PAGE",
+      "locator": "ページ見出し",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-BASILISK4-MAKER",
+      "machine_key": "slot-basilisk4",
+      "fact_key": "maker",
+      "normalized_value": {
+        "kind": "maker_text",
+        "text": "アクロス"
+      },
+      "conditions": "公式製品ページ本文の表記どおり",
+      "source_id": "SRC-UNIV-BASILISK4-PAGE",
+      "locator": "基本情報『メーカー』欄",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-BASILISK4-RELEASE",
+      "machine_key": "slot-basilisk4",
+      "fact_key": "date.release",
+      "normalized_value": {
+        "kind": "date_partial",
+        "iso": "2026-12"
+      },
+      "conditions": "公式製品ページ本文の表記どおり（予定/確定の明記なし。導入日ではない）",
+      "source_id": "SRC-UNIV-BASILISK4-PAGE",
+      "locator": "基本情報『発売』欄",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-BASILISK4-TYPE",
+      "machine_key": "slot-basilisk4",
+      "fact_key": "machine_type",
+      "normalized_value": {
+        "kind": "machine_type_text",
+        "text": "AT"
+      },
+      "conditions": "公式製品ページ本文の表記どおり",
+      "source_id": "SRC-UNIV-BASILISK4-PAGE",
+      "locator": "基本情報『タイプ』欄",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-BASILISK4-GEN",
+      "machine_key": "slot-basilisk4",
+      "fact_key": "generation",
+      "normalized_value": {
+        "kind": "generation_text",
+        "text": "6号機(スマスロ)"
+      },
+      "conditions": "公式製品ページ本文の表記どおり",
+      "source_id": "SRC-UNIV-BASILISK4-PAGE",
+      "locator": "基本情報『分類』欄",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-BASILISK4-CABINET",
+      "machine_key": "slot-basilisk4",
+      "fact_key": "cabinet",
+      "normalized_value": {
+        "kind": "cabinet_text",
+        "text": "ランドマークS"
+      },
+      "conditions": "公式製品ページ本文の表記どおり",
+      "source_id": "SRC-UNIV-BASILISK4-PAGE",
+      "locator": "基本情報『筐体』欄",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-MG-NAME",
+      "machine_key": "pachinko-milliongod-tenku",
+      "fact_key": "official_name",
+      "normalized_value": {
+        "kind": "official_name_text",
+        "text": "eミリオンゴッド-天空の雷撃-"
+      },
+      "conditions": "公式製品ページ本文の表記どおり",
+      "source_id": "SRC-UNIV-MILLIONGOD-TENKU-PAGE",
+      "locator": "ページ見出し",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-MG-MAKER",
+      "machine_key": "pachinko-milliongod-tenku",
+      "fact_key": "maker",
+      "normalized_value": {
+        "kind": "maker_text",
+        "text": "メーシー"
+      },
+      "conditions": "公式製品ページ本文の表記どおり",
+      "source_id": "SRC-UNIV-MILLIONGOD-TENKU-PAGE",
+      "locator": "基本情報『メーカー』欄",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-MG-CABINET",
+      "machine_key": "pachinko-milliongod-tenku",
+      "fact_key": "cabinet",
+      "normalized_value": {
+        "kind": "cabinet_text",
+        "text": "DIAMANTE"
+      },
+      "conditions": "公式製品ページ本文の表記どおり",
+      "source_id": "SRC-UNIV-MILLIONGOD-TENKU-PAGE",
+      "locator": "基本情報『筐体』欄",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-MG-TYPE",
+      "machine_key": "pachinko-milliongod-tenku",
+      "fact_key": "machine_type",
+      "normalized_value": {
+        "kind": "machine_type_text",
+        "text": "ミドル"
+      },
+      "conditions": "公式製品ページ本文の表記どおり",
+      "source_id": "SRC-UNIV-MILLIONGOD-TENKU-PAGE",
+      "locator": "基本情報『タイプ』欄",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-MG-RELEASE",
+      "machine_key": "pachinko-milliongod-tenku",
+      "fact_key": "date.release",
+      "normalized_value": {
+        "kind": "date_partial",
+        "iso": "2026-12"
+      },
+      "conditions": "公式製品ページ本文の表記どおり（予定/確定の明記なし。導入日ではない）",
+      "source_id": "SRC-UNIV-MILLIONGOD-TENKU-PAGE",
+      "locator": "基本情報『発売』欄",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-MG-CONT-SPIN",
+      "machine_key": "pachinko-milliongod-tenku",
+      "fact_key": "continuous_spin_rate",
+      "normalized_value": {
+        "kind": "percent",
+        "value": "99.9",
+        "approx": true
+      },
+      "conditions": "メガサポ中の連続回転率。公式の『約』表記を保持",
+      "source_id": "SRC-UNIV-MILLIONGOD-TENKU-PAGE",
+      "locator": "紹介文 見出し『「メガサポ」で連続回転率約99.9％』",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-MG-ENTRY-MAX",
+      "machine_key": "pachinko-milliongod-tenku",
+      "fact_key": "entry_prob",
+      "normalized_value": {
+        "kind": "probability_ratio",
+        "den": "259",
+        "text": "1/259",
+        "bound": "max"
+      },
+      "conditions": "通常時のチャンスモード中のLT突入確率。公式は『最大1/259』（最大値であり固定値ではない）",
+      "source_id": "SRC-UNIV-MILLIONGOD-TENKU-PAGE",
+      "locator": "紹介文 見出し『LT突入確率がアップするチャンスモード搭載！』",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-MG-CONT-RATE",
+      "machine_key": "pachinko-milliongod-tenku",
+      "fact_key": "continue_rate",
+      "normalized_value": {
+        "kind": "percent",
+        "value": "75",
+        "approx": true
+      },
+      "conditions": "LT「GOD GAME（GG）」の継続率。公式の『約』表記を保持",
+      "source_id": "SRC-UNIV-MILLIONGOD-TENKU-PAGE",
+      "locator": "紹介文 見出し『LT「GOD GAME（GG）」は継続率約75％×ALL3,000個＋α』",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-MG-LT-PAYOUT",
+      "machine_key": "pachinko-milliongod-tenku",
+      "fact_key": "lt_payout",
+      "normalized_value": {
+        "kind": "count",
+        "value": "3000",
+        "unit": "個",
+        "bound": "min"
+      },
+      "conditions": "LT「GOD GAME（GG）」のALL出玉。公式は『3,000個＋α』（3,000個以上の意）",
+      "source_id": "SRC-UNIV-MILLIONGOD-TENKU-PAGE",
+      "locator": "紹介文 同上",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-SG-NAME",
+      "machine_key": "pachinko-symphogear5",
+      "fact_key": "official_name",
+      "normalized_value": {
+        "kind": "official_name_text",
+        "text": "eフィーバー戦姫絶唱シンフォギア5 超デカ×スマートスタート"
+      },
+      "conditions": "プレスリリース本文の表記どおり",
+      "source_id": "SRC-SANKYO-PR-20261009-SYMPHOGEAR5",
+      "locator": "p.1 見出し",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-SG-SELLER",
+      "machine_key": "pachinko-symphogear5",
+      "fact_key": "seller",
+      "normalized_value": {
+        "kind": "seller_text",
+        "text": "株式会社SANKYO"
+      },
+      "conditions": "プレスリリース本文の表記どおり（発行主体。メーカー/販売元の区別は本文に明記なし）",
+      "source_id": "SRC-SANKYO-PR-20261009-SYMPHOGEAR5",
+      "locator": "p.1 冒頭の会社名",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-SG-KIND",
+      "machine_key": "pachinko-symphogear5",
+      "fact_key": "kind",
+      "normalized_value": {
+        "kind": "machine_kind_text",
+        "text": "スマートパチンコ機"
+      },
+      "conditions": "プレスリリース本文の表記どおり",
+      "source_id": "SRC-SANKYO-PR-20261009-SYMPHOGEAR5",
+      "locator": "p.1 本文第1段落",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-SG-ANNOUNCE",
+      "machine_key": "pachinko-symphogear5",
+      "fact_key": "date.announce",
+      "normalized_value": {
+        "kind": "date",
+        "iso": "2026-10-09"
+      },
+      "conditions": "プレスリリースの日付（発表日）",
+      "source_id": "SRC-SANKYO-PR-20261009-SYMPHOGEAR5",
+      "locator": "p.1 日付",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-SG-DELIVERY-PLANNED",
+      "machine_key": "pachinko-symphogear5",
+      "fact_key": "date.delivery_planned",
+      "normalized_value": {
+        "kind": "date_partial",
+        "iso": "2027-01",
+        "approx": true
+      },
+      "conditions": "公表時点の納品予定（『頃』=概算）。実績ではない・導入日ではない。日までの日付は補完しない",
+      "source_id": "SRC-SANKYO-PR-20261009-SYMPHOGEAR5",
+      "locator": "p.1 本文第1段落『納品を予定』",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-SG-SONGS",
+      "machine_key": "pachinko-symphogear5",
+      "fact_key": "song_count",
+      "normalized_value": {
+        "kind": "count",
+        "value": "60",
+        "unit": "曲",
+        "bound": "min"
+      },
+      "conditions": "『以上』付き。下限値",
+      "source_id": "SRC-SANKYO-PR-20261009-SYMPHOGEAR5",
+      "locator": "p.1 本文『総楽曲数は60曲以上』",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-MN-NAME",
+      "machine_key": "slot-monogatari",
+      "fact_key": "official_name",
+      "normalized_value": {
+        "kind": "official_name_text",
+        "text": "Lパチスロ もののがたり"
+      },
+      "conditions": "プレスリリース本文の表記どおり",
+      "source_id": "SRC-SANKYO-PR-20261009-MONOGATARI",
+      "locator": "p.1 見出し",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-MN-SELLER",
+      "machine_key": "slot-monogatari",
+      "fact_key": "seller",
+      "normalized_value": {
+        "kind": "seller_text",
+        "text": "株式会社SANKYO"
+      },
+      "conditions": "プレスリリース本文の表記どおり（発行主体）",
+      "source_id": "SRC-SANKYO-PR-20261009-MONOGATARI",
+      "locator": "p.1 冒頭の会社名",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-MN-KIND",
+      "machine_key": "slot-monogatari",
+      "fact_key": "kind",
+      "normalized_value": {
+        "kind": "machine_kind_text",
+        "text": "スマートパチスロ機"
+      },
+      "conditions": "プレスリリース本文の表記どおり",
+      "source_id": "SRC-SANKYO-PR-20261009-MONOGATARI",
+      "locator": "p.1 本文第1段落",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-MN-ANNOUNCE",
+      "machine_key": "slot-monogatari",
+      "fact_key": "date.announce",
+      "normalized_value": {
+        "kind": "date",
+        "iso": "2026-10-09"
+      },
+      "conditions": "プレスリリースの日付（発表日）",
+      "source_id": "SRC-SANKYO-PR-20261009-MONOGATARI",
+      "locator": "p.1 日付",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-MN-INTRO-PLANNED",
+      "machine_key": "slot-monogatari",
+      "fact_key": "date.intro_planned",
+      "normalized_value": {
+        "kind": "date_partial",
+        "iso": "2027-01",
+        "approx": true
+      },
+      "conditions": "公表時点の導入予定（『頃』=概算）。実績ではない。日までの日付は補完しない",
+      "source_id": "SRC-SANKYO-PR-20261009-MONOGATARI",
+      "locator": "p.1 本文第1段落『導入を予定』",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    },
+    {
+      "fact_id": "F-MN-FEATURE",
+      "machine_key": "slot-monogatari",
+      "fact_key": "feature_hikite_symbol",
+      "normalized_value": {
+        "kind": "text",
+        "text": "武器「引手」を図柄として搭載。狙う図柄で演出が変化"
+      },
+      "conditions": "プレスリリース本文の表記どおり",
+      "source_id": "SRC-SANKYO-PR-20261009-MONOGATARI",
+      "locator": "p.1『新たなゲーム性』節",
+      "verified_at": "2026-12-08",
+      "verification_method": "text_layer",
+      "reviewer": null,
+      "confidence": "ai_source_checked",
+      "verified_by": "AI(Claude Sonnet 5.5): 取得した公式ページ本文/PDFテキストの読取り",
+      "human_review": "PENDING"
+    }
+  ]
 }

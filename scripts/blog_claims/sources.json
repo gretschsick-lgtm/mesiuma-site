@@ -1,5 +1,64 @@
 {
   "schema_version": 1,
   "_description": "出典資料の登録簿。1資料=1項目。tier(primary/secondary)、doc_type、url、doc_title、doc_version、doc_date、retrieved_at、field_semantics(この資料が答えられる日付の種類: intro/announce/delivery)、rights(権利状態。精度とは独立)を持つ。初期状態は空。",
-  "sources": []
+  "sources": [
+    {
+      "source_id": "SRC-UNIV-BASILISK4-PAGE",
+      "tier": "primary",
+      "doc_type": "official_product_page",
+      "url": "https://www.universal-777.com/product/slot/basilisk4/",
+      "doc_title": "スマスロ バジリスク～甲賀忍法帖～Ⅳ（ユニバーサルエンターテインメント 製品情報）",
+      "doc_version": null,
+      "doc_date": null,
+      "retrieved_at": "2026-12-08",
+      "field_semantics": [
+        "release"
+      ],
+      "rights": {}
+    },
+    {
+      "source_id": "SRC-UNIV-MILLIONGOD-TENKU-PAGE",
+      "tier": "primary",
+      "doc_type": "official_product_page",
+      "url": "https://www.universal-777.com/product/pachinko/milliongod_raigeki/",
+      "doc_title": "eミリオンゴッド-天空の雷撃-（ユニバーサルエンターテインメント 製品情報）",
+      "doc_version": null,
+      "doc_date": null,
+      "retrieved_at": "2026-12-08",
+      "field_semantics": [
+        "release"
+      ],
+      "rights": {}
+    },
+    {
+      "source_id": "SRC-SANKYO-PR-20261009-SYMPHOGEAR5",
+      "tier": "primary",
+      "doc_type": "official_press_release_pdf",
+      "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Timely/files/press_20261009_1.pdf",
+      "doc_title": "新製品のご案内 eフィーバー戦姫絶唱シンフォギア5 超デカ×スマートスタート（株式会社SANKYO）",
+      "doc_version": null,
+      "doc_date": "2026-10-09",
+      "retrieved_at": "2026-12-08",
+      "field_semantics": [
+        "announce",
+        "delivery_planned"
+      ],
+      "rights": {}
+    },
+    {
+      "source_id": "SRC-SANKYO-PR-20261009-MONOGATARI",
+      "tier": "primary",
+      "doc_type": "official_press_release_pdf",
+      "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Timely/files/press_20261009_2.pdf",
+      "doc_title": "新製品のご案内 Lパチスロ もののがたり（株式会社SANKYO）",
+      "doc_version": null,
+      "doc_date": "2026-10-09",
+      "retrieved_at": "2026-12-08",
+      "field_semantics": [
+        "announce",
+        "intro_planned"
+      ],
+      "rights": {}
+    }
+  ]
 }

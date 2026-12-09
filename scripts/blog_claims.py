@@ -47,9 +47,22 @@ RIGHTS_FIELDS = ("view", "auto_fetch", "store_values", "publish_numbers", "copy_
 MODEL_NUMBER_STATUSES = ("CONFIRMED", "NOT_PUBLISHED", "UNKNOWN", "CONFLICTING")
 SOURCE_TIERS = ("primary", "secondary")
 MACHINE_KINDS = ("slot", "pachinko")
-DATE_FACT_KEYS = ("date.intro", "date.announce", "date.delivery")
+DATE_FACT_KEYS = ("date.intro", "date.announce", "date.delivery", "date.release", "date.delivery_planned", "date.intro_planned")
 # 記事の日付主張 → 検証できる fact_key（導入日は、発表日・納品日では検証できない）
-DATE_CLAIM_FACT = {"date_intro": "date.intro"}
+# 予定と実績・発表日と発売年月は別の項目。ある項目の根拠で別の項目を検証しない。
+DATE_CLAIM_FACT = {
+    "date_intro": "date.intro",                  # 導入日（実績）
+    "date_announce": "date.announce",            # 発表日
+    "date_release": "date.release",              # 発売年月（導入日ではない）
+    "date_delivery_planned": "date.delivery_planned",  # 納品予定
+    "date_intro_planned": "date.intro_planned",  # 導入予定
+}
+# 文字列で照合する項目（label → claim_type）の fact_key。claim.metric にこの値を入れて fact_key と一致を取る。
+TEXT_CLAIM_FACT = {
+    "maker": "maker", "producer": "producer", "seller": "seller", "machine_kind": "kind",
+    "generation": "generation", "cabinet": "cabinet", "machine_type": "machine_type", "model_number": "model_number",
+    "official_name": "official_name",
+}
 
 
 # ───────────────────────── 正規化・ハッシュ ─────────────────────────
@@ -101,7 +114,9 @@ _TOKEN = re.compile(
     r"|(?P<yen>(?P<yenv>\d+(?:\.\d+)?)\s*円)"
     r"|(?P<games>(?P<gv>\d+(?:\.\d+)?)\s*G)"
     r"|(?P<units>(?P<uv>\d+(?:\.\d+)?)\s*台)"
-    r"|(?P<count>(?P<cv>\d+(?:\.\d+)?)\s*(?P<cu>枚|個|連|回|R|セット|分|pt|ポイント|倍))"
+    r"|(?P<gen>(?P<genv>\d)\s*号機)"
+    r"|(?P<ord>第(?P<ordv>\d+)(?P<ordu>弾|作目|作|章|話|期|シリーズ))"
+    r"|(?P<count>(?P<cv>\d+(?:\.\d+)?)\s*(?P<cu>枚|個|連|回|R|セット|分|pt|ポイント|倍|曲))"
 )
 
 
@@ -116,6 +131,19 @@ def tokenize(text: str) -> list[dict]:
     out: list[dict] = []
     for m in _TOKEN.finditer(t):
         approx = t[max(0, m.start() - 1):m.start()] == "約"
+        before2, after2 = t[max(0, m.start() - 2):m.start()], t[m.end():m.end() + 2]
+        after3 = t[m.end():m.end() + 3]
+        bound = None
+        if before2 == "最大" or after2 == "以下":
+            bound = "max"
+        elif before2 in ("最低", "最小") or after2 == "以上":
+            bound = "min"
+        elif after2 == "未満":
+            bound = "lt"
+        if after3.startswith(("頃", "ごろ", "前後", "ほど")) or after2 in ("頃", "前後", "程度"):
+            approx = True
+        if bound is None and after2 == "+α":   # 「3,000個＋α」= 3,000個以上（＋α は値の一部）
+            bound = "min"
         raw = m.group(0)
         if m.group("date"):
             iso = f"{int(m.group('y')):04d}-{int(m.group('m')):02d}-{int(m.group('d')):02d}"
@@ -134,10 +162,16 @@ def tokenize(text: str) -> list[dict]:
             nv = {"kind": "games", "value": _num(m.group("gv")), "unit": "G"}
         elif m.group("units"):
             nv = {"kind": "units", "value": _num(m.group("uv")), "unit": "台"}
+        elif m.group("gen"):
+            nv = {"kind": "generation", "value": m.group("genv"), "unit": "号機"}
+        elif m.group("ord"):
+            nv = {"kind": "ordinal", "value": m.group("ordv"), "unit": m.group("ordu")}
         else:
             nv = {"kind": "count", "value": _num(m.group("cv")), "unit": m.group("cu")}
         if approx:
             nv = dict(nv, approx=True)
+        if bound:
+            nv = dict(nv, bound=bound)   # 最大/以上/以下/未満 は値の一部。落として一致させない
         out.append({"raw": raw, "normalized": nv})
     return out
 
@@ -149,6 +183,8 @@ def values_equal(a: dict | None, b: dict | None) -> bool:
     if a.get("kind") != b.get("kind") or a.get("unit") != b.get("unit"):
         return False
     if bool(a.get("approx")) != bool(b.get("approx")):
+        return False
+    if a.get("bound") != b.get("bound"):
         return False
     for key in ("iso", "text", "value", "den"):
         if key in a or key in b:
@@ -182,6 +218,10 @@ _METRIC_RULES = [
     (r"^(導入台数|販売台数)", "units_sold"),
     (r"^設定数", "setting_count"),
     (r"継続率", "continue_rate"),
+    (r"^楽曲数|^総楽曲数", "song_count"),
+    (r"連続回転率", "continuous_spin_rate"),
+    (r"突入確率", "entry_prob"),
+    (r"^lt出玉", "lt_payout"),
     (r"突入率", "entry_rate"),
 ]
 
@@ -213,9 +253,24 @@ def setting_of(cell: str, header0: str = "") -> str | None:
 
 LABEL_CLAIM_TYPE = {
     "導入日": "date_intro",
+    "発表日": "date_announce",
+    "発売年月": "date_release",
+    "発売時期": "date_release",
+    "発売": "date_release",
+    "納品予定": "date_delivery_planned",
+    "導入予定": "date_intro_planned",
     "型式名": "model_number",
+    "機種名": "official_name",
+    "正式名称": "official_name",
     "メーカー": "maker",
+    "製造元": "producer",
+    "発売元": "seller",
     "機種タイプ": "machine_type",
+    "タイプ": "machine_type",
+    "機種区分": "machine_kind",
+    "遊技区分": "machine_kind",
+    "号機区分": "generation",
+    "筐体": "cabinet",
 }
 
 
@@ -337,14 +392,14 @@ def extract_claims(article: dict) -> list[dict]:
 def _bullet_claim(aid: str, section: str, label: str, value: str, whole_line: str) -> dict:
     ctype = LABEL_CLAIM_TYPE.get(label, "spec_bullet")
     toks = tokenize(value)
-    metric = metric_of(label)
-    if label == "導入日":
+    metric = TEXT_CLAIM_FACT.get(ctype) or metric_of(label)
+    if ctype in DATE_CLAIM_FACT:
         dates = [t for t in toks if t["normalized"]["kind"] in ("date", "date_partial")]
         if len(dates) == 1:
             nv, conf = dates[0]["normalized"], "HIGH" if dates[0]["normalized"]["kind"] == "date" else "MEDIUM"
         else:
             nv, conf = None, "AMBIGUOUS"
-    elif ctype in ("model_number", "maker", "machine_type"):
+    elif ctype in TEXT_CLAIM_FACT:
         text = clean_text(value)
         text = re.sub(r"[（(][^)）]*[)）]\s*$", "", text).strip() if ctype == "model_number" else text
         nv, conf = {"kind": ctype + "_text", "text": text}, "HIGH"
@@ -542,6 +597,9 @@ def validate_ledger(led: dict) -> list[str]:
             errs.append(f"fact {fid}: ocr なのに ocr_review=NOT_OCR")
         if f.get("normalized_value") is None and not f.get("value_digest"):
             errs.append(f"fact {fid}: normalized_value も value_digest も無い")
+        rv = str(f.get("reviewer") or "").strip()
+        if rv and re.match(r"(?i)^(ai\b|ai[(:（]|claude|assistant|gpt|llm|bot\b)", rv):
+            errs.append(f"fact {fid}: reviewer に AI を入れてはならない（reviewer は人間の承認者のみ。AI確認は verified_by に記録する）")
     for b in led.get("bindings", []):
         cid = b.get("claim_id")
         if not cid or not b.get("article_id"):
@@ -603,6 +661,48 @@ def fact_eligibility(fact: dict, source: dict | None, machine: dict | None) -> t
     return ("primary" if tier == "primary" else "secondary"), []
 
 
+def fact_ai_eligibility(fact: dict, source: dict | None, machine: dict | None) -> tuple[str | None, list[str]]:
+    """AI が公式資料（一次情報）の実在箇所を確認した fact か。人間の承認ではない（reviewer は見ない）。
+
+    必須: 一次資料・出典URL・資料名・位置・確認日・条件・確認方式・verified_by が AI であること。
+    型式は求めない（型式要否は記事種別ごとに公開前ゲートで判定する）。
+    人間の承認（reviewer）を付与したことにはならず、AI 確認は PRIMARY_VERIFIED ではなく AI_SOURCE_CHECKED になる。
+    """
+    if source is None:
+        return None, ["source_missing"]
+    if machine is None:
+        return None, ["machine_missing"]
+    reasons: list[str] = []
+    if source.get("tier") != "primary":
+        reasons.append("not_primary_source")
+    if not source.get("url"):
+        reasons.append("source_url_missing")
+    if not (source.get("doc_title") or source.get("source_name")):
+        reasons.append("source_document_unnamed")
+    for k, tag in (("locator", "locator_missing"), ("verified_at", "verified_at_missing"), ("conditions", "conditions_missing")):
+        if not fact.get(k):
+            reasons.append(tag)
+    if fact.get("verification_method") not in VERIFICATION_METHODS:
+        reasons.append("verification_method_invalid")
+    if fact.get("verification_method") == "ocr" and fact.get("ocr_review") != "OCR_HUMAN_CONFIRMED":
+        reasons.append("ocr_unreviewed")
+    if not str(fact.get("verified_by") or "").startswith("AI"):
+        reasons.append("ai_verified_by_missing")
+    if machine.get("kind") not in MACHINE_KINDS:
+        reasons.append("machine_kind_invalid")
+    if reasons:
+        return None, reasons
+    return "primary", []
+
+
+def sem_ok_for_ai(claim: dict, source: dict | None) -> bool:
+    """日付の主張は、その種別（発表日・発売年月・導入予定…）を答えられる資料でのみ AI 確認と認める。"""
+    if claim["claim_type"] in DATE_CLAIM_FACT:
+        needed = DATE_CLAIM_FACT[claim["claim_type"]].split(".", 1)[1]
+        return needed in ((source or {}).get("field_semantics") or [])
+    return True
+
+
 def derive_status(claim: dict, led: dict) -> tuple[str, list[str]]:
     """主張1件の検証状態を、台帳と記事から導出する。"""
     cid = claim["claim_id"]
@@ -647,15 +747,29 @@ def derive_status(claim: dict, led: dict) -> tuple[str, list[str]]:
             results.append(("UNVERIFIED", ["metric_mismatch"]))
             continue
         tier, reasons = fact_eligibility(fact, sources.get(fact.get("source_id")), machines.get(fact.get("machine_key")))
+        sem_fail = False
         if claim["claim_type"] in DATE_CLAIM_FACT and tier:
             needed = DATE_CLAIM_FACT[claim["claim_type"]].split(".", 1)[1]  # 'date.intro' → 'intro'
             if needed not in (sources[fact["source_id"]].get("field_semantics") or []):
                 tier, reasons = None, ["source_cannot_answer_date_kind"]
+                sem_fail = True
         # 値の比較
         if fact.get("normalized_value") is not None:
             same = values_equal(claim["normalized_value"], fact["normalized_value"])
         else:
             same = value_digest(claim["normalized_value"]) == fact.get("value_digest")
+        if tier is None and not sem_fail:
+            # 人間のレビュー/型式が未了でも、AI が一次資料の実在箇所を確認済みなら AI_SOURCE_CHECKED（人間承認ではない）。
+            ai_tier, ai_reasons = fact_ai_eligibility(fact, sources.get(fact.get("source_id")), machines.get(fact.get("machine_key")))
+            if ai_tier:
+                if sem_ok_for_ai(claim, sources.get(fact.get("source_id"))):
+                    if same:
+                        results.append(("AI_SOURCE_CHECKED", ["ai_source_checked", "human_review_pending"]))
+                    else:
+                        results.append(("CONFLICTING", ["value_differs_from_ai_checked_primary"]))
+                else:
+                    results.append(("UNVERIFIED", ["source_cannot_answer_date_kind"]))
+                continue
         if tier is None:
             # 根拠として未成熟（OCR未レビュー等）。食い違いも「候補」にとどめ、CONFLICTINGにはしない
             tag = "candidate_match" if same else "candidate_mismatch"
@@ -664,7 +778,7 @@ def derive_status(claim: dict, led: dict) -> tuple[str, list[str]]:
             results.append(("CONFLICTING", ["value_differs_from_" + tier]))
         else:
             results.append(("PRIMARY_VERIFIED" if tier == "primary" else "SECONDARY_CORROBORATED", ["matches_" + tier]))
-    order = ["NOT_APPLICABLE", "STALE", "CONFLICTING", "PRIMARY_VERIFIED", "SECONDARY_CORROBORATED", "UNVERIFIED"]
+    order = ["NOT_APPLICABLE", "STALE", "CONFLICTING", "PRIMARY_VERIFIED", "SECONDARY_CORROBORATED", "AI_SOURCE_CHECKED", "UNVERIFIED"]
     for st in order:
         for r in results:
             if r[0] == st:

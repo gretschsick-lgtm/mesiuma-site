@@ -1,5 +1,122 @@
 {
   "schema_version": 1,
   "_description": "機種の登録簿。machine_key、kind(slot/pachinko)、official_name、model_numbers、model_number_status(CONFIRMED/NOT_PUBLISHED/UNKNOWN/CONFLICTING)、variant、maker{brand,seller,producer}、aliases、machines_master_id(任意)。記事からの自動統合はしない。初期状態は空。",
-  "machines": []
+  "machines": [
+    {
+      "machine_key": "slot-basilisk4",
+      "kind": "slot",
+      "official_name": "スマスロ バジリスク～甲賀忍法帖～Ⅳ",
+      "model_numbers": [],
+      "model_number_status": "UNKNOWN",
+      "variant": null,
+      "maker": {
+        "brand": null,
+        "seller": null,
+        "producer": "アクロス（公式ページ『メーカー』欄の表記）"
+      },
+      "aliases": [],
+      "machines_master_id": null,
+      "model_number_note": "公式ページ/プレスリリース本文に型式の表記なし。業界メディアの検定一覧の候補表記は出典・同一性とも未確認のため登録しない。",
+      "identity_basis": {
+        "facts": [
+          "F-BASILISK4-NAME",
+          "F-BASILISK4-MAKER",
+          "F-BASILISK4-TYPE"
+        ],
+        "homonym_check": {
+          "status": "CONFIRMED_DISTINCT",
+          "checked_by": "AI",
+          "checked_at": "2026-12-08",
+          "evidence": "公式サイトのシリーズ機一覧に basilisk / basilisk2 / basilisk_kizuna / basilisk3 / basilisk_kizuna2 が別ページとして並び、本機は独立した basilisk4 ページ。名称に『甲賀忍法帖』『Ⅳ』を含み、絆2系とは別機種。"
+        }
+      }
+    },
+    {
+      "machine_key": "pachinko-milliongod-tenku",
+      "kind": "pachinko",
+      "official_name": "eミリオンゴッド-天空の雷撃-",
+      "model_numbers": [],
+      "model_number_status": "UNKNOWN",
+      "variant": null,
+      "maker": {
+        "brand": null,
+        "seller": null,
+        "producer": "メーシー（公式ページ『メーカー』欄の表記）"
+      },
+      "aliases": [],
+      "machines_master_id": null,
+      "model_number_note": "公式ページ/プレスリリース本文に型式の表記なし。業界メディアの検定一覧の候補表記は出典・同一性とも未確認のため登録しない。",
+      "identity_basis": {
+        "facts": [
+          "F-MG-NAME",
+          "F-MG-MAKER",
+          "F-MG-TYPE"
+        ],
+        "homonym_check": {
+          "status": "CONFIRMED_DISTINCT",
+          "checked_by": "AI",
+          "checked_at": "2026-12-08",
+          "evidence": "公式製品ページは『eミリオンゴッド-天空の雷撃-』として独立（URL milliongod_raigeki）。名称に『天空の雷撃』を含み、e(スマートパチンコ)・ミドル・筐体DIAMANTEと記載。神々の軌跡(スロット)等とは名称・遊技区分で区別できる。"
+        }
+      }
+    },
+    {
+      "machine_key": "pachinko-symphogear5",
+      "kind": "pachinko",
+      "official_name": "eフィーバー戦姫絶唱シンフォギア5 超デカ×スマートスタート",
+      "model_numbers": [],
+      "model_number_status": "UNKNOWN",
+      "variant": null,
+      "maker": {
+        "brand": null,
+        "seller": "株式会社SANKYO（プレスリリースの発行主体）",
+        "producer": null
+      },
+      "aliases": [],
+      "machines_master_id": null,
+      "model_number_note": "公式ページ/プレスリリース本文に型式の表記なし。業界メディアの検定一覧の候補表記は出典・同一性とも未確認のため登録しない。",
+      "identity_basis": {
+        "facts": [
+          "F-SG-NAME",
+          "F-SG-SELLER",
+          "F-SG-KIND"
+        ],
+        "homonym_check": {
+          "status": "CONFIRMED_DISTINCT",
+          "checked_by": "AI",
+          "checked_at": "2026-12-08",
+          "evidence": "プレスリリース本文の正式名称に『シンフォギア5』『超デカ×スマートスタート』を含み、スマートパチンコ機・2027年1月頃納品予定と記載。同シリーズの4以前の機種とは名称で区別でき、同名のスロット機でもない。"
+        }
+      }
+    },
+    {
+      "machine_key": "slot-monogatari",
+      "kind": "slot",
+      "official_name": "Lパチスロ もののがたり",
+      "model_numbers": [],
+      "model_number_status": "UNKNOWN",
+      "variant": null,
+      "maker": {
+        "brand": null,
+        "seller": "株式会社SANKYO（プレスリリースの発行主体）",
+        "producer": null
+      },
+      "aliases": [],
+      "machines_master_id": null,
+      "model_number_note": "公式ページ/プレスリリース本文に型式の表記なし。業界メディアの検定一覧の候補表記は出典・同一性とも未確認のため登録しない。",
+      "identity_basis": {
+        "facts": [
+          "F-MN-NAME",
+          "F-MN-SELLER",
+          "F-MN-KIND"
+        ],
+        "homonym_check": {
+          "status": "CONFIRMED_DISTINCT",
+          "checked_by": "AI",
+          "checked_at": "2026-12-08",
+          "evidence": "プレスリリース本文の正式名称は『Lパチスロ もののがたり』でスマートパチスロ機。パチンコ機『eフィーバーもののがたり』(2025年11月導入と記載)とは名称・遊技区分で区別できる。"
+        }
+      }
+    }
+  ]
 }

@@ -1,5 +1,198 @@
 {
   "schema_version": 1,
   "_description": "記事の主張と fact の紐付け。claim_id、article_id、machine_key、fact_id、span_hash、context_hash(検証時の記事原文・文脈のハッシュ)、status_override(NOT_APPLICABLEのみ)。span_hash/context_hash が現在の記事と違えば STALE。初期状態は空。",
-  "bindings": []
+  "bindings": [
+    {
+      "claim_id": "2026-12-08-milliongod-tenku-overview::bullet::機種名",
+      "article_id": "2026-12-08-milliongod-tenku-overview",
+      "machine_key": "pachinko-milliongod-tenku",
+      "span_hash": "4a55bd37c39f8f18",
+      "context_hash": "db4d3c1b454f328a",
+      "fact_id": "F-MG-NAME"
+    },
+    {
+      "claim_id": "2026-12-08-milliongod-tenku-overview::bullet::メーカー",
+      "article_id": "2026-12-08-milliongod-tenku-overview",
+      "machine_key": "pachinko-milliongod-tenku",
+      "span_hash": "f2bdc5f06ca30bb6",
+      "context_hash": "d018a3bf66d6714c",
+      "fact_id": "F-MG-MAKER"
+    },
+    {
+      "claim_id": "2026-12-08-milliongod-tenku-overview::bullet::筐体",
+      "article_id": "2026-12-08-milliongod-tenku-overview",
+      "machine_key": "pachinko-milliongod-tenku",
+      "span_hash": "943e4b9ccb99f379",
+      "context_hash": "6eea3a21aac3050b",
+      "fact_id": "F-MG-CABINET"
+    },
+    {
+      "claim_id": "2026-12-08-milliongod-tenku-overview::bullet::タイプ",
+      "article_id": "2026-12-08-milliongod-tenku-overview",
+      "machine_key": "pachinko-milliongod-tenku",
+      "span_hash": "690a7bdeb358ea5d",
+      "context_hash": "572a6a52e9a6e8ae",
+      "fact_id": "F-MG-TYPE"
+    },
+    {
+      "claim_id": "2026-12-08-milliongod-tenku-overview::bullet::発売年月",
+      "article_id": "2026-12-08-milliongod-tenku-overview",
+      "machine_key": "pachinko-milliongod-tenku",
+      "span_hash": "d137b9be9da47284",
+      "context_hash": "cf44ca80ce16af2b",
+      "fact_id": "F-MG-RELEASE"
+    },
+    {
+      "claim_id": "2026-12-08-milliongod-tenku-overview::bullet::連続回転率",
+      "article_id": "2026-12-08-milliongod-tenku-overview",
+      "machine_key": "pachinko-milliongod-tenku",
+      "span_hash": "3d48ad65cda6ac28",
+      "context_hash": "7a9001bab4ce540a",
+      "fact_id": "F-MG-CONT-SPIN"
+    },
+    {
+      "claim_id": "2026-12-08-milliongod-tenku-overview::bullet::lt突入確率",
+      "article_id": "2026-12-08-milliongod-tenku-overview",
+      "machine_key": "pachinko-milliongod-tenku",
+      "span_hash": "18290ff557b5ce08",
+      "context_hash": "2867063a97166063",
+      "fact_id": "F-MG-ENTRY-MAX"
+    },
+    {
+      "claim_id": "2026-12-08-milliongod-tenku-overview::bullet::lt継続率",
+      "article_id": "2026-12-08-milliongod-tenku-overview",
+      "machine_key": "pachinko-milliongod-tenku",
+      "span_hash": "6ec863c83731c168",
+      "context_hash": "c380d58f303044d2",
+      "fact_id": "F-MG-CONT-RATE"
+    },
+    {
+      "claim_id": "2026-12-08-milliongod-tenku-overview::bullet::lt出玉",
+      "article_id": "2026-12-08-milliongod-tenku-overview",
+      "machine_key": "pachinko-milliongod-tenku",
+      "span_hash": "6883ac9fe038bacc",
+      "context_hash": "94fb69c0c280bc21",
+      "fact_id": "F-MG-LT-PAYOUT"
+    },
+    {
+      "claim_id": "2026-12-08-milliongod-tenku-overview::bullet::確認日",
+      "article_id": "2026-12-08-milliongod-tenku-overview",
+      "machine_key": "pachinko-milliongod-tenku",
+      "span_hash": "d1c7ce8412bb0c8e",
+      "context_hash": "a59a75ff982918a9",
+      "status_override": "NOT_APPLICABLE"
+    },
+    {
+      "claim_id": "2026-12-08-symphogear5-announcement::bullet::正式名称",
+      "article_id": "2026-12-08-symphogear5-announcement",
+      "machine_key": "pachinko-symphogear5",
+      "span_hash": "daada1bc22221d73",
+      "context_hash": "c35d585a135559f2",
+      "fact_id": "F-SG-NAME"
+    },
+    {
+      "claim_id": "2026-12-08-symphogear5-announcement::bullet::発表日",
+      "article_id": "2026-12-08-symphogear5-announcement",
+      "machine_key": "pachinko-symphogear5",
+      "span_hash": "d0a4e1cfbd9a5170",
+      "context_hash": "d82bfc259087be4c",
+      "fact_id": "F-SG-ANNOUNCE"
+    },
+    {
+      "claim_id": "2026-12-08-symphogear5-announcement::bullet::発売元",
+      "article_id": "2026-12-08-symphogear5-announcement",
+      "machine_key": "pachinko-symphogear5",
+      "span_hash": "bec0cb2a5419958c",
+      "context_hash": "380ce224b0dc47f4",
+      "fact_id": "F-SG-SELLER"
+    },
+    {
+      "claim_id": "2026-12-08-symphogear5-announcement::bullet::機種区分",
+      "article_id": "2026-12-08-symphogear5-announcement",
+      "machine_key": "pachinko-symphogear5",
+      "span_hash": "4c272dea8623395d",
+      "context_hash": "6d20f68239c14185",
+      "fact_id": "F-SG-KIND"
+    },
+    {
+      "claim_id": "2026-12-08-symphogear5-announcement::bullet::納品予定",
+      "article_id": "2026-12-08-symphogear5-announcement",
+      "machine_key": "pachinko-symphogear5",
+      "span_hash": "2998a6ad3029ad06",
+      "context_hash": "b64b173364c7828c",
+      "fact_id": "F-SG-DELIVERY-PLANNED"
+    },
+    {
+      "claim_id": "2026-12-08-symphogear5-announcement::bullet::総楽曲数",
+      "article_id": "2026-12-08-symphogear5-announcement",
+      "machine_key": "pachinko-symphogear5",
+      "span_hash": "eff1cfd79a5752c6",
+      "context_hash": "5dcdcdc9905406b5",
+      "fact_id": "F-SG-SONGS"
+    },
+    {
+      "claim_id": "2026-12-08-symphogear5-announcement::bullet::確認日",
+      "article_id": "2026-12-08-symphogear5-announcement",
+      "machine_key": "pachinko-symphogear5",
+      "span_hash": "f32d538002208498",
+      "context_hash": "a59a75ff982918a9",
+      "status_override": "NOT_APPLICABLE"
+    },
+    {
+      "claim_id": "2026-12-08-basilisk4-overview::bullet::機種名",
+      "article_id": "2026-12-08-basilisk4-overview",
+      "machine_key": "slot-basilisk4",
+      "span_hash": "69ea2a6995ce16ff",
+      "context_hash": "db4d3c1b454f328a",
+      "fact_id": "F-BASILISK4-NAME"
+    },
+    {
+      "claim_id": "2026-12-08-basilisk4-overview::bullet::メーカー",
+      "article_id": "2026-12-08-basilisk4-overview",
+      "machine_key": "slot-basilisk4",
+      "span_hash": "a5c8eb0c205d3780",
+      "context_hash": "d018a3bf66d6714c",
+      "fact_id": "F-BASILISK4-MAKER"
+    },
+    {
+      "claim_id": "2026-12-08-basilisk4-overview::bullet::発売年月",
+      "article_id": "2026-12-08-basilisk4-overview",
+      "machine_key": "slot-basilisk4",
+      "span_hash": "d137b9be9da47284",
+      "context_hash": "cf44ca80ce16af2b",
+      "fact_id": "F-BASILISK4-RELEASE"
+    },
+    {
+      "claim_id": "2026-12-08-basilisk4-overview::bullet::タイプ",
+      "article_id": "2026-12-08-basilisk4-overview",
+      "machine_key": "slot-basilisk4",
+      "span_hash": "9a0126f577e23a90",
+      "context_hash": "572a6a52e9a6e8ae",
+      "fact_id": "F-BASILISK4-TYPE"
+    },
+    {
+      "claim_id": "2026-12-08-basilisk4-overview::bullet::号機区分",
+      "article_id": "2026-12-08-basilisk4-overview",
+      "machine_key": "slot-basilisk4",
+      "span_hash": "3b992c4d11512db9",
+      "context_hash": "bf39b4c80aa27c17",
+      "fact_id": "F-BASILISK4-GEN"
+    },
+    {
+      "claim_id": "2026-12-08-basilisk4-overview::bullet::筐体",
+      "article_id": "2026-12-08-basilisk4-overview",
+      "machine_key": "slot-basilisk4",
+      "span_hash": "8cdc60e31895f961",
+      "context_hash": "6eea3a21aac3050b",
+      "fact_id": "F-BASILISK4-CABINET"
+    },
+    {
+      "claim_id": "2026-12-08-basilisk4-overview::bullet::確認日",
+      "article_id": "2026-12-08-basilisk4-overview",
+      "machine_key": "slot-basilisk4",
+      "span_hash": "d1c7ce8412bb0c8e",
+      "context_hash": "a59a75ff982918a9",
+      "status_override": "NOT_APPLICABLE"
+    }
+  ]
 }

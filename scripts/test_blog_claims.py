@@ -262,7 +262,56 @@ if shipped:
 # ───────────────────────── [11] 台帳の構造・権利の独立 ─────────────────────────
 print("[11] 台帳の初期状態・検証・権利の独立性")
 led0 = B.load_ledger()
-ok(all(led0[k] == [] for k in ("sources", "machines", "facts", "bindings")), "11a 初期状態の台帳は4層とも空（公式値を自動登録していない）")
+# 11a（恒久的な不変条件）: 空の台帳でも登録済みの台帳でも成り立つ
+_srcs0 = {s["source_id"]: s for s in led0["sources"]}
+_macs0 = {m["machine_key"]: m for m in led0["machines"]}
+_facts0 = {f["fact_id"]: f for f in led0["facts"]}
+ok(B.validate_ledger(led0) == [], "11a-1 実台帳のスキーマ・ID一意・参照先が正しい")
+ok(B.validate_ledger({"sources": [], "machines": [], "facts": [], "bindings": []}) == [], "11a-2 空の台帳も検証を通る")
+ok(
+    all(
+        B.fact_eligibility(f, _srcs0.get(f.get("source_id")), _macs0.get(f.get("machine_key")))[0] is None
+        for f in led0["facts"]
+        if not f.get("reviewer") or _macs0.get(f.get("machine_key"), {}).get("model_number_status", "UNKNOWN") not in ("CONFIRMED", "NOT_PUBLISHED")
+    ),
+    "11a-3 レビュー担当者が空、または型式未確認の fact は根拠として承認されない",
+)
+ok(all(not f.get("reviewer") or f.get("human_review") != "PENDING" for f in led0["facts"]), "11a-4 人間レビュー待ち(PENDING)の fact に架空の reviewer が入っていない")
+_bad_b = copy.deepcopy(led0)
+_bad_b["bindings"].append({"claim_id": "x::y", "article_id": "x", "machine_key": "m", "fact_id": "NO-SUCH", "span_hash": "a", "context_hash": "b"})
+ok(any("fact_id が存在しない" in e for e in B.validate_ledger(_bad_b)), "11a-5 存在しない fact を指す binding は拒否される")
+# 実台帳の binding: 現状（レビュー待ち）では検証済みにならず、レビュー・型式を満たすと検証済みになる
+for b in led0["bindings"]:
+    if "fact_id" not in b:
+        continue
+    art_path = ROOT / "scripts" / "blog_drafts"
+    cand = None
+    for dp in art_path.glob("*.draft.json"):
+        a = json.loads(dp.read_text(encoding="utf-8"))["article"]
+        if a["id"] == b["article_id"]:
+            cand = a
+    if cand is None:
+        continue
+    cmap = {c["claim_id"]: c for c in B.extract_claims(cand)}
+    claim = cmap.get(b["claim_id"])
+    ok(claim is not None, "11a-6 binding の claim が記事に存在する")
+    if claim is None:
+        continue
+    _st0 = B.derive_status(claim, led0)[0]
+    ok(_st0 in ("AI_SOURCE_CHECKED", "UNVERIFIED") and _st0 != "PRIMARY_VERIFIED", "11a-7 人間レビュー待ちの実台帳では PRIMARY_VERIFIED にならない（AI確認止まり）")
+    ok(_st0 == "AI_SOURCE_CHECKED", "11a-7b AI が一次資料を確認済みの fact は AI_SOURCE_CHECKED（人間承認とは別の状態）")
+    sim = copy.deepcopy(led0)
+    for f in sim["facts"]:
+        f["reviewer"] = "テスト用の人間レビュー担当者"
+    for m in sim["machines"]:
+        m["model_number_status"] = "NOT_PUBLISHED"
+    ok(B.derive_status(claim, sim)[0] == "PRIMARY_VERIFIED", "11a-8 レビューと型式状態が満たされれば検証済みになる（経路は機能する）")
+    wrong = copy.deepcopy(sim)
+    wrong["machines"].append({"machine_key": "other", "kind": "slot", "official_name": "別機種", "model_numbers": [], "model_number_status": "NOT_PUBLISHED"})
+    for f in wrong["facts"]:
+        if f["fact_id"] == b["fact_id"]:
+            f["machine_key"] = "other"
+    ok(B.derive_status(claim, wrong)[0] != "PRIMARY_VERIFIED", "11a-9 別機種の fact は根拠として使えない")
 ok(B.validate_ledger(led0) == [], "11b 空の台帳は検証を通る")
 bad = mk_ledger(cl[cid6], "setting6.at_prob", RATIO_266, override="PRIMARY_VERIFIED")
 ok(any("status_override" in e for e in B.validate_ledger(bad)), "11c 検証済みへの status_override は禁止（NOT_APPLICABLE のみ）")
