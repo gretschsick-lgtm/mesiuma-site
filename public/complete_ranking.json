@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-10T13:30:51+09:00",
+  "generated_at": "2026-12-10T14:51:05+09:00",
   "monthly": [
     {
       "month": "2026-12",
       "label": "2026年12月",
-      "total_count": 152,
+      "total_count": 154,
       "stores": [
         {
           "rank": 1,
+          "name": "マルハン入間店 パワ店イッチー",
+          "count": 4,
+          "x_url": "https://x.com/marujagten"
+        },
+        {
+          "rank": 2,
           "name": "メガフェイス1300淀川",
           "count": 3,
           "x_url": "https://x.com/megaface_1300"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "name": "メガフェイス960飯塚",
           "count": 3,
           "x_url": "https://x.com/megaface_960"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "name": "キコーナ堺本店",
           "count": 3,
           "x_url": "https://x.com/ksakaihonten"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "name": "マルハン袋井店",
           "count": 3,
           "x_url": "https://x.com/maruhan_fukuroi"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "ARROW浪速店",
           "count": 3,
           "x_url": "https://x.com/arrow_naniwa"
-        },
-        {
-          "rank": 6,
-          "name": "マルハン入間店 パワ店イッチー",
-          "count": 3,
-          "x_url": "https://x.com/marujagten"
         },
         {
           "rank": 7,
@@ -71,7 +71,7 @@
         {
           "rank": 1,
           "name": "L革命機ヴァルヴレイヴ2",
-          "count": 28
+          "count": 29
         },
         {
           "rank": 2,
@@ -110,12 +110,12 @@
         },
         {
           "rank": 9,
-          "name": "Lチバリヨ2ZB",
+          "name": "Re:ゼロから始める異世界生活",
           "count": 3
         },
         {
           "rank": 10,
-          "name": "L東京喰種",
+          "name": "Lチバリヨ2ZB",
           "count": 3
         }
       ],
@@ -1450,7 +1450,7 @@
       {
         "rank": 1,
         "name": "L革命機ヴァルヴレイヴ2",
-        "count": 1047
+        "count": 1048
       },
       {
         "rank": 2,
@@ -1550,7 +1550,7 @@
         "count": 23
       }
     ],
-    "total_count": 5963
+    "total_count": 5965
   },
   "store_complete_counts": {
     "ダイナム岐阜関緑町店~Since2023.12.28~": 125,
@@ -1646,6 +1646,7 @@
     "ユーコーラッキー37太宰府店": 15,
     "ーク出水店": 15,
     "T-MAX新栄店": 15,
+    "マルハン入間店 パワ店イッチー": 15,
     "エクスアリーナ松戸": 14,
     "SuperD'station39女神店": 14,
     "ベガビック1130豊川店": 14,
@@ -1653,7 +1654,6 @@
     "テキサス656山口店": 14,
     "ＢＩＧディッパー京都駅前店": 14,
     "ライブガーデン鹿沼グランドシティ": 14,
-    "マルハン入間店 パワ店イッチー": 14,
     "マルハンメガシティ静岡": 14,
     "M&K岡崎店": 13,
     "SUPER COSMO PREMIUM大東店": 13,
@@ -1749,6 +1749,7 @@
     "ウイングあすと長町店": 7,
     "デマッセ梅津店・ライト館": 7,
     "綾瀬上土棚店": 7,
+    "９９９（スリーナイン）": 7,
     "大阪No.1店長を目指す(キングオブキングス1007大阪": 7,
     "京橋会館＆GENESIS": 7,
     "ワンダーランド1177谷山店": 7,
@@ -1776,7 +1777,6 @@
     "BIGディッパー花小金井店": 6,
     "ホームラン菰野店": 6,
     "フジコー三島店": 6,
-    "９９９（スリーナイン）": 6,
     "ダイナム鹿児島上川内店": 6,
     "サンシャインKYORAKU平針": 6,
     "ZENT小坂店 NO.1店長": 6,
@@ -2508,8 +2508,8 @@
     "アラジン白河店": 1
   },
   "store_id_coverage": {
-    "records_with_store_id": 5121,
-    "records_without_store_id": 842,
+    "records_with_store_id": 5122,
+    "records_without_store_id": 843,
     "canonical_store_ids": 704
   }
 }
