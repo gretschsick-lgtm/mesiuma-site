@@ -67,6 +67,29 @@
     "store_id": "ea74f5e33b"
   },
   {
+    "id": "359b41ab34c9",
+    "date": "2026-12-07",
+    "time": "22:59",
+    "store": "マルハン袋井店",
+    "machine": "L東京喰種",
+    "machine_type": "slot",
+    "slot_number": "580",
+    "text": "580番台　L東京喰種  ㊗️コンプリート達成㊗️ 閉店間際ギリギリでしたが コンプリートおめでとうございます🎉",
+    "x_url": "https://x.com/maruhan_fukuroi/status/2129938848067334559",
+    "store_handle": "maruhan_fukuroi",
+    "store_x_url": "https://x.com/maruhan_fukuroi",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-10T03:53:45Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY8QFLnboAABIz1?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HY2d3iSbYAA58q5?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY8QFLnboAABIz1?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000006",
+    "store_id": "1f0627c183"
+  },
+  {
     "id": "a10d5ad6bca0",
     "date": "2026-12-07",
     "time": "22:34",
