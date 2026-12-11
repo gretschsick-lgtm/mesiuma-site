@@ -201,6 +201,28 @@
     "store_id": "2037f8b1a8"
   },
   {
+    "id": "91f9078c8da1",
+    "date": "2026-12-07",
+    "time": "20:21",
+    "store": "プレゴ立川店",
+    "machine": "スマスロ モンスターハンターライズ",
+    "machine_type": "slot",
+    "slot_number": "1223",
+    "text": "⚔️討伐完了報告⚔️ モンスターハンターライズ 　　　1223番台 コンプリート達成㊗️ おめでとうございます🎊",
+    "x_url": "https://x.com/prego_tachikawa/status/2129898978036871237",
+    "store_handle": "prego_tachikawa",
+    "store_x_url": "https://x.com/prego_tachikawa",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-11T07:14:39Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY7r1NPb0AAYmbA?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY7r1NPb0AAYmbA?format=jpg&name=large",
+    "machine_id": "0d652db7-1bf6-49d3-8e48-8293e3debd0d",
+    "store_id": "ec9c352983"
+  },
+  {
     "id": "618e29ca61e4",
     "date": "2026-12-07",
     "time": "19:59",
