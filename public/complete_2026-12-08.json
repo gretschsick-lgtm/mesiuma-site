@@ -24,6 +24,29 @@
     "store_id": "1674e7f5b3"
   },
   {
+    "id": "1232dbf4711a",
+    "date": "2026-12-08",
+    "time": "22:15",
+    "store": "ビックマーチ藤代店@店舗の仲間たち",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "346",
+    "text": "出ました、✨本日のコンプリート報告✨ 『e牙狼12黄金騎士極限』から な・ん・と、2台もっ 『346番台』と『456番台』 打たれていたお客様おめでとうございます🎉  明日は『店休日』となります🙏 12月8日(火)の新台入替をお楽しみに‼️",
+    "x_url": "https://x.com/bm_fujishiro/status/2129565321627648012",
+    "store_handle": "bm_fujishiro",
+    "store_x_url": "https://x.com/bm_fujishiro",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-11T20:20:21Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY28J12awAAWMjr?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HY28MGPacAAKukW?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY28J12awAAWMjr?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "082c2eac75"
+  },
+  {
     "id": "6e5593021cf8",
     "date": "2026-12-08",
     "time": "21:55",
@@ -153,6 +176,28 @@
     "image_url": "https://pbs.twimg.com/media/HZA08SNbwAAr6yF?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000022",
     "store_id": "f05651bd65"
+  },
+  {
+    "id": "7f7d8dd0b257",
+    "date": "2026-12-08",
+    "time": "17:40",
+    "store": "ビックマーチ藤代店@店舗の仲間たち",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "348",
+    "text": "✨【コンプリート報告】✨  出ました‼️  348番台　e牙狼12黄金騎士極限  打たれていたお客様おめでとうございます🎊",
+    "x_url": "https://x.com/bm_fujishiro/status/2130220851111035230",
+    "store_handle": "bm_fujishiro",
+    "store_x_url": "https://x.com/bm_fujishiro",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-11T20:20:21Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZAQi8YbMAEQ4Pv?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZAQi8YbMAEQ4Pv?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "082c2eac75"
   },
   {
     "id": "6be4f95cdb09",

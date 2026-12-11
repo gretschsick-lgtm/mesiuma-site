@@ -1,5 +1,27 @@
 [
   {
+    "id": "8f503a872a81",
+    "date": "2026-12-11",
+    "time": "19:56",
+    "store": "ＭＪアリーナ干隈店",
+    "machine": "L革命機ヴァルヴレイヴ2",
+    "machine_type": "slot",
+    "slot_number": "227",
+    "text": "🎉🎉🎉本日12月11日🎉🎉🎉  🥇Lヴァルヴレイヴ2　227番台🥇  🎊🎊🎊コンプリート達成🎊🎊🎊  ㊗️㊗️おめでとうございます㊗️㊗️",
+    "x_url": "https://x.com/mjhosikuma/status/2131342390523007408",
+    "store_handle": "mjhosikuma",
+    "store_x_url": "https://x.com/mjhosikuma",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-11T20:17:28Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZQLwFubEAAODJt?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZQLwFubEAAODJt?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000002",
+    "store_id": "2b4d471207"
+  },
+  {
     "id": "c59f289908b2",
     "date": "2026-12-11",
     "time": "18:02",
@@ -43,5 +65,27 @@
     "image_url": "https://pbs.twimg.com/media/HZPyEXVasAAHGS5?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000002",
     "store_id": "5b93315c4d"
+  },
+  {
+    "id": "0c8e23f01b6a",
+    "date": "2026-12-11",
+    "time": "14:56",
+    "store": "グランドホール港南店",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "205",
+    "text": "元気印の日野ミク参上っ✨ 速報！今日のホールで、205番台の「e牙狼12黄金騎士極限」がコンプリート発動‼️🎉 こんな凄いドラマが生まれるなんて、ミクも思わずついつい、二度見しちゃったよ〜っｗ😆✨  達成されたお客様、本当におめでとうございますっ👏  #黄金騎士 #コンプリート達成 #日野ミク",
+    "x_url": "https://x.com/grand_konan/status/2131266839565201623",
+    "store_handle": "grand_konan",
+    "store_x_url": "https://x.com/grand_konan",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-11T20:16:56Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZPHYx7boAAGKKY?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZPHYx7boAAGKKY?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "63ba670979"
   }
 ]
