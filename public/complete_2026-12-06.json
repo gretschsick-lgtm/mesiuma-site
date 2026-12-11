@@ -88,6 +88,29 @@
     "machine_id": "11111111-1111-1111-1111-000000000019"
   },
   {
+    "id": "0cd8bff664b9",
+    "date": "2026-12-06",
+    "time": "21:26",
+    "store": "メガフェイス1070菊陽",
+    "machine": "e牙狼12",
+    "machine_type": "pachinko",
+    "slot_number": "502",
+    "text": "⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️  502番台 e牙狼12 コンプリート達成 #12月6日 #メガフェイス菊陽 ⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️",
+    "x_url": "https://x.com/MEGAFACE_1070/status/2129553079058198941",
+    "store_handle": "megaface_1070",
+    "store_x_url": "https://x.com/megaface_1070",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-11T10:00:00Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY2xNrHaUAAnai9?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HY2kOygboAAfB4p?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY2xNrHaUAAnai9?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000029",
+    "store_id": "ac9e0c0f5d"
+  },
+  {
     "id": "00e09ef3f7ea",
     "date": "2026-12-06",
     "time": "21:24",
@@ -130,6 +153,28 @@
     "image_url": "https://pbs.twimg.com/media/HY2vVI9awAErong?format=jpg&name=large",
     "machine_id": "b82cd024-1b5f-43cb-b717-b51184135f21",
     "store_id": "d5fbda7161"
+  },
+  {
+    "id": "36907816383e",
+    "date": "2026-12-06",
+    "time": "20:23",
+    "store": "FACE1300小倉南店",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "",
+    "text": "🐯e牙狼12黄金騎士極限🐯 コンプリート達成‼️‼️ おめでとうございます🎉  #メガフェイス1300小倉南",
+    "x_url": "https://x.com/face_1300/status/2129537222227734694",
+    "store_handle": "face_1300",
+    "store_x_url": "https://x.com/face_1300",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-11T09:59:52Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY2iz8OaMAE4go5?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY2iz8OaMAE4go5?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "18425371bb"
   },
   {
     "id": "924fea15203c",
@@ -218,6 +263,28 @@
     "image_url": "https://pbs.twimg.com/media/HY2NemHaoAA5sAw?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000028",
     "store_id": "3c6c23c24f"
+  },
+  {
+    "id": "b982d349980a",
+    "date": "2026-12-06",
+    "time": "17:46",
+    "store": "楽園池袋店ゲートウェイ",
+    "machine": "e東京喰種",
+    "machine_type": "pachinko",
+    "slot_number": "2516",
+    "text": "楽園池袋店ゲートウェイです🤠  本日、12月6日(日)　 4円パチンココーナーから  2516番台 【e東京喰種　超デカ超一撃ver.】  コンプリート機能が作動いたしました🏁 本日は遊技台停止となります😣😣  #ゲートウェイ #楽園池袋店 #コンプリート",
+    "x_url": "https://x.com/rakuenikebukuro/status/2129497681349509369",
+    "store_handle": "rakuenikebukuro",
+    "store_x_url": "https://x.com/rakuenikebukuro",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-11T09:58:26Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY1-A3fa4AAbHLI?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY1-A3fa4AAbHLI?format=jpg&name=large",
+    "machine_id": "b82cd024-1b5f-43cb-b717-b51184135f21",
+    "store_id": "ef707cf8fe"
   },
   {
     "id": "53ac95fa952b",

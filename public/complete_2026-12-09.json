@@ -1,5 +1,28 @@
 [
   {
+    "id": "a1e0ee3e464f",
+    "date": "2026-12-09",
+    "time": "21:41",
+    "store": "ビックマーチ東習志野店",
+    "machine": "Lミリオンゴッド神々の軌跡",
+    "machine_type": "slot",
+    "slot_number": "1204",
+    "text": "千葉最大1409台の出玉情報🎰  本日はコンプリート発動⚡️ 『1204番台 Lミリオンゴッド』 打っていたお客様おめでとうございます🎉  今日は新台入替でしたが、最新台Ｌ番長！番付の後ろにあるミリオンゴッドからおめでとうございます👏👏  #12月は周年月間 #ビックマーチ",
+    "x_url": "https://x.com/joypackx/status/2130644080099299772",
+    "store_handle": "joypackx",
+    "store_x_url": "https://x.com/joypackx",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-11T09:59:45Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZGRfkda4AApRpP?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HZGRf46bwAAce_x?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZGRfkda4AApRpP?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000004",
+    "store_id": "e744c71a3d"
+  },
+  {
     "id": "581d8b136a0c",
     "date": "2026-12-09",
     "time": "20:31",
@@ -42,5 +65,27 @@
     "image_url": "https://pbs.twimg.com/media/HZFx0btb0AAQp2W?format=jpg&name=large",
     "machine_id": "8e439e6c-c3b7-4a2a-a3e5-bb5f7de1cbac",
     "store_id": "a21784a348"
+  },
+  {
+    "id": "198f96e6f07d",
+    "date": "2026-12-09",
+    "time": "15:56",
+    "store": "メガフェイス1300淀川",
+    "machine": "L革命機ヴァルヴレイヴ2",
+    "machine_type": "slot",
+    "slot_number": "930",
+    "text": "🚨⚡️コンプリート速報⚡️🚨  🔥スマスロ ヴァルヴレイヴ2🔥  ━━━━━━━━━━━━ 🎊 930番台にて 🎊 🏆 コンプリート達成 🏆 ━━━━━━━━━━━━  おめでとうございます👏✨",
+    "x_url": "https://x.com/megaface_1300/status/2130557268752232708",
+    "store_handle": "megaface_1300",
+    "store_x_url": "https://x.com/megaface_1300",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-11T09:58:18Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZFCh8facAA38c7?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZFCh8facAA38c7?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000002",
+    "store_id": "5b93315c4d"
   }
 ]
