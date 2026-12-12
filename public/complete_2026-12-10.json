@@ -46,6 +46,50 @@
     "machine_id": "68dc490e-6079-4538-919d-7156151e6d7c"
   },
   {
+    "id": "296e3e9c3ba3",
+    "date": "2026-12-10",
+    "time": "22:08",
+    "store": "マルハン黒磯店",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "26",
+    "text": "こんばんは！！  26番台【e牙狼12黄金騎士極限】  ✨✨コンプリート達成✨✨ 🎉おめでとうございます🎉",
+    "x_url": "https://x.com/maruhankuroiso/status/2131013090259214491",
+    "store_handle": "maruhankuroiso",
+    "store_x_url": "",
+    "manager_x_url": "",
+    "source_account_type": "unknown",
+    "collected_at": "2026-12-12T15:52:13Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZLgG2mbsAAobYs?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZLgG2mbsAAobYs?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "28de27d2d8"
+  },
+  {
+    "id": "84ac09549088",
+    "date": "2026-12-10",
+    "time": "21:57",
+    "store": "トップワン八日市店",
+    "machine": "L真打吉宗",
+    "machine_type": "slot",
+    "slot_number": "280",
+    "text": "280番台 真打 吉宗 よりコンプリート機能が作動しました！  おめでとうございます🎊  2000枚のボーナス、9回目って液晶表示されてました💦  #コンプリート #トップワン八日市店 #真打吉宗",
+    "x_url": "https://x.com/toponeyokaichi/status/2131010378004103504",
+    "store_handle": "toponeyokaichi",
+    "store_x_url": "https://x.com/toponeyokaichi",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-12T15:52:13Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZLd9_BbYAADEhJ?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZLd9_BbYAADEhJ?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000010",
+    "store_id": "c0461a4c2f"
+  },
+  {
     "id": "1d5ad8ed5340",
     "date": "2026-12-10",
     "time": "21:27",

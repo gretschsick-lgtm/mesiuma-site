@@ -812,6 +812,29 @@
     "machine_id": "11111111-1111-1111-1111-000000000028"
   },
   {
+    "id": "ebbadc9d77d2",
+    "date": "2026-12-05",
+    "time": "13:22",
+    "store": "マルハンメガシティ静岡",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "134",
+    "text": "■134番台 ｅ牙狼黄金騎士極限  昨日に続き、本日もコンプリート達成！🎊 黄金騎士、今日もその名にふさわしい輝きでしたね。  達成されたお客様 おめでとうございます😍",
+    "x_url": "https://x.com/maruhanmegacity/status/2129431358330343597",
+    "store_handle": "maruhanmegacity",
+    "store_x_url": "https://x.com/maruhanmegacity",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-12T15:54:15Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY1CXXzagAA_guI?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HY1CZvJasAAsBu6?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY1CXXzagAA_guI?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "cd9395b6ca"
+  },
+  {
     "id": "504537c78b01",
     "date": "2026-12-05",
     "time": "09:15",

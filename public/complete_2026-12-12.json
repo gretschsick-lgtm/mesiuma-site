@@ -1,5 +1,50 @@
 [
   {
+    "id": "abc90caedf71",
+    "date": "2026-12-12",
+    "time": "22:09",
+    "store": "ワンダーランド諫早店",
+    "machine": "e牙狼12",
+    "machine_type": "pachinko",
+    "slot_number": "926",
+    "text": "🚨コンプリート速報🚨  本日3台目🫢  e牙狼12 926番台より  コンプリート達成‼️  おめでとうございます🎉🎉🎉",
+    "x_url": "https://x.com/wl___isahaya/status/2131738117086605352",
+    "store_handle": "wl___isahaya",
+    "store_x_url": "https://x.com/wl___isahaya",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-12T15:25:18Z",
+    "images": [
+      "https://pbs.twimg.com/amplify_video_thumb/2131737424682430464/img/MHxNdzwKvvN1E-oB.jpg?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HZP5L3JaAAAsDXS?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/amplify_video_thumb/2131737424682430464/img/MHxNdzwKvvN1E-oB.jpg?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000029",
+    "store_id": "c54985eb75"
+  },
+  {
+    "id": "05d2f60c3e49",
+    "date": "2026-12-12",
+    "time": "22:07",
+    "store": "本八幡UNO",
+    "machine": "スマスロ モンスターハンターライズ",
+    "machine_type": "slot",
+    "slot_number": "820",
+    "text": "本日は真正面からお届けします。 820番台「Lﾓﾝｽﾀｰﾊﾝﾀｰﾗｲｽﾞ」 🎊コンプリートおめでとうございます🎊",
+    "x_url": "https://x.com/uno_motoyawata/status/2131737639078511071",
+    "store_handle": "uno_motoyawata",
+    "store_x_url": "https://x.com/uno_motoyawata",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-12T15:25:18Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZV0DNSa0AAugBV?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZV0DNSa0AAugBV?format=jpg&name=large",
+    "machine_id": "0d652db7-1bf6-49d3-8e48-8293e3debd0d",
+    "store_id": "79aa02a2ae"
+  },
+  {
     "id": "b3cc99de7ed0",
     "date": "2026-12-12",
     "time": "19:30",

@@ -289,6 +289,28 @@
     "store_id": "98752ae840"
   },
   {
+    "id": "7a9548227f84",
+    "date": "2026-12-07",
+    "time": "19:13",
+    "store": "MGM阿久根",
+    "machine": "チバリヨ2",
+    "machine_type": "slot",
+    "slot_number": "558",
+    "text": "こんばんは🌇 MGM阿久根店です😄  先程のお時間、 558番台【Lチバリヨ2】  🏆コンプリート達成🏆 おめでとうございます🎖️",
+    "x_url": "https://x.com/mgmakune/status/2129881914970636767",
+    "store_handle": "mgmakune",
+    "store_x_url": "https://x.com/mgmakune",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-12T15:38:22Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY7cP7nbYAAmMCH?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY7cP7nbYAAmMCH?format=jpg&name=large",
+    "machine_id": "ff193d7c-5528-42f1-a2dc-8c18400b4912",
+    "store_id": "5861a43d92"
+  },
+  {
     "id": "348bcf63b71b",
     "date": "2026-12-07",
     "time": "18:56",
