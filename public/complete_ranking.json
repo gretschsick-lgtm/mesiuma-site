@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T01:01:58+09:00",
+  "generated_at": "2026-12-13T04:42:52+09:00",
   "monthly": [
     {
       "month": "2026-12",
       "label": "2026年12月",
-      "total_count": 226,
+      "total_count": 227,
       "stores": [
         {
           "rank": 1,
@@ -26,21 +26,21 @@
         },
         {
           "rank": 4,
+          "name": "マルハン入間店 パワ店イッチー",
+          "count": 5,
+          "x_url": "https://x.com/marujagten"
+        },
+        {
+          "rank": 5,
           "name": "FACE1300小倉南店",
           "count": 5,
           "x_url": "https://x.com/face_1300"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "楽園池袋店ゲートウェイ",
           "count": 4,
           "x_url": "https://x.com/rakuenikebukuro"
-        },
-        {
-          "rank": 6,
-          "name": "マルハン入間店 パワ店イッチー",
-          "count": 4,
-          "x_url": "https://x.com/marujagten"
         },
         {
           "rank": 7,
@@ -123,7 +123,7 @@
         {
           "rank": 1,
           "name": "e牙狼12黄金騎士極限",
-          "count": 50
+          "count": 51
         },
         {
           "rank": 2,
@@ -1507,7 +1507,7 @@
       {
         "rank": 1,
         "name": "e牙狼12黄金騎士極限",
-        "count": 850
+        "count": 851
       },
       {
         "rank": 2,
@@ -1555,7 +1555,7 @@
         "count": 23
       }
     ],
-    "total_count": 6037
+    "total_count": 6038
   },
   "store_complete_counts": {
     "ダイナム岐阜関緑町店~Since2023.12.28~": 125,
@@ -1647,6 +1647,7 @@
     "キコーナ松戸": 16,
     "ビックマーチひたちなか店": 16,
     "サラリーマン店長メガシティ静岡": 16,
+    "マルハン入間店 パワ店イッチー": 16,
     "テキサス段原店": 15,
     "ビックマーチ河和田東店": 15,
     "ベガビック1130豊川店": 15,
@@ -1654,7 +1655,6 @@
     "ユーコーラッキー37太宰府店": 15,
     "ーク出水店": 15,
     "T-MAX新栄店": 15,
-    "マルハン入間店 パワ店イッチー": 15,
     "マルハンメガシティ静岡": 15,
     "SuperD'station39女神店": 14,
     "テキサス656山口店": 14,
@@ -2521,7 +2521,7 @@
   },
   "store_id_coverage": {
     "records_with_store_id": 5181,
-    "records_without_store_id": 856,
+    "records_without_store_id": 857,
     "canonical_store_ids": 708
   }
 }
