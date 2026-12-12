@@ -24,6 +24,29 @@
     "store_id": "1674e7f5b3"
   },
   {
+    "id": "4cd5d9b1585f",
+    "date": "2026-12-08",
+    "time": "22:59",
+    "store": "ピーアーク北綾瀬駅前",
+    "machine": "Lパチスロ からくりサーカス2",
+    "machine_type": "slot",
+    "slot_number": "96",
+    "text": "12/8（火） ピーアーク北綾瀬駅前  スロット Lからくりサーカス2 96番台  コンプリート達成⚡️  #スロット #ピーアーク北綾瀬駅前 #コンプリート",
+    "x_url": "https://x.com/ParkPkunGarden/status/2130301173907476820",
+    "store_handle": "parkpkungarden",
+    "store_x_url": "https://x.com/ParkPkunGarden",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-12T07:26:40Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZBUOhKaAAA8d3M?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HZArrU1bgAAPZ4g?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZBUOhKaAAA8d3M?format=jpg&name=large",
+    "machine_id": "50a8867c-f0f0-4e60-9274-06d1435ebf1a",
+    "store_id": "2e05542225"
+  },
+  {
     "id": "1232dbf4711a",
     "date": "2026-12-08",
     "time": "22:15",
@@ -198,6 +221,29 @@
     "image_url": "https://pbs.twimg.com/media/HZAQi8YbMAEQ4Pv?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000028",
     "store_id": "082c2eac75"
+  },
+  {
+    "id": "5c95607ec2cf",
+    "date": "2026-12-08",
+    "time": "15:34",
+    "store": "プレイランドキャッスル高浜店",
+    "machine": "L革命機ヴァルヴレイヴ2",
+    "machine_type": "slot",
+    "slot_number": "476",
+    "text": "\\\\１２月はｯ周年月間ｯ！！// 【アソビの殿堂】から速報！  革命機ヴァルヴレイヴ２ 【４７６番台】にて  ≪コンプリート機能発動≫  ※開放は明日予定となります。  今回の新台入替で増台した ヴァルヴレイヴ２からコンプリート！ こ、こんなに早く、、 この後もみなさまのご来店をお待ちしてます！",
+    "x_url": "https://x.com/Hara_Strong/status/2130189202461753669",
+    "store_handle": "hara_strong",
+    "store_x_url": "https://x.com/hara_strong",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-12T07:28:55Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY_zybJbAAAd4BF?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HY_zybKaIAAsPce?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY_zybJbAAAd4BF?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000002",
+    "store_id": "4af5cc0d0b"
   },
   {
     "id": "6be4f95cdb09",

@@ -1,5 +1,27 @@
 [
   {
+    "id": "c4a5382081a8",
+    "date": "2026-12-09",
+    "time": "22:30",
+    "store": "グランドシップ",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "527",
+    "text": "みんな〜！こんばんはっっ🚢🌙✨ 東雲みなはですっ🎤💖  すっごく嬉しいニュース〜！！😳👑  【e牙狼12黄金騎士極限】 ✨【527番台】✨  見事に……＼＼コンプリート達成／／ですっっ！！🎉👏🌟  達成されたお客様、本当に本当におめでとうございますっっ！！🎊🏆",
+    "x_url": "https://x.com/grandship378/status/2130656217236131993",
+    "store_handle": "grandship378",
+    "store_x_url": "https://x.com/grandship378",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-12T07:42:17Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZGQi9gaoAATP5L?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZGQi9gaoAATP5L?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "faedd94a11"
+  },
+  {
     "id": "2886f946fa23",
     "date": "2026-12-09",
     "time": "22:05",
@@ -20,6 +42,29 @@
     "image_url": "https://pbs.twimg.com/media/HZGW52_aQAEPsrI?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000008",
     "store_id": "e88b656fb5"
+  },
+  {
+    "id": "2c6108198039",
+    "date": "2026-12-09",
+    "time": "21:59",
+    "store": "まるみつ三日月店",
+    "machine": "チバリヨ2",
+    "machine_type": "slot",
+    "slot_number": "1118",
+    "text": "速報📢  1118番台「チバリヨ2」コンプリート達成です👏  きゅ、92連・・・！？  おめでとうございます🎉",
+    "x_url": "https://x.com/maru_mikatsuki/status/2130648443890884620",
+    "store_handle": "maru_mikatsuki",
+    "store_x_url": "",
+    "manager_x_url": "",
+    "source_account_type": "unknown",
+    "collected_at": "2026-12-12T07:42:09Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZGUKk_aIAAH_Xp?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HZGULljbgAERJsR?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZGUKk_aIAAH_Xp?format=jpg&name=large",
+    "machine_id": "ff193d7c-5528-42f1-a2dc-8c18400b4912",
+    "store_id": "bf3f3e4572"
   },
   {
     "id": "a1e0ee3e464f",
