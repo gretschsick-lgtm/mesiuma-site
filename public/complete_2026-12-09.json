@@ -1,5 +1,27 @@
 [
   {
+    "id": "bf7101e4d08b",
+    "date": "2026-12-09",
+    "time": "23:56",
+    "store": "ARROW浪速店",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "489",
+    "text": "本日、  e牙狼12黄金騎士極限 　489番台  コンプリート達成‼️‼️おめでとうございます📷 #パチンコ #コンプリート",
+    "x_url": "https://x.com/arrow_naniwa/status/2130678041479372862",
+    "store_handle": "arrow_naniwa",
+    "store_x_url": "https://x.com/arrow_naniwa",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-12T12:30:06Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZGwWO2aYAAJ87L?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZGwWO2aYAAJ87L?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "dd02f6f68a"
+  },
+  {
     "id": "c4a5382081a8",
     "date": "2026-12-09",
     "time": "22:30",
@@ -154,5 +176,27 @@
     "image_url": "https://pbs.twimg.com/media/HZFCh8facAA38c7?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000002",
     "store_id": "5b93315c4d"
+  },
+  {
+    "id": "6557846fc30c",
+    "date": "2026-12-09",
+    "time": "08:00",
+    "store": "の宮店",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "13",
+    "text": "PSJ一の宮店です📷  12月9日（水） 新台入替  パチンココーナー 【コンプリート達成】 e牙狼12XX-MJ 13番台  🎉おめでとうございます🎉  本日も9時開店です  皆様のご来店を お待ちしております",
+    "x_url": "https://x.com/psj_ichinomiya/status/2130799665696383423",
+    "store_handle": "psj_ichinomiya",
+    "store_x_url": "",
+    "manager_x_url": "",
+    "source_account_type": "unknown",
+    "collected_at": "2026-12-12T12:30:05Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZFcjPfbAAAzIIr?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HZFcjO5aQAARhuh?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZFcjPfbAAAzIIr?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028"
   }
 ]
