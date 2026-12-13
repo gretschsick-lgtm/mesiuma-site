@@ -22,6 +22,27 @@
     "store_id": "f8132a1307"
   },
   {
+    "id": "50a2d1f6d62d",
+    "date": "2026-12-11",
+    "time": "22:10",
+    "store": "１２３＋N新市街店",
+    "machine": "L革命機ヴァルヴレイヴ2",
+    "machine_type": "slot",
+    "slot_number": "356",
+    "text": "おめでとうございます‼ 本日46枚貸スロットコーナーより  🔥🔥Lパチスロ 革命機ヴァルヴレイヴ2🔥🔥 356番台 😍 コンプリート達成です🥰！！",
+    "x_url": "https://x.com/123shinshigai/status/2131376109635985850",
+    "store_handle": "123shinshigai",
+    "store_x_url": "",
+    "manager_x_url": "",
+    "source_account_type": "unknown",
+    "collected_at": "2026-12-13T14:40:22Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZQqKhWbYAACsH6?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZQqKhWbYAACsH6?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000002"
+  },
+  {
     "id": "8e69bb695e7d",
     "date": "2026-12-11",
     "time": "21:39",
@@ -63,6 +84,28 @@
     "image_url": "https://pbs.twimg.com/media/HZQLwFubEAAODJt?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000002",
     "store_id": "2b4d471207"
+  },
+  {
+    "id": "97ba112f3f0b",
+    "date": "2026-12-11",
+    "time": "18:30",
+    "store": "メガフェイス1450本山",
+    "machine": "e東京喰種",
+    "machine_type": "pachinko",
+    "slot_number": "306",
+    "text": "🚨コンプ＊速報⚡🚨  1⃣2⃣月1⃣1⃣日(金)  リニューアル初日から 早くも【2台目】😲  306番台  ☕e東京喰種　超デカ超一撃ver.☕にて  #コンプリート　達成です🍾✨  おめでとうございます👏  どこからでもチャンスがあるこの状況😎 3台目、4台目と記録は伸びるのか！？  夕方・夜からのご来店も",
+    "x_url": "https://x.com/megaface_1450/status/2131320589423870088",
+    "store_handle": "megaface_1450",
+    "store_x_url": "https://x.com/megaface_1450",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-13T14:08:52Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZP2WylaEAEivC-?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZP2WylaEAEivC-?format=jpg&name=large",
+    "machine_id": "b82cd024-1b5f-43cb-b717-b51184135f21",
+    "store_id": "44b996496f"
   },
   {
     "id": "c59f289908b2",
