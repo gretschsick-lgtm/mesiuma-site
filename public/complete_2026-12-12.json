@@ -155,6 +155,28 @@
     "store_id": "703d5e39e5"
   },
   {
+    "id": "47984793b319",
+    "date": "2026-12-12",
+    "time": "20:29",
+    "store": "サンキワールド美作店",
+    "machine": "e女神のカフェテラス",
+    "machine_type": "pachinko",
+    "slot_number": "",
+    "text": "🌈🌈【e女神のカフェテラス】🌈🌈 🎉🎉コンプリート達成！🎉🎉 👏👏おめでとうございます👏👏",
+    "x_url": "https://x.com/sanki_mimasaka/status/2131713102681182717",
+    "store_handle": "sanki_mimasaka",
+    "store_x_url": "https://x.com/sanki_mimasaka",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-13T20:42:01Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZVdwrmaoAEbxq1?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZVdwrmaoAEbxq1?format=jpg&name=large",
+    "machine_id": "5c155c22-eedf-481e-824f-6b5d9073b0a7",
+    "store_id": "2da33fbb32"
+  },
+  {
     "id": "b2ad987be694",
     "date": "2026-12-12",
     "time": "20:12",
