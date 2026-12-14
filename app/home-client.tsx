@@ -24,6 +24,7 @@ type Ev = {
   // image_url は転載禁止のため保持しない
   url?: string;
   source?: string;
+  dateIso?: string;   // YYYY-MM-DD（年を含む判定用。API が年を確認できたものだけ）
 };
 
 type ApiEventRow = {
@@ -58,6 +59,7 @@ function adaptApiEvent(e: ApiEventRow): Ev {
     x_url:     e.x_url      ?? "",
     url:       e.source_url ?? "",
     source:    e.source     ?? "",
+    dateIso:   (e as ApiEventRow & { date_iso?: string }).date_iso,
   };
 }
 type YtVideo = { id: string; title: string; published: string; thumbnail?: string };
@@ -190,6 +192,8 @@ export default function Page() {
   const [events, setEvents]   = useState<Ev[]>([]);
   const [storeHp, setStoreHp] = useState<Record<string,string>>({});
   const [loaded, setLoaded]   = useState(false);
+  const [evMeta, setEvMeta]     = useState<{ latest_event_date: string | null; stale: boolean; upcoming_count: number } | null>(null);
+  const [evError, setEvError]   = useState(false);
   const [search, setSearch]   = useState("");
   const [area, setArea]       = useState("全て");
   const [pref, setPref]       = useState("全て");
@@ -231,8 +235,10 @@ export default function Page() {
     fetch("/api/events?limit=1000").then(r=>r.json()).then(d=>{
       const evs: Ev[] = (d.data ?? []).map(adaptApiEvent);
       setEvents(evs);
+      if (d.meta) setEvMeta(d.meta);
+      if (d.error) setEvError(true);
       setLoaded(true);
-    }).catch(()=>setLoaded(true));
+    }).catch(()=>{ setEvError(true); setLoaded(true); });
     fetch("/store_hp.json").then(r=>r.json()).then(setStoreHp).catch(()=>{});
     fetch("/pickup_stores.json").then(r=>r.json()).then(d=>setManualPickups(d.manual||[])).catch(()=>{});
     fetch("/store_machines.json").then(r=>r.json()).then(setStoreMachines).catch(()=>{});
@@ -284,12 +290,17 @@ export default function Page() {
     return `${String(now.getMonth()+1).padStart(2,"0")}/${String(now.getDate()).padStart(2,"0")}`;
   }, []);
 
+  const todayIso = useMemo(() => {
+    const d = new Date(new Date().getTime() + 9 * 3600 * 1000);   // JST の今日
+    return d.toISOString().slice(0, 10);
+  }, []);
+
   const grouped = useMemo(() => {
     const s = search.toLowerCase();
     const filtered = events.filter(ev => {
       if (!isValidStore(ev.store)) return false;
       if (!ev.date) return false;
-      if (ev.date < todayStr) return false;
+      if ((ev.dateIso ?? "") < todayIso) return false;   // 年を確認できないものは『開催予定』にしない
       if (showFavorites && !favorites.has(String(ev.id))) return false;
       if (!showFavorites && area !== "全て" && ev.area !== area) return false;
       if (!showFavorites && pref !== "全て" && ev.pref !== pref) return false;
@@ -302,8 +313,8 @@ export default function Page() {
       if (!map.has(d)) map.set(d, []);
       map.get(d)!.push(ev);
     });
-    return Array.from(map.entries()).sort((a,b)=>a[0].localeCompare(b[0]));
-  }, [events, search, area, pref, showFavorites, favorites, todayStr]);
+    return Array.from(map.entries()).sort((a,b)=>(a[1][0].dateIso ?? "").localeCompare(b[1][0].dateIso ?? ""));
+  }, [events, search, area, pref, showFavorites, favorites, todayIso]);
 
   const totalFiltered = grouped.reduce((n,[,evs])=>n+evs.length, 0);
 
@@ -311,17 +322,18 @@ export default function Page() {
   const filteredManualPickups = useMemo(() => {
     const torisaiStores = new Set(
       events
-        .filter(ev => ev.date >= todayStr && getEvType(ev) === "torisai")
+        .filter(ev => (ev.dateIso ?? "") >= todayIso && getEvType(ev) === "torisai")
         .map(ev => ev.store)
     );
     return manualPickups.filter(s => !torisaiStores.has(s.name));
-  }, [events, manualPickups, todayStr]);
+  }, [events, manualPickups, todayIso]);
 
   // 自動ピックアップ: 毎日変わるアツいイベントを最大6件
   const autoPickups = useMemo(() => {
     const now = new Date();
     const limit = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 7);
-    const limitStr = `${String(limit.getMonth()+1).padStart(2,"0")}/${String(limit.getDate()).padStart(2,"0")}`;
+    const limitIso = new Date(new Date(todayIso + "T00:00:00Z").getTime() + 7 * 86400000).toISOString().slice(0, 10);
+    void limit;
     const manualNames = new Set(manualPickups.map(s => s.name));
     const typePriority: Record<string, number> = { raiten: 0, shunen: 1, shindai: 2, torisai: 3, satsuei: 4, normal: 9 };
     // 日付ベースの毎日変わるシード
@@ -334,13 +346,13 @@ export default function Page() {
     const candidates = events
       .filter(ev =>
         isValidStore(ev.store) &&
-        ev.date && ev.date >= todayStr && ev.date <= limitStr &&
+        ev.dateIso && ev.dateIso >= todayIso && ev.dateIso <= limitIso &&
         getEvType(ev) !== "normal" &&
         !manualNames.has(ev.store) &&
         ev.store.length <= 25  // 長すぎる店舗名（文章化したもの）を除外
       )
       .sort((a, b) => {
-        const dateDiff = a.date.localeCompare(b.date);
+        const dateDiff = (a.dateIso ?? "").localeCompare(b.dateIso ?? "");
         if (dateDiff !== 0) return dateDiff;
         const typeDiff = typePriority[getEvType(a)] - typePriority[getEvType(b)];
         if (typeDiff !== 0) return typeDiff;
@@ -356,7 +368,7 @@ export default function Page() {
       if (result.length >= 12) break;
     }
     return result;
-  }, [events, manualPickups, todayStr]);
+  }, [events, manualPickups, todayStr, todayIso]);
 
   // ─── 店舗マシンデータ検索（部分一致）──────────────────────
   const findStoreMachine = useMemo(() => {
@@ -1415,7 +1427,14 @@ export default function Page() {
         </div>
 
         {!loaded && <div style={{ color: C.dim, padding: 60, textAlign: "center", fontSize: 14 }}>読み込み中...</div>}
-        {loaded && grouped.length === 0 && (
+        {loaded && grouped.length === 0 && (evError || evMeta?.stale) && (
+          <div style={{ color: C.muted, padding: "40px 20px", textAlign: "center", fontSize: 14, lineHeight: 1.8 }}>
+            {evError
+              ? "イベント情報を取得できませんでした。時間をおいて再度お試しください。"
+              : <>現在、確認できている今後の開催予定はありません。<br />イベント情報の自動収集が停止している可能性があります（最後に確認できた開催日: {evMeta?.latest_event_date ?? "不明"}）。<br />「イベントがない」とは限りません。各店舗の公式情報もご確認ください。</>}
+          </div>
+        )}
+        {loaded && grouped.length === 0 && !evError && !evMeta?.stale && (
           <div style={{ color: C.muted, padding: 60, textAlign: "center", fontSize: 14 }}>該当するイベントがありません</div>
         )}
 

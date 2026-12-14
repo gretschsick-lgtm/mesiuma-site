@@ -59,6 +59,7 @@ type Event = {
   url: string;
   source: string;
   // image_url は転載禁止のため型から除外
+  dateIso?: string;
 };
 
 // /api/events レスポンス行（Supabase 由来）
@@ -94,6 +95,7 @@ function adaptApiEvent(e: ApiEventRow): Event {
     x_url:     e.x_url     ?? "",
     url:       e.source_url ?? "",
     source:    e.source    ?? "",
+    dateIso:   (e as ApiEventRow & { date_iso?: string }).date_iso,
   };
 }
 
@@ -127,16 +129,17 @@ function formatDate(date: string): string {
   return `${parseInt(m)}月${parseInt(d)}日`;
 }
 
-function isToday(date: string): boolean {
-  const d = new Date();
-  const today = `${String(d.getMonth() + 1).padStart(2, "0")}/${String(d.getDate()).padStart(2, "0")}`;
-  return date === today;
+function todayJstIso(): string {
+  return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
 }
 
-function isFuture(date: string): boolean {
-  const d = new Date();
-  const today = `${String(d.getMonth() + 1).padStart(2, "0")}/${String(d.getDate()).padStart(2, "0")}`;
-  return date >= today;
+// 年を含む ISO 日付で判定する（年が確認できないイベントは API が返さない）
+function isToday(dateIso: string | undefined): boolean {
+  return !!dateIso && dateIso === todayJstIso();
+}
+
+function isFuture(dateIso: string | undefined): boolean {
+  return !!dateIso && dateIso >= todayJstIso();
 }
 
 // ── メシウマ指数（event_count → ★評価）────────────────────────────────────────
@@ -318,11 +321,11 @@ export default function StoreDetailPage() {
       if (machines[s.name]) setMachineInfo(machines[s.name] as MachineInfo);
 
       // 店舗ID確定後にイベントを /api/events で取得（store_id 完全一致）
-      fetch(`/api/events?store_id=${encodeURIComponent(id)}&limit=200`)
+      fetch(`/api/events?store_exact=${encodeURIComponent(s.name)}&limit=200`)
         .then(r => r.json())
         .then(d => {
           const evs: Event[] = (d.data ?? []).map(adaptApiEvent);
-          evs.sort((a, b) => b.date.localeCompare(a.date));
+          evs.sort((a, b) => (b.dateIso ?? "").localeCompare(a.dateIso ?? ""));
           setEvents(evs);
         })
         .catch(() => {});
@@ -352,8 +355,8 @@ export default function StoreDetailPage() {
     return () => window.removeEventListener("scroll", handler);
   }, []);
 
-  const upcomingEvents = useMemo(() => events.filter(ev => isFuture(ev.date)), [events]);
-  const pastEvents     = useMemo(() => events.filter(ev => !isFuture(ev.date)),  [events]);
+  const upcomingEvents = useMemo(() => events.filter(ev => isFuture(ev.dateIso)), [events]);
+  const pastEvents     = useMemo(() => events.filter(ev => !isFuture(ev.dateIso)),  [events]);
 
   const toggleExpand = (evId: string | number) => {
     setExpandedIds(prev => {
@@ -731,7 +734,7 @@ function EventCard({
   ev: Event; upcoming: boolean; expanded: boolean; onToggle: () => void;
 }) {
   const badge = getEventBadge(ev.event);
-  const today = isToday(ev.date);
+  const today = isToday(ev.dateIso);
   const detailLines = (ev.detail || "").split("\n").filter(l => l.trim());
   const hasLongDetail = detailLines.length > 4 || (ev.detail || "").length > 200;
   const displayLines  = expanded ? detailLines : detailLines.slice(0, 4);

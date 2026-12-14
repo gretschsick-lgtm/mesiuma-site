@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
-import { createAdminClient } from "@/lib/supabase";
+import { loadStaticEvents } from "@/lib/events/static-source";
+import { todayJstIso, addDaysIso } from "@/lib/events/dates";
 
 // ─── 型定義 ────────────────────────────────────────────────────────────────
 
@@ -20,12 +21,22 @@ type EventRow = {
   highlight: boolean;
   created_at: string;
   updated_at: string;
+  date_iso?: string;
+  year_status?: string;
   // image_url は意図的に含めない
 };
 
 type EventsResponse = {
   data: EventRow[];
   count: number;
+  meta: {
+    source: "static_verified";
+    latest_event_date: string | null;  // 年が確認できたイベントの最新開催日
+    upcoming_count: number;            // 今日以降の開催予定（年確認済み）
+    stale: boolean;                    // 今後の予定が全国で 0 件、または最新イベント日が 14 日以上前＝収集停止の可能性
+    unresolved_year_excluded: number;  // 年が確定できず一覧から除外した件数
+    note: string;
+  };
 };
 
 type ErrorResponse = {
@@ -33,51 +44,51 @@ type ErrorResponse = {
 };
 
 // ─── ルートハンドラ ────────────────────────────────────────────────────────
-
+// データ源: public/events_public.json（年を投稿日時から補完できたものだけ）。
+// 旧実装は Supabase の events テーブル（service_role 必須）を参照していたが、本番では鍵が未設定かつ
+// テーブルが 0 行のため 500/空になっていた。公開情報の読み取りに service_role は不要。
 export async function GET(
   req: NextRequest
 ): Promise<NextResponse<EventsResponse | ErrorResponse>> {
   try {
     const { searchParams } = req.nextUrl;
-
-    // クエリパラメータのパース
     const limitRaw = parseInt(searchParams.get("limit") ?? "200", 10);
     const limit    = Number.isNaN(limitRaw) ? 200 : Math.min(Math.max(limitRaw, 1), 1000);
     const pref     = searchParams.get("pref")     ?? null;
     const store    = searchParams.get("store")    ?? null;
-    const storeId  = searchParams.get("store_id") ?? null;
-    const date     = searchParams.get("date")     ?? null;
+    const date     = searchParams.get("date")     ?? null;   // YYYY-MM-DD
+    const storeExact = searchParams.get("store_exact") ?? null; // 店舗名の完全一致（店舗詳細用）
 
-    const supabase = createAdminClient();
+    const src = await loadStaticEvents(req.nextUrl.origin);
+    if (!src) return NextResponse.json({ error: "Service Unavailable" }, { status: 503 });
 
-    // image_url は SELECT から意図的に除外
-    let query = supabase
-      .from("events")
-      .select(
-        "id, store_id, store_name, pref, area, date, event_name, detail, " +
-        "cast_names, performer_id, x_url, source_url, source, highlight, created_at, updated_at"
-      )
-      .eq("ng_flag", false)
-      .order("date", { ascending: false })
-      .order("created_at", { ascending: false })
-      .limit(limit);
+    const today = todayJstIso();
+    let rows = src.rows as unknown as EventRow[];
+    if (pref)  rows = rows.filter((r) => r.pref === pref);
+    if (date)  rows = rows.filter((r) => r.date_iso === date);
+    if (store) rows = rows.filter((r) => (r.store_name ?? "").includes(store));
+    if (storeExact) rows = rows.filter((r) => r.store_name === storeExact);
+    // 今日以降を先に（近い順）、その後に過去（新しい順）。home は上位 limit 件だけを使う。
+    const upcoming = rows.filter((r) => (r.date_iso ?? "") >= today).sort((a, b) => (a.date_iso! < b.date_iso! ? -1 : 1));
+    const past = rows.filter((r) => (r.date_iso ?? "") < today);
+    const out = [...upcoming, ...past].slice(0, limit);
 
-    if (pref)    query = query.eq("pref", pref);
-    if (date)    query = query.eq("date", date);
-    if (storeId) query = query.eq("store_id", storeId);  // 完全一致（優先）
-    if (store)   query = query.ilike("store_name", `%${store}%`);
-
-    const { data, error } = await query;
-
-    if (error) {
-      console.error("[api/events] Supabase error:", error.message);
-      return NextResponse.json({ error: "Internal Server Error" }, { status: 500 });
-    }
-
-    const rows = (data ?? []) as EventRow[];
-    return NextResponse.json({ data: rows, count: rows.length });
+    // 全国で今後の開催予定が 1 件も確認できない、または最新の開催日が 14 日以上前なら『収集停止の可能性』
+    const anyUpcoming = src.rows.some((r) => r.date_iso >= today);
+    const stale = !anyUpcoming || src.latestEventDate === null || src.latestEventDate < addDaysIso(today, -14);
+    return NextResponse.json(
+      {
+        data: out, count: out.length,
+        meta: {
+          source: "static_verified", latest_event_date: src.latestEventDate, upcoming_count: upcoming.length, stale,
+          unresolved_year_excluded: src.unresolved,
+          note: "開催年は投稿日時からの推定（INFERRED）。年を確認できないイベントは一覧に含めません。収集が停止している間は『イベントなし』ではなく『未確認』です。",
+        },
+      },
+      { headers: { "Cache-Control": "public, s-maxage=300, stale-while-revalidate=3600" } }
+    );
   } catch (e) {
-    console.error("[api/events] Unexpected error:", e);
+    console.error("[api/events] Unexpected error:", e instanceof Error ? e.message : "unknown");
     return NextResponse.json({ error: "Internal Server Error" }, { status: 500 });
   }
 }
