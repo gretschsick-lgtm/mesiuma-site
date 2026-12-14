@@ -1,10 +1,11 @@
 name: コンプリート画像・動画補完
+# [COMPLETE-RETIRED 2026-12] コンプリート機能廃止に伴い schedule を無効化(手動実行 workflow_dispatch のみ残置)。復旧手順: COMPLETE_RETIREMENT.md
 
 on:
-  schedule:
+  # [COMPLETE-RETIRED] schedule:
     # update_complete（毎時0分・30分）の15分後に実行
     # JST 15:15〜翌2:45 を30分ごと（UTC 6:15〜17:45）
-    - cron: "15,45 6-17 * * *"
+  # [COMPLETE-RETIRED] - cron: "15,45 6-17 * * *"
   workflow_dispatch:
     inputs:
       limit:
@@ -17,6 +18,7 @@ env:
 
 jobs:
   fetch-images:
+    if: ${{ false }}  # [COMPLETE-RETIRED] 手動実行を含め、全ての実行を無効化（収集・書き込み・X投稿を行わない）
     runs-on: ubuntu-latest
     permissions:
       contents: write

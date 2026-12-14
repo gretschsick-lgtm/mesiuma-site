@@ -398,22 +398,6 @@ export async function getPublicEvents(options?: {
   return data ?? [];
 }
 
-/** NG除外済みコンプリート報告（日付・時刻降順） */
-export async function getPublicCompleteReports(limit = 300) {
-  const { data, error } = await getBrowserClient()
-    .from("complete_reports")
-    .select(
-      // image_url は意図的に SELECT から除外
-      "id, date, report_time, store_name, machine, slot_number, x_url, collected_at"
-    )
-    .order("date", { ascending: false })
-    .order("report_time", { ascending: false })
-    .limit(limit);
-
-  if (error) throw error;
-  return data ?? [];
-}
-
 /** 最新の fetch_logs（管理画面用） */
 export async function getRecentFetchLogs(limit = 50) {
   const { data, error } = await getBrowserClient()

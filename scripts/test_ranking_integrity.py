@@ -65,7 +65,14 @@ def aggregate(records):
 
 def test_A_output():
     print("[A] 生成済み complete_ranking.json 出力不変条件")
-    p = ROOT / "public" / "complete_ranking.json"
+    # コンプリート廃止後、アーカイブ済みデータ(非公開)の完全性・整合性を確認する。アーカイブ欠落は失敗にする。
+    p = ROOT / "archive" / "complete" / "complete_ranking.json"
+    import complete_archive_manifest as _M
+    errs = _M.verify()
+    ok(not errs, "アーカイブ(archive/complete)の完全性: 欠落・改変・未登録なし", "; ".join(errs[:3]))
+    if errs or not p.exists():
+        ok(False, "archive/complete/complete_ranking.json が存在する")
+        return
     d = json.load(open(p, encoding="utf-8"))
     m = d["monthly"]; t = d["total"]
     s = sum(x["total_count"] for x in m)
@@ -125,6 +132,10 @@ def test_C_realpop():
     # store 粒度
     st_ok = all(a["tot_store"][s] == sum(a["month_store"][ym].get(s, 0) for ym in a["month_store"]) for s in a["tot_store"])
     ok(st_ok, "store: total == Σ monthly（#3）")
+    if not a["tot_rec"]:
+        # 廃止後は load_ranking_history(public/) が空。履歴の中身はアーカイブ側で検査済み([A]・完全性)。ここでは空であること自体を確認する。
+        ok(not list((ROOT / "public").glob("complete_20*.json")), "公開側にコンプリート日別 JSON が無い（履歴はアーカイブ）")
+        return
     ok("2026-05" in a["month_rec"], "5月が全履歴母集団に含まれる（#5）")
 
 

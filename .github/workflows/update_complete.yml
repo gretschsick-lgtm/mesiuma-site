@@ -1,30 +1,31 @@
 name: Update Complete Info
+# [COMPLETE-RETIRED 2026-12] コンプリート機能廃止に伴い schedule を無効化(手動実行 workflow_dispatch のみ残置)。復旧手順: COMPLETE_RETIREMENT.md
 
 on:
-  schedule:
+  # [COMPLETE-RETIRED] schedule:
     # ── 24時間収集スケジュール ──────────────────────────────────────────────
     # JST 15:00〜翌2:00（夕方〜深夜・パチンコ営業時間帯）: 30分ごと フル収集
     # UTC 06:00〜17:00（30分間隔）
-    - cron: "*/30 6-17 * * *"
+  # [COMPLETE-RETIRED] - cron: "*/30 6-17 * * *"
     # ── プライムタイム固定補完（スケジューラーgap対策）──────────────────────
     # UTC 13:00 = JST 22:00: 21:00〜22:00帯の漏れ補完（コンプ投稿ピーク帯）
-    - cron: "0 13 * * *"
+  # [COMPLETE-RETIRED] - cron: "0 13 * * *"
     # UTC 14:30 = JST 23:30: 22:30〜23:30帯の漏れ補完
-    - cron: "30 14 * * *"
+  # [COMPLETE-RETIRED] - cron: "30 14 * * *"
     # JST 08:00・10:00・12:00（午前中）: 追加ラン（前日漏れ補完 + 朝投稿キャッチ）
     # UTC 23:00（JST 08:00）
-    - cron: "0 23 * * *"
+  # [COMPLETE-RETIRED] - cron: "0 23 * * *"
     # UTC 01:00（JST 10:00）
-    - cron: "0 1 * * *"
+  # [COMPLETE-RETIRED] - cron: "0 1 * * *"
     # UTC 04:00（JST 13:00）
-    - cron: "0 4 * * *"
+  # [COMPLETE-RETIRED] - cron: "0 4 * * *"
     # ── 夜間補完（メインウィンドウ後のギャップ埋め）──────────────────────────
     # UTC 18:00 = JST 翌03:00: メインウィンドウ終了(17:30)後の最初のフォールバック
-    - cron: "0 18 * * *"
+  # [COMPLETE-RETIRED] - cron: "0 18 * * *"
     # UTC 20:00 = JST 翌05:00: 深夜補完
-    - cron: "0 20 * * *"
+  # [COMPLETE-RETIRED] - cron: "0 20 * * *"
     # UTC 22:00 = JST 翌07:00: 朝前の最終補完（verify_complete.yml 実行直前）
-    - cron: "0 22 * * *"
+  # [COMPLETE-RETIRED] - cron: "0 22 * * *"
   workflow_dispatch: # 手動実行も可
     inputs:
       date:
@@ -49,6 +50,7 @@ env:
 
 jobs:
   collect:
+    if: ${{ false }}  # [COMPLETE-RETIRED] 手動実行を含め、全ての実行を無効化（収集・書き込み・X投稿を行わない）
     runs-on: ubuntu-latest
     timeout-minutes: 70  # keyword_b:250クエリ≒40分 / manager:220ハンドル≒55分 + バッファ
     strategy:
@@ -115,10 +117,11 @@ jobs:
           retention-days: 1
 
   merge:
+    if: ${{ false }}  # [COMPLETE-RETIRED] 手動実行を含め、全ての実行を無効化（収集・書き込み・X投稿を行わない）
     needs: collect
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    if: always()  # 一部のcollectジョブが失敗しても統合は実行
+    # (旧: if: always()) 廃止のため上の if: false を有効とする
 
     steps:
       - name: Checkout

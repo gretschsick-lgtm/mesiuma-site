@@ -1,9 +1,10 @@
 name: Post Complete Info to X
+# [COMPLETE-RETIRED 2026-12] コンプリート機能廃止に伴い schedule を無効化(手動実行 workflow_dispatch のみ残置)。復旧手順: COMPLETE_RETIREMENT.md
 
 on:
-  schedule:
+  # [COMPLETE-RETIRED] schedule:
     # JST 21:00（UTC 12:00）に毎日1回投稿
-    - cron: "0 12 * * *"
+  # [COMPLETE-RETIRED] - cron: "0 12 * * *"
   workflow_dispatch:
     inputs:
       date:
@@ -27,6 +28,7 @@ env:
 
 jobs:
   post:
+    if: ${{ false }}  # [COMPLETE-RETIRED] 手動実行を含め、全ての実行を無効化（収集・書き込み・X投稿を行わない）
     runs-on: ubuntu-latest
     timeout-minutes: 5
 

@@ -4,17 +4,6 @@ import { useEffect, useState, useMemo } from "react";
 import Link from "next/link";
 
 // ─── 型 ────────────────────────────────────────────────────────────────
-type CompleteEntry = {
-  id: string;
-  date: string;
-  time: string;
-  store: string;
-  machine: string;
-  seat?: string;
-  slot_number?: string;
-  x_url?: string;
-};
-
 type Event = {
   id?: string;
   store?: string;
@@ -68,7 +57,6 @@ function StatCard({
 
 // ─── メイン ──────────────────────────────────────────────────────────
 export default function AdminPage() {
-  const [completeData, setCompleteData] = useState<CompleteEntry[]>([]);
   const [events, setEvents] = useState<Event[]>([]);
   const [storeCount, setStoreCount] = useState(0);
   const [machineStores, setMachineStores] = useState<MachineStore[]>([]);
@@ -77,62 +65,23 @@ export default function AdminPage() {
 
   useEffect(() => {
     Promise.all([
-      fetch("/complete_info.json").then((r) => r.json()).catch(() => []),
       fetch("/events_public.json").then((r) => r.json()).then((d) => d?.events ?? d ?? []).catch(() => []),
-      fetch("/areas.json")
-        .then((r) => r.json())
-        .then((areas: Record<string, Record<string, unknown[]>>) => {
-          const count = Object.values(areas).reduce(
-            (a, pref) =>
-              a +
-              Object.values(pref).reduce((b, c) => b + (c as unknown[]).length, 0),
-            0
-          );
-          setStoreCount(count);
-        })
-        .catch(() => {}),
-      fetch("/store_machines.json").then((r) => r.json()).catch(() => []),
-    ]).then(([complete, ev, , mach]) => {
-      setCompleteData(complete);
-      setEvents(ev);
-      setMachineStores(mach);
+      // 店舗総数・都道府県は stores.json から取得（areas.json は廃止済みで存在しない）
+      fetch("/stores.json").then((r) => r.json()).catch(() => []),
+      // store_machines.json は「店舗名 → 台数情報」のオブジェクト（配列ではない）
+      fetch("/store_machines.json").then((r) => r.json()).catch(() => ({})),
+    ]).then(([ev, stores, mach]) => {
+      const storeList: { name?: string; pref?: string }[] = Array.isArray(stores) ? stores : [];
+      const prefByName = new Map(storeList.map((st) => [st.name ?? "", st.pref ?? ""]));
+      setStoreCount(storeList.length);
+      setEvents(Array.isArray(ev) ? ev : []);
+      const names = mach && typeof mach === "object" && !Array.isArray(mach) ? Object.keys(mach) : [];
+      setMachineStores(
+        names.map((name) => ({ store_id: name, store_name: name, pref: prefByName.get(name) || undefined })),
+      );
       setLoading(false);
-    });
+    }).catch(() => setLoading(false));
   }, []);
-
-  // コンプリート統計
-  const completeStats = useMemo(() => {
-    if (!completeData.length) return null;
-
-    // 日付別件数
-    const byDate: Record<string, number> = {};
-    for (const e of completeData) {
-      byDate[e.date] = (byDate[e.date] || 0) + 1;
-    }
-    const sortedDates = Object.entries(byDate).sort((a, b) =>
-      b[0].localeCompare(a[0])
-    );
-
-    // 機種別（上位10）
-    const byMachine: Record<string, number> = {};
-    for (const e of completeData) {
-      if (e.machine) byMachine[e.machine] = (byMachine[e.machine] || 0) + 1;
-    }
-    const topMachines = Object.entries(byMachine)
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 10);
-
-    // 店舗別（上位10）
-    const byStore: Record<string, number> = {};
-    for (const e of completeData) {
-      if (e.store) byStore[e.store] = (byStore[e.store] || 0) + 1;
-    }
-    const topStores = Object.entries(byStore)
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 10);
-
-    return { sortedDates, topMachines, topStores };
-  }, [completeData]);
 
   // イベント統計
   const eventStats = useMemo(() => {
@@ -175,8 +124,6 @@ export default function AdminPage() {
     );
   }
 
-  const todayStr = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
-  const latestDate = completeData[0]?.date || "";
 
   return (
     <div className="min-h-screen bg-gray-950 text-white">
@@ -209,92 +156,10 @@ export default function AdminPage() {
         {/* ─── サマリーカード ─── */}
         <section>
           <h2 className="text-lg font-semibold text-gray-300 mb-4">📦 データサマリー</h2>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
             <StatCard label="登録店舗数" value={storeCount} sub="全国47都道府県" color="blue" />
             <StatCard label="台数データ店舗" value={machineStores.length} sub={`${fmtNum(machineStores.length)} / ${fmtNum(storeCount)}`} color="green" />
-            <StatCard label="コンプリート総数" value={completeData.length} sub={`最新: ${latestDate}`} color="orange" />
             <StatCard label="イベント数" value={events.length} sub={eventStats ? `今後: ${eventStats.upcoming}件` : ""} color="purple" />
-          </div>
-        </section>
-
-        {/* ─── コンプリート分析 ─── */}
-        <section className="grid md:grid-cols-2 gap-6">
-          {/* 日付別件数 */}
-          <div className="bg-gray-900 rounded-xl p-5 border border-gray-800">
-            <h3 className="text-base font-bold text-orange-400 mb-4">
-              🎰 コンプリート（日付別）
-            </h3>
-            <div className="space-y-2">
-              {completeStats?.sortedDates.slice(0, 10).map(([date, cnt]) => {
-                const isToday = date === todayStr;
-                const max = completeStats.sortedDates[0]?.[1] || 1;
-                const pct = Math.round((cnt / max) * 100);
-                return (
-                  <div key={date} className="space-y-1">
-                    <div className="flex justify-between text-sm">
-                      <span className={isToday ? "text-orange-400 font-bold" : "text-gray-300"}>
-                        {isToday ? "🔴 " : ""}{date}
-                      </span>
-                      <span className="text-white font-mono">{cnt}件</span>
-                    </div>
-                    <div className="h-1.5 bg-gray-800 rounded-full overflow-hidden">
-                      <div
-                        className={`h-full rounded-full ${isToday ? "bg-orange-500" : "bg-orange-800"}`}
-                        style={{ width: `${pct}%` }}
-                      />
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* 機種別ランキング */}
-          <div className="bg-gray-900 rounded-xl p-5 border border-gray-800">
-            <h3 className="text-base font-bold text-purple-400 mb-4">
-              🏆 機種別コンプリートランキング
-            </h3>
-            <div className="space-y-2">
-              {completeStats?.topMachines.map(([machine, cnt], i) => {
-                const max = completeStats.topMachines[0]?.[1] || 1;
-                const pct = Math.round((cnt / max) * 100);
-                const medals = ["🥇", "🥈", "🥉"];
-                return (
-                  <div key={machine} className="space-y-1">
-                    <div className="flex justify-between text-sm">
-                      <span className="text-gray-300 truncate max-w-[200px]">
-                        {medals[i] || `${i + 1}.`} {machine}
-                      </span>
-                      <span className="text-white font-mono ml-2">{cnt}</span>
-                    </div>
-                    <div className="h-1.5 bg-gray-800 rounded-full overflow-hidden">
-                      <div
-                        className="h-full bg-purple-700 rounded-full"
-                        style={{ width: `${pct}%` }}
-                      />
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-
-        {/* ─── 店舗別コンプリート ─── */}
-        <section className="bg-gray-900 rounded-xl p-5 border border-gray-800">
-          <h3 className="text-base font-bold text-green-400 mb-4">
-            🏪 コンプリート報告が多い店舗 TOP10
-          </h3>
-          <div className="grid md:grid-cols-2 gap-x-8 gap-y-2">
-            {completeStats?.topStores.map(([store, cnt], i) => (
-              <div key={store} className="flex items-center justify-between text-sm py-1 border-b border-gray-800">
-                <span className="text-gray-300">
-                  <span className="text-gray-500 mr-2">{i + 1}.</span>
-                  {store}
-                </span>
-                <span className="text-green-400 font-mono font-bold">{cnt}件</span>
-              </div>
-            ))}
           </div>
         </section>
 
@@ -313,14 +178,14 @@ export default function AdminPage() {
           </div>
           <p className="text-xs text-gray-500 mt-3">
             ※ 全国{fmtNum(storeCount)}店舗中 {machineStores.length}店舗取得済み
-            （{Math.round((machineStores.length / storeCount) * 100)}%）
+            （{storeCount ? Math.round((machineStores.length / storeCount) * 100) : 0}%）
           </p>
         </section>
 
         {/* ─── 分析ツールリンク ─── */}
         <section>
           <h2 className="text-lg font-semibold text-gray-300 mb-4">🔗 外部ツール</h2>
-          <div className="grid md:grid-cols-3 gap-4">
+          <div className="grid md:grid-cols-2 gap-4">
             <a
               href="https://vercel.com/dashboard"
               target="_blank"
@@ -343,17 +208,6 @@ export default function AdminPage() {
                 自動収集スクリプトの実行ログ
               </div>
             </a>
-            <a
-              href="https://x.com/search?q=%E3%82%B3%E3%83%B3%E3%83%97%E3%83%AA%E3%83%BC%E3%83%88%E6%A9%9F%E8%83%BD%E7%99%BA%E5%8B%95+%E7%95%AA%E5%8F%B0&f=live"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-gray-900 border border-gray-700 hover:border-sky-500 rounded-xl p-4 transition group"
-            >
-              <div className="text-sky-400 text-lg mb-1">𝕏 X 検索</div>
-              <div className="text-sm text-gray-400 group-hover:text-gray-300">
-                コンプリート情報リアルタイム確認
-              </div>
-            </a>
           </div>
         </section>
 
@@ -364,12 +218,6 @@ export default function AdminPage() {
           </h3>
           <div className="space-y-3">
             {[
-              {
-                name: "コンプリート情報",
-                schedule: "30分ごと (JST 15〜翌2時)",
-                file: "update_complete.yml",
-                color: "orange",
-              },
               {
                 name: "イベント情報",
                 schedule: "3時間ごと（6並列）",

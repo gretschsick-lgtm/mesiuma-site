@@ -1,9 +1,10 @@
 name: Verify Complete Pipeline
+# [COMPLETE-RETIRED 2026-12] コンプリート機能廃止に伴い schedule を無効化(手動実行 workflow_dispatch のみ残置)。復旧手順: COMPLETE_RETIREMENT.md
 
 on:
-  schedule:
+  # [COMPLETE-RETIRED] schedule:
     # 毎朝 JST 08:00 = UTC 23:00（前日データの最終確認）
-    - cron: "0 23 * * *"
+  # [COMPLETE-RETIRED] - cron: "0 23 * * *"
   workflow_dispatch:
     inputs:
       date:
@@ -16,6 +17,7 @@ env:
 
 jobs:
   verify:
+    if: ${{ false }}  # [COMPLETE-RETIRED] 手動実行を含め、全ての実行を無効化（収集・書き込み・X投稿を行わない）
     runs-on: ubuntu-latest
     timeout-minutes: 5
 

@@ -216,4 +216,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    # [COMPLETE-RETIRED] コンプリート機能は正式廃止。環境変数などでの再開手段は残さない。
+    # 再開が必要になった場合は、このガードを削除するコード変更（レビュー・承認付き）が必要。
+    import sys as _sys
+    print("コンプリート機能は廃止済みのため実行しません（COMPLETE_RETIREMENT.md 参照）", file=_sys.stderr)
+    _sys.exit(0)
