@@ -1,0 +1,2534 @@
+{
+  "generated_at": "2026-12-14T20:10:29+09:00",
+  "monthly": [
+    {
+      "month": "2026-12",
+      "label": "2026年12月",
+      "total_count": 277,
+      "stores": [
+        {
+          "rank": 1,
+          "name": "ARROW浪速店",
+          "count": 7,
+          "x_url": "https://x.com/arrow_naniwa"
+        },
+        {
+          "rank": 2,
+          "name": "メガフェイス1300淀川",
+          "count": 6,
+          "x_url": "https://x.com/megaface_1300"
+        },
+        {
+          "rank": 3,
+          "name": "楽園池袋店ゲートウェイ",
+          "count": 6,
+          "x_url": "https://x.com/rakuenikebukuro"
+        },
+        {
+          "rank": 4,
+          "name": "メガフェイス1070菊陽",
+          "count": 6,
+          "x_url": "https://x.com/megaface_1070"
+        },
+        {
+          "rank": 5,
+          "name": "キコーナ堺本店",
+          "count": 5,
+          "x_url": "https://x.com/ksakaihonten"
+        },
+        {
+          "rank": 6,
+          "name": "マルハン入間店 パワ店イッチー",
+          "count": 5,
+          "x_url": "https://x.com/marujagten"
+        },
+        {
+          "rank": 7,
+          "name": "FACE1300小倉南店",
+          "count": 5,
+          "x_url": "https://x.com/face_1300"
+        },
+        {
+          "rank": 8,
+          "name": "SPACE(スペース444＆666)",
+          "count": 4,
+          "x_url": "https://x.com/space666tobata"
+        },
+        {
+          "rank": 9,
+          "name": "メガフェイス1450本山",
+          "count": 4,
+          "x_url": "https://x.com/megaface_1450"
+        },
+        {
+          "rank": 10,
+          "name": "プレイランドキャッスル高浜店",
+          "count": 4,
+          "x_url": "https://x.com/hara_strong"
+        }
+      ],
+      "slot_machines": [
+        {
+          "rank": 1,
+          "name": "L革命機ヴァルヴレイヴ2",
+          "count": 54
+        },
+        {
+          "rank": 2,
+          "name": "L真打吉宗",
+          "count": 11
+        },
+        {
+          "rank": 3,
+          "name": "L戦国乙女5 業火を穿つ宿焔の双刃",
+          "count": 10
+        },
+        {
+          "rank": 4,
+          "name": "L革命機ヴァルヴレイヴ2",
+          "count": 9
+        },
+        {
+          "rank": 5,
+          "name": "スマスロ北斗の拳転生の章2",
+          "count": 8
+        },
+        {
+          "rank": 6,
+          "name": "L東京喰種",
+          "count": 8
+        },
+        {
+          "rank": 7,
+          "name": "Lチバリヨ2ZB",
+          "count": 7
+        },
+        {
+          "rank": 8,
+          "name": "スロット ソードアート・オンラインⅡ",
+          "count": 7
+        },
+        {
+          "rank": 9,
+          "name": "Lミリオンゴッド神々の軌跡",
+          "count": 6
+        },
+        {
+          "rank": 10,
+          "name": "スマスロ攻殻機動隊",
+          "count": 6
+        }
+      ],
+      "pachinko_machines": [
+        {
+          "rank": 1,
+          "name": "e牙狼12黄金騎士極限",
+          "count": 57
+        },
+        {
+          "rank": 2,
+          "name": "e牙狼12",
+          "count": 25
+        },
+        {
+          "rank": 3,
+          "name": "e東京喰種",
+          "count": 12
+        },
+        {
+          "rank": 4,
+          "name": "eリコリス・リコイル",
+          "count": 6
+        },
+        {
+          "rank": 5,
+          "name": "e東京喰種W",
+          "count": 5
+        },
+        {
+          "rank": 6,
+          "name": "eフィーバーキン肉マン",
+          "count": 4
+        },
+        {
+          "rank": 7,
+          "name": "e女神のカフェテラス",
+          "count": 4
+        },
+        {
+          "rank": 8,
+          "name": "eひきこまり吸血姫の悶々",
+          "count": 2
+        },
+        {
+          "rank": 9,
+          "name": "e炎炎ノ消防隊2",
+          "count": 1
+        },
+        {
+          "rank": 10,
+          "name": "e北斗の拳 暴凶星",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "month": "2026-11",
+      "label": "2026年11月",
+      "total_count": 787,
+      "stores": [
+        {
+          "rank": 1,
+          "name": "キコーナ堺本店",
+          "count": 31,
+          "x_url": "https://x.com/ksakaihonten"
+        },
+        {
+          "rank": 2,
+          "name": "ダイナム岐阜関緑町店~Since2023.12.28~",
+          "count": 26
+        },
+        {
+          "rank": 3,
+          "name": "メガフェイス1070菊陽",
+          "count": 19,
+          "x_url": "https://x.com/megaface_1070"
+        },
+        {
+          "rank": 4,
+          "name": "楽園池袋店ゲートウェイ",
+          "count": 18,
+          "x_url": "https://x.com/rakuenikebukuro"
+        },
+        {
+          "rank": 5,
+          "name": "ARROW浪速店",
+          "count": 17,
+          "x_url": "https://x.com/arrow_naniwa"
+        },
+        {
+          "rank": 6,
+          "name": "キング観光サウザンド栄若宮大通店",
+          "count": 15,
+          "x_url": "https://x.com/wakakin_tsujic"
+        },
+        {
+          "rank": 7,
+          "name": "プレイランドキャッスル春日井店",
+          "count": 14,
+          "x_url": "https://x.com/castle_kasugai"
+        },
+        {
+          "rank": 8,
+          "name": "マルハンメガシティ三島駿東",
+          "count": 13,
+          "x_url": "https://x.com/mega_mishima"
+        },
+        {
+          "rank": 9,
+          "name": "テキサス小倉店",
+          "count": 12,
+          "x_url": "https://x.com/texas_kokura"
+        },
+        {
+          "rank": 10,
+          "name": "マルハン川越店",
+          "count": 11,
+          "x_url": "https://x.com/smaru_kawagoe"
+        }
+      ],
+      "slot_machines": [
+        {
+          "rank": 1,
+          "name": "L革命機ヴァルヴレイヴ2",
+          "count": 169
+        },
+        {
+          "rank": 2,
+          "name": "スマスロ北斗の拳転生の章2",
+          "count": 36
+        },
+        {
+          "rank": 3,
+          "name": "Lチバリヨ2ZB",
+          "count": 34
+        },
+        {
+          "rank": 4,
+          "name": "L真打吉宗",
+          "count": 30
+        },
+        {
+          "rank": 5,
+          "name": "Lミリオンゴッド神々の軌跡",
+          "count": 20
+        },
+        {
+          "rank": 6,
+          "name": "L戦国乙女5 業火を穿つ宿焔の双刃",
+          "count": 20
+        },
+        {
+          "rank": 7,
+          "name": "L東京喰種",
+          "count": 16
+        },
+        {
+          "rank": 8,
+          "name": "スロット ソードアート・オンラインⅡ",
+          "count": 15
+        },
+        {
+          "rank": 9,
+          "name": "L革命機ヴァルヴレイヴ2",
+          "count": 13
+        },
+        {
+          "rank": 10,
+          "name": "L甲鉄城のカバネリ海門決戦",
+          "count": 11
+        }
+      ],
+      "pachinko_machines": [
+        {
+          "rank": 1,
+          "name": "e牙狼12黄金騎士極限",
+          "count": 135
+        },
+        {
+          "rank": 2,
+          "name": "e牙狼12",
+          "count": 72
+        },
+        {
+          "rank": 3,
+          "name": "e東京喰種",
+          "count": 49
+        },
+        {
+          "rank": 4,
+          "name": "e東京喰種W",
+          "count": 19
+        },
+        {
+          "rank": 5,
+          "name": "eリコリス・リコイル",
+          "count": 12
+        },
+        {
+          "rank": 6,
+          "name": "e女神のカフェテラス",
+          "count": 6
+        },
+        {
+          "rank": 7,
+          "name": "eカケグルイ",
+          "count": 4
+        },
+        {
+          "rank": 8,
+          "name": "eフィーバーキン肉マン",
+          "count": 4
+        },
+        {
+          "rank": 9,
+          "name": "e新世紀エヴァンゲリオン",
+          "count": 2
+        },
+        {
+          "rank": 10,
+          "name": "e 北斗の拳11 暴凶星",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "month": "2026-10",
+      "label": "2026年10月",
+      "total_count": 574,
+      "stores": [
+        {
+          "rank": 1,
+          "name": "キコーナ堺本店",
+          "count": 16,
+          "x_url": "https://x.com/ksakaihonten"
+        },
+        {
+          "rank": 2,
+          "name": "ARROW浪速店",
+          "count": 13,
+          "x_url": "https://x.com/arrow_naniwa"
+        },
+        {
+          "rank": 3,
+          "name": "メガフェイス1450本山",
+          "count": 12,
+          "x_url": "https://x.com/megaface_1450"
+        },
+        {
+          "rank": 4,
+          "name": "楽園池袋店ゲートウェイ",
+          "count": 12,
+          "x_url": "https://x.com/rakuenikebukuro"
+        },
+        {
+          "rank": 5,
+          "name": "メガフェイス1070菊陽",
+          "count": 11,
+          "x_url": "https://x.com/megaface_1070"
+        },
+        {
+          "rank": 6,
+          "name": "楽園大宮店",
+          "count": 10,
+          "x_url": "https://x.com/rakuen_ohmiya"
+        },
+        {
+          "rank": 7,
+          "name": "キクヤ春日井店",
+          "count": 9,
+          "x_url": "https://x.com/315kasugai"
+        },
+        {
+          "rank": 8,
+          "name": "パラッツォ鳩ヶ谷店",
+          "count": 9,
+          "x_url": "https://x.com/palazzo_hato"
+        },
+        {
+          "rank": 9,
+          "name": "テキサス小倉店",
+          "count": 9,
+          "x_url": "https://x.com/texas_kokura"
+        },
+        {
+          "rank": 10,
+          "name": "キング観光サウザンド今池1号店",
+          "count": 8,
+          "x_url": "https://x.com/imaike_1"
+        }
+      ],
+      "slot_machines": [
+        {
+          "rank": 1,
+          "name": "L革命機ヴァルヴレイヴ2",
+          "count": 85
+        },
+        {
+          "rank": 2,
+          "name": "Lチバリヨ2ZB",
+          "count": 24
+        },
+        {
+          "rank": 3,
+          "name": "L真打吉宗",
+          "count": 24
+        },
+        {
+          "rank": 4,
+          "name": "スマスロ北斗の拳転生の章2",
+          "count": 23
+        },
+        {
+          "rank": 5,
+          "name": "スロット ソードアート・オンラインⅡ",
+          "count": 20
+        },
+        {
+          "rank": 6,
+          "name": "L革命機ヴァルヴレイヴ2",
+          "count": 15
+        },
+        {
+          "rank": 7,
+          "name": "Re:ゼロから始める異世界生活",
+          "count": 15
+        },
+        {
+          "rank": 8,
+          "name": "スマスロ モンスターハンターライズ",
+          "count": 12
+        },
+        {
+          "rank": 9,
+          "name": "Lパチスロ からくりサーカス2",
+          "count": 11
+        },
+        {
+          "rank": 10,
+          "name": "いざ！番長",
+          "count": 11
+        }
+      ],
+      "pachinko_machines": [
+        {
+          "rank": 1,
+          "name": "e牙狼12黄金騎士極限",
+          "count": 102
+        },
+        {
+          "rank": 2,
+          "name": "e東京喰種",
+          "count": 36
+        },
+        {
+          "rank": 3,
+          "name": "e牙狼12",
+          "count": 36
+        },
+        {
+          "rank": 4,
+          "name": "eリコリス・リコイル",
+          "count": 14
+        },
+        {
+          "rank": 5,
+          "name": "eフィーバーキン肉マン",
+          "count": 13
+        },
+        {
+          "rank": 6,
+          "name": "e東京喰種W",
+          "count": 11
+        },
+        {
+          "rank": 7,
+          "name": "eひきこまり吸血姫の悶々",
+          "count": 7
+        },
+        {
+          "rank": 8,
+          "name": "e女神のカフェテラス",
+          "count": 6
+        },
+        {
+          "rank": 9,
+          "name": "e新世紀エヴァンゲリオン",
+          "count": 4
+        },
+        {
+          "rank": 10,
+          "name": "eフィーバーブルーロック",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "month": "2026-09",
+      "label": "2026年9月",
+      "total_count": 569,
+      "stores": [
+        {
+          "rank": 1,
+          "name": "プレイランドキャッスル春日井店",
+          "count": 17,
+          "x_url": "https://x.com/castle_kasugai"
+        },
+        {
+          "rank": 2,
+          "name": "ARROW浪速店",
+          "count": 13,
+          "x_url": "https://x.com/arrow_naniwa"
+        },
+        {
+          "rank": 3,
+          "name": "キクヤ春日井店",
+          "count": 12,
+          "x_url": "https://x.com/315kasugai"
+        },
+        {
+          "rank": 4,
+          "name": "キング観光サウザンド栄若宮大通店",
+          "count": 11,
+          "x_url": "https://x.com/wakakin_tsujic"
+        },
+        {
+          "rank": 5,
+          "name": "マルハンメガシティ三島駿東",
+          "count": 10,
+          "x_url": "https://x.com/mega_mishima"
+        },
+        {
+          "rank": 6,
+          "name": "キコーナ堺本店",
+          "count": 10,
+          "x_url": "https://x.com/ksakaihonten"
+        },
+        {
+          "rank": 7,
+          "name": "メガフェイス1450本山",
+          "count": 10,
+          "x_url": "https://x.com/megaface_1450"
+        },
+        {
+          "rank": 8,
+          "name": "メガフェイス1070菊陽",
+          "count": 10,
+          "x_url": "https://x.com/megaface_1070"
+        },
+        {
+          "rank": 9,
+          "name": "キング観光サウザンド今池1号店",
+          "count": 9,
+          "x_url": "https://x.com/imaike_1"
+        },
+        {
+          "rank": 10,
+          "name": "楽園池袋店ゲートウェイ",
+          "count": 9,
+          "x_url": "https://x.com/rakuenikebukuro"
+        }
+      ],
+      "slot_machines": [
+        {
+          "rank": 1,
+          "name": "L革命機ヴァルヴレイヴ2",
+          "count": 94
+        },
+        {
+          "rank": 2,
+          "name": "スマスロ北斗の拳転生の章2",
+          "count": 30
+        },
+        {
+          "rank": 3,
+          "name": "L戦国乙女5 業火を穿つ宿焔の双刃",
+          "count": 21
+        },
+        {
+          "rank": 4,
+          "name": "スマスロ攻殻機動隊",
+          "count": 19
+        },
+        {
+          "rank": 5,
+          "name": "L東京喰種",
+          "count": 18
+        },
+        {
+          "rank": 6,
+          "name": "Lパチスロ からくりサーカス2",
+          "count": 18
+        },
+        {
+          "rank": 7,
+          "name": "L真打吉宗",
+          "count": 17
+        },
+        {
+          "rank": 8,
+          "name": "スロット ソードアート・オンラインⅡ",
+          "count": 16
+        },
+        {
+          "rank": 9,
+          "name": "Lチバリヨ2ZB",
+          "count": 15
+        },
+        {
+          "rank": 10,
+          "name": "L炎炎ノ消防隊2",
+          "count": 12
+        }
+      ],
+      "pachinko_machines": [
+        {
+          "rank": 1,
+          "name": "e牙狼12黄金騎士極限",
+          "count": 86
+        },
+        {
+          "rank": 2,
+          "name": "e牙狼12",
+          "count": 38
+        },
+        {
+          "rank": 3,
+          "name": "e東京喰種",
+          "count": 30
+        },
+        {
+          "rank": 4,
+          "name": "e東京喰種W",
+          "count": 23
+        },
+        {
+          "rank": 5,
+          "name": "eリコリス・リコイル",
+          "count": 10
+        },
+        {
+          "rank": 6,
+          "name": "e女神のカフェテラス",
+          "count": 7
+        },
+        {
+          "rank": 7,
+          "name": "eフィーバーブルーロック",
+          "count": 3
+        },
+        {
+          "rank": 8,
+          "name": "eひきこまり吸血姫の悶々",
+          "count": 3
+        },
+        {
+          "rank": 9,
+          "name": "eフィーバーキン肉マン",
+          "count": 3
+        },
+        {
+          "rank": 10,
+          "name": "e新世紀エヴァンゲリオン",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "month": "2026-08",
+      "label": "2026年8月",
+      "total_count": 1562,
+      "stores": [
+        {
+          "rank": 1,
+          "name": "ダイナム岐阜関緑町店~Since2023.12.28~",
+          "count": 73
+        },
+        {
+          "rank": 2,
+          "name": "キコーナ堺本店",
+          "count": 31,
+          "x_url": "https://x.com/ksakaihonten"
+        },
+        {
+          "rank": 3,
+          "name": "ARROW浪速店",
+          "count": 22,
+          "x_url": "https://x.com/arrow_naniwa"
+        },
+        {
+          "rank": 4,
+          "name": "キクヤ一宮店",
+          "count": 21,
+          "x_url": "https://x.com/ichinomiya1380"
+        },
+        {
+          "rank": 5,
+          "name": "メガフェイス1450本山",
+          "count": 18,
+          "x_url": "https://x.com/megaface_1450"
+        },
+        {
+          "rank": 6,
+          "name": "キクヤ春日井店",
+          "count": 17,
+          "x_url": "https://x.com/315kasugai"
+        },
+        {
+          "rank": 7,
+          "name": "楽園池袋店ゲートウェイ",
+          "count": 16,
+          "x_url": "https://x.com/rakuenikebukuro"
+        },
+        {
+          "rank": 8,
+          "name": "マルハン旭川永山店",
+          "count": 16,
+          "x_url": "https://x.com/nagayamamaruhan"
+        },
+        {
+          "rank": 9,
+          "name": "キング観光サウザンド栄若宮大通店",
+          "count": 15,
+          "x_url": "https://x.com/wakakin_tsujic"
+        },
+        {
+          "rank": 10,
+          "name": "プレイランドキャッスル春日井店",
+          "count": 14,
+          "x_url": "https://x.com/castle_kasugai"
+        }
+      ],
+      "slot_machines": [
+        {
+          "rank": 1,
+          "name": "L革命機ヴァルヴレイヴ2",
+          "count": 249
+        },
+        {
+          "rank": 2,
+          "name": "スマスロ北斗の拳転生の章2",
+          "count": 96
+        },
+        {
+          "rank": 3,
+          "name": "Lパチスロ からくりサーカス2",
+          "count": 67
+        },
+        {
+          "rank": 4,
+          "name": "L戦国乙女5 業火を穿つ宿焔の双刃",
+          "count": 61
+        },
+        {
+          "rank": 5,
+          "name": "Lミリオンゴッド神々の軌跡",
+          "count": 53
+        },
+        {
+          "rank": 6,
+          "name": "L真打吉宗",
+          "count": 49
+        },
+        {
+          "rank": 7,
+          "name": "Lチバリヨ2ZB",
+          "count": 48
+        },
+        {
+          "rank": 8,
+          "name": "スロット ソードアート・オンラインⅡ",
+          "count": 44
+        },
+        {
+          "rank": 9,
+          "name": "スマスロ攻殻機動隊",
+          "count": 42
+        },
+        {
+          "rank": 10,
+          "name": "L東京喰種",
+          "count": 29
+        }
+      ],
+      "pachinko_machines": [
+        {
+          "rank": 1,
+          "name": "e牙狼12黄金騎士極限",
+          "count": 235
+        },
+        {
+          "rank": 2,
+          "name": "e東京喰種",
+          "count": 89
+        },
+        {
+          "rank": 3,
+          "name": "e牙狼12",
+          "count": 85
+        },
+        {
+          "rank": 4,
+          "name": "e東京喰種W",
+          "count": 55
+        },
+        {
+          "rank": 5,
+          "name": "eリコリス・リコイル",
+          "count": 25
+        },
+        {
+          "rank": 6,
+          "name": "e女神のカフェテラス",
+          "count": 17
+        },
+        {
+          "rank": 7,
+          "name": "eフィーバーキン肉マン",
+          "count": 16
+        },
+        {
+          "rank": 8,
+          "name": "eバイオハザード6",
+          "count": 7
+        },
+        {
+          "rank": 9,
+          "name": "eカケグルイ",
+          "count": 7
+        },
+        {
+          "rank": 10,
+          "name": "eエヴァ17はじまりR",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "month": "2026-07",
+      "label": "2026年7月",
+      "total_count": 982,
+      "stores": [
+        {
+          "rank": 1,
+          "name": "ARROW浪速店",
+          "count": 22,
+          "x_url": "https://x.com/arrow_naniwa"
+        },
+        {
+          "rank": 2,
+          "name": "プレイランドキャッスル春日井店",
+          "count": 21,
+          "x_url": "https://x.com/castle_kasugai"
+        },
+        {
+          "rank": 3,
+          "name": "テキサス白島店",
+          "count": 21,
+          "x_url": "https://x.com/texashakushima"
+        },
+        {
+          "rank": 4,
+          "name": "テキサス小倉店",
+          "count": 19,
+          "x_url": "https://x.com/texas_kokura"
+        },
+        {
+          "rank": 5,
+          "name": "キング観光サウザンド栄若宮大通店",
+          "count": 19,
+          "x_url": "https://x.com/wakakin_tsujic"
+        },
+        {
+          "rank": 6,
+          "name": "メガフェイス1450本山",
+          "count": 17,
+          "x_url": "https://x.com/megaface_1450"
+        },
+        {
+          "rank": 7,
+          "name": "楽園大宮店",
+          "count": 17,
+          "x_url": "https://x.com/rakuen_ohmiya"
+        },
+        {
+          "rank": 8,
+          "name": "メガフェイス960飯塚",
+          "count": 17,
+          "x_url": "https://x.com/megaface_960"
+        },
+        {
+          "rank": 9,
+          "name": "SPACE(スペース444＆666)",
+          "count": 17,
+          "x_url": "https://x.com/space666tobata"
+        },
+        {
+          "rank": 10,
+          "name": "メガフェイス1300淀川",
+          "count": 16,
+          "x_url": "https://x.com/megaface_1300"
+        }
+      ],
+      "slot_machines": [
+        {
+          "rank": 1,
+          "name": "L革命機ヴァルヴレイヴ2",
+          "count": 204
+        },
+        {
+          "rank": 2,
+          "name": "Lパチスロ からくりサーカス2",
+          "count": 72
+        },
+        {
+          "rank": 3,
+          "name": "スマスロ北斗の拳転生の章2",
+          "count": 50
+        },
+        {
+          "rank": 4,
+          "name": "L真打吉宗",
+          "count": 23
+        },
+        {
+          "rank": 5,
+          "name": "スロット ソードアート・オンラインⅡ",
+          "count": 23
+        },
+        {
+          "rank": 6,
+          "name": "Lチバリヨ2ZB",
+          "count": 22
+        },
+        {
+          "rank": 7,
+          "name": "L東京喰種",
+          "count": 21
+        },
+        {
+          "rank": 8,
+          "name": "スマスロ攻殻機動隊",
+          "count": 20
+        },
+        {
+          "rank": 9,
+          "name": "L戦国乙女5 業火を穿つ宿焔の双刃",
+          "count": 19
+        },
+        {
+          "rank": 10,
+          "name": "Lかぐや様は告らせたい",
+          "count": 18
+        }
+      ],
+      "pachinko_machines": [
+        {
+          "rank": 1,
+          "name": "e牙狼12黄金騎士極限",
+          "count": 138
+        },
+        {
+          "rank": 2,
+          "name": "e牙狼12",
+          "count": 69
+        },
+        {
+          "rank": 3,
+          "name": "e東京喰種",
+          "count": 45
+        },
+        {
+          "rank": 4,
+          "name": "e東京喰種W",
+          "count": 29
+        },
+        {
+          "rank": 5,
+          "name": "eリコリス・リコイル",
+          "count": 26
+        },
+        {
+          "rank": 6,
+          "name": "eフィーバーキン肉マン",
+          "count": 13
+        },
+        {
+          "rank": 7,
+          "name": "e新世紀エヴァンゲリオン",
+          "count": 6
+        },
+        {
+          "rank": 8,
+          "name": "e東京リベンジャーズ",
+          "count": 5
+        },
+        {
+          "rank": 9,
+          "name": "eひきこまり吸血姫の悶々",
+          "count": 5
+        },
+        {
+          "rank": 10,
+          "name": "e女神のカフェテラス",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "month": "2026-06",
+      "label": "2026年6月",
+      "total_count": 762,
+      "stores": [
+        {
+          "rank": 1,
+          "name": "ARROW浪速店",
+          "count": 25,
+          "x_url": "https://x.com/arrow_naniwa"
+        },
+        {
+          "rank": 2,
+          "name": "ビックマーチ東習志野店",
+          "count": 19,
+          "x_url": "https://x.com/joypackx"
+        },
+        {
+          "rank": 3,
+          "name": "マルハンメガシティ三島駿東",
+          "count": 18,
+          "x_url": "https://x.com/mega_mishima"
+        },
+        {
+          "rank": 4,
+          "name": "テキサス小倉店",
+          "count": 18,
+          "x_url": "https://x.com/texas_kokura"
+        },
+        {
+          "rank": 5,
+          "name": "キング観光サウザンド栄若宮大通店",
+          "count": 16,
+          "x_url": "https://x.com/wakakin_tsujic"
+        },
+        {
+          "rank": 6,
+          "name": "新ガーデン西浦和",
+          "count": 16,
+          "x_url": "https://x.com/g_nishiurawa"
+        },
+        {
+          "rank": 7,
+          "name": "キクヤ春日井店",
+          "count": 15,
+          "x_url": "https://x.com/315kasugai"
+        },
+        {
+          "rank": 8,
+          "name": "楽園池袋店ゲートウェイ",
+          "count": 15,
+          "x_url": "https://x.com/rakuenikebukuro"
+        },
+        {
+          "rank": 9,
+          "name": "マルハン川越店",
+          "count": 15,
+          "x_url": "https://x.com/smaru_kawagoe"
+        },
+        {
+          "rank": 10,
+          "name": "メガフェイス1300淀川",
+          "count": 14,
+          "x_url": "https://x.com/megaface_1300"
+        }
+      ],
+      "slot_machines": [
+        {
+          "rank": 1,
+          "name": "L革命機ヴァルヴレイヴ2",
+          "count": 165
+        },
+        {
+          "rank": 2,
+          "name": "スマスロ北斗の拳転生の章2",
+          "count": 42
+        },
+        {
+          "rank": 3,
+          "name": "Lミリオンゴッド神々の軌跡",
+          "count": 33
+        },
+        {
+          "rank": 4,
+          "name": "スロット ソードアート・オンラインⅡ",
+          "count": 18
+        },
+        {
+          "rank": 5,
+          "name": "L炎炎ノ消防隊2",
+          "count": 15
+        },
+        {
+          "rank": 6,
+          "name": "L東京喰種",
+          "count": 14
+        },
+        {
+          "rank": 7,
+          "name": "Lチバリヨ2ZB",
+          "count": 13
+        },
+        {
+          "rank": 8,
+          "name": "L甲鉄城のカバネリ海門決戦",
+          "count": 12
+        },
+        {
+          "rank": 9,
+          "name": "Lかぐや様は告らせたい",
+          "count": 12
+        },
+        {
+          "rank": 10,
+          "name": "スマスロゴッドイーター",
+          "count": 10
+        }
+      ],
+      "pachinko_machines": [
+        {
+          "rank": 1,
+          "name": "e牙狼12",
+          "count": 88
+        },
+        {
+          "rank": 2,
+          "name": "e牙狼12黄金騎士極限",
+          "count": 77
+        },
+        {
+          "rank": 3,
+          "name": "e東京喰種",
+          "count": 35
+        },
+        {
+          "rank": 4,
+          "name": "eリコリス・リコイル",
+          "count": 24
+        },
+        {
+          "rank": 5,
+          "name": "e東京喰種W",
+          "count": 16
+        },
+        {
+          "rank": 6,
+          "name": "eフィーバーキン肉マン",
+          "count": 15
+        },
+        {
+          "rank": 7,
+          "name": "e女神のカフェテラス",
+          "count": 11
+        },
+        {
+          "rank": 8,
+          "name": "eカケグルイ",
+          "count": 8
+        },
+        {
+          "rank": 9,
+          "name": "eエヴァ17はじまりR",
+          "count": 5
+        },
+        {
+          "rank": 10,
+          "name": "eバイオハザード6",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "month": "2026-05",
+      "label": "2026年5月",
+      "total_count": 573,
+      "stores": [
+        {
+          "rank": 1,
+          "name": "楽園池袋店ゲートウェイ",
+          "count": 10,
+          "x_url": "https://x.com/rakuenikebukuro"
+        },
+        {
+          "rank": 2,
+          "name": "プレイランドキャッスル熱田店",
+          "count": 10,
+          "x_url": "https://x.com/castleatsuta"
+        },
+        {
+          "rank": 3,
+          "name": "プレイランドキャッスル春日井店",
+          "count": 9,
+          "x_url": "https://x.com/castle_kasugai"
+        },
+        {
+          "rank": 4,
+          "name": "キング観光サウザンド栄若宮大通店",
+          "count": 8,
+          "x_url": "https://x.com/wakakin_tsujic"
+        },
+        {
+          "rank": 5,
+          "name": "SuperD'station東金店",
+          "count": 8,
+          "x_url": "https://x.com/sd_tougane"
+        },
+        {
+          "rank": 6,
+          "name": "マルハンメガシティ三島駿東",
+          "count": 8,
+          "x_url": "https://x.com/mega_mishima"
+        },
+        {
+          "rank": 7,
+          "name": "マルハン仙台苦竹店",
+          "count": 7,
+          "x_url": "https://x.com/niga_maru"
+        },
+        {
+          "rank": 8,
+          "name": "メガフェイス1120豊崎本館＆豊崎Ⅱ",
+          "count": 7,
+          "x_url": "https://x.com/megaface_1120"
+        },
+        {
+          "rank": 9,
+          "name": "キクヤ春日井店",
+          "count": 7,
+          "x_url": "https://x.com/315kasugai"
+        },
+        {
+          "rank": 10,
+          "name": "メガフェイス1300淀川",
+          "count": 6,
+          "x_url": "https://x.com/megaface_1300"
+        }
+      ],
+      "slot_machines": [
+        {
+          "rank": 1,
+          "name": "L革命機ヴァルヴレイヴ2",
+          "count": 53
+        },
+        {
+          "rank": 2,
+          "name": "スマスロ北斗の拳転生の章2",
+          "count": 27
+        },
+        {
+          "rank": 3,
+          "name": "Lミリオンゴッド神々の軌跡",
+          "count": 22
+        },
+        {
+          "rank": 4,
+          "name": "L東京喰種",
+          "count": 11
+        },
+        {
+          "rank": 5,
+          "name": "L炎炎ノ消防隊2",
+          "count": 9
+        },
+        {
+          "rank": 6,
+          "name": "スマスロ北斗の拳",
+          "count": 8
+        },
+        {
+          "rank": 7,
+          "name": "スマスロバイオハザードRE:3",
+          "count": 7
+        },
+        {
+          "rank": 8,
+          "name": "L真打吉宗",
+          "count": 7
+        },
+        {
+          "rank": 9,
+          "name": "Lかぐや様は告らせたい",
+          "count": 6
+        },
+        {
+          "rank": 10,
+          "name": "L甲鉄城のカバネリ海門決戦",
+          "count": 6
+        }
+      ],
+      "pachinko_machines": [
+        {
+          "rank": 1,
+          "name": "e牙狼12黄金騎士極限",
+          "count": 27
+        },
+        {
+          "rank": 2,
+          "name": "e牙狼12",
+          "count": 19
+        },
+        {
+          "rank": 3,
+          "name": "e東京喰種",
+          "count": 12
+        },
+        {
+          "rank": 4,
+          "name": "eリコリス・リコイル",
+          "count": 7
+        },
+        {
+          "rank": 5,
+          "name": "eカケグルイ",
+          "count": 6
+        },
+        {
+          "rank": 6,
+          "name": "eフィーバーキン肉マン",
+          "count": 5
+        },
+        {
+          "rank": 7,
+          "name": "eひきこまり吸血姫の悶々",
+          "count": 3
+        },
+        {
+          "rank": 8,
+          "name": "eバイオハザード6",
+          "count": 3
+        },
+        {
+          "rank": 9,
+          "name": "e新世紀エヴァンゲリオン",
+          "count": 3
+        },
+        {
+          "rank": 10,
+          "name": "e東京喰種W",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "month": "2026-04",
+      "label": "2026年4月",
+      "total_count": 2,
+      "stores": [
+        {
+          "rank": 1,
+          "name": "ユーコーラッキー37筑後店",
+          "count": 1,
+          "x_url": "https://x.com/yuko_chikugo"
+        },
+        {
+          "rank": 2,
+          "name": "プレイランドキャッスル高浜店",
+          "count": 1,
+          "x_url": "https://x.com/hara_strong"
+        }
+      ],
+      "slot_machines": [],
+      "pachinko_machines": []
+    }
+  ],
+  "total": {
+    "stores": [
+      {
+        "rank": 1,
+        "name": "ARROW浪速店",
+        "count": 125,
+        "x_url": "https://x.com/arrow_naniwa"
+      },
+      {
+        "rank": 2,
+        "name": "ダイナム岐阜関緑町店~Since2023.12.28~",
+        "count": 125
+      },
+      {
+        "rank": 3,
+        "name": "楽園池袋店ゲートウェイ",
+        "count": 98,
+        "x_url": "https://x.com/rakuenikebukuro"
+      },
+      {
+        "rank": 4,
+        "name": "キコーナ堺本店",
+        "count": 95,
+        "x_url": "https://x.com/ksakaihonten"
+      },
+      {
+        "rank": 5,
+        "name": "プレイランドキャッスル春日井店",
+        "count": 93,
+        "x_url": "https://x.com/castle_kasugai"
+      },
+      {
+        "rank": 6,
+        "name": "キング観光サウザンド栄若宮大通店",
+        "count": 91,
+        "x_url": "https://x.com/wakakin_tsujic"
+      },
+      {
+        "rank": 7,
+        "name": "メガフェイス1070菊陽",
+        "count": 89,
+        "x_url": "https://x.com/megaface_1070"
+      },
+      {
+        "rank": 8,
+        "name": "メガフェイス1450本山",
+        "count": 85,
+        "x_url": "https://x.com/megaface_1450"
+      },
+      {
+        "rank": 9,
+        "name": "テキサス小倉店",
+        "count": 79,
+        "x_url": "https://x.com/texas_kokura"
+      },
+      {
+        "rank": 10,
+        "name": "キクヤ春日井店",
+        "count": 76,
+        "x_url": "https://x.com/315kasugai"
+      }
+    ],
+    "slot_machines": [
+      {
+        "rank": 1,
+        "name": "L革命機ヴァルヴレイヴ2",
+        "count": 1073
+      },
+      {
+        "rank": 2,
+        "name": "スマスロ北斗の拳転生の章2",
+        "count": 312
+      },
+      {
+        "rank": 3,
+        "name": "Lパチスロ からくりサーカス2",
+        "count": 183
+      },
+      {
+        "rank": 4,
+        "name": "L真打吉宗",
+        "count": 170
+      },
+      {
+        "rank": 5,
+        "name": "Lミリオンゴッド神々の軌跡",
+        "count": 167
+      },
+      {
+        "rank": 6,
+        "name": "Lチバリヨ2ZB",
+        "count": 165
+      },
+      {
+        "rank": 7,
+        "name": "スロット ソードアート・オンラインⅡ",
+        "count": 143
+      },
+      {
+        "rank": 8,
+        "name": "L戦国乙女5 業火を穿つ宿焔の双刃",
+        "count": 140
+      },
+      {
+        "rank": 9,
+        "name": "L東京喰種",
+        "count": 126
+      },
+      {
+        "rank": 10,
+        "name": "スマスロ攻殻機動隊",
+        "count": 117
+      }
+    ],
+    "pachinko_machines": [
+      {
+        "rank": 1,
+        "name": "e牙狼12黄金騎士極限",
+        "count": 857
+      },
+      {
+        "rank": 2,
+        "name": "e牙狼12",
+        "count": 432
+      },
+      {
+        "rank": 3,
+        "name": "e東京喰種",
+        "count": 308
+      },
+      {
+        "rank": 4,
+        "name": "e東京喰種W",
+        "count": 160
+      },
+      {
+        "rank": 5,
+        "name": "eリコリス・リコイル",
+        "count": 124
+      },
+      {
+        "rank": 6,
+        "name": "eフィーバーキン肉マン",
+        "count": 73
+      },
+      {
+        "rank": 7,
+        "name": "e女神のカフェテラス",
+        "count": 57
+      },
+      {
+        "rank": 8,
+        "name": "eカケグルイ",
+        "count": 33
+      },
+      {
+        "rank": 9,
+        "name": "eひきこまり吸血姫の悶々",
+        "count": 30
+      },
+      {
+        "rank": 10,
+        "name": "e新世紀エヴァンゲリオン",
+        "count": 23
+      }
+    ],
+    "total_count": 6088
+  },
+  "store_complete_counts": {
+    "ARROW浪速店": 125,
+    "ダイナム岐阜関緑町店~Since2023.12.28~": 125,
+    "楽園池袋店ゲートウェイ": 98,
+    "キコーナ堺本店": 95,
+    "プレイランドキャッスル春日井店": 93,
+    "キング観光サウザンド栄若宮大通店": 91,
+    "メガフェイス1070菊陽": 89,
+    "メガフェイス1450本山": 85,
+    "テキサス小倉店": 79,
+    "キクヤ春日井店": 76,
+    "マルハンメガシティ三島駿東": 76,
+    "楽園大宮店": 68,
+    "SPACE(スペース444＆666)": 64,
+    "メガフェイス1300淀川": 63,
+    "FACE1300小倉南店": 55,
+    "プレイランドキャッスル熱田店": 53,
+    "マルハンメガシティ水戸赤塚": 53,
+    "メガフェイス1120豊崎本館＆豊崎Ⅱ": 51,
+    "キクヤ一宮店": 50,
+    "マルハン川越店": 50,
+    "キクヤ穂積店": 48,
+    "メガフェイス960飯塚": 45,
+    "ビックマーチ東習志野店": 45,
+    "サガちゃんPARK": 45,
+    "テキサス白島店": 45,
+    "ダイナム長野上田店": 44,
+    "パラッツォ鳩ヶ谷店": 40,
+    "プレイランドキャッスル高浜店": 39,
+    "マルハンメガシティ柏": 36,
+    "SUPER CONCORDE": 34,
+    "パチンコの玉屋∞本店": 34,
+    "グランキコーナひたちなか店": 33,
+    "キャッスル天白店": 32,
+    "キコーナ鶴見": 30,
+    "ピーアーク北綾瀬駅前": 30,
+    "ビックマーチ水戸本店": 29,
+    "SuperD'station東金店": 29,
+    "新ガーデン西浦和": 29,
+    "メガフェイス1250": 28,
+    "マルハン小山千駄塚店": 27,
+    "ＭＪアリーナ干隈店": 27,
+    "ZENT名古屋北店": 27,
+    "イーグルアールワン南8条店": 26,
+    "ピーアーク北千住エリア": 26,
+    "DSGアリーナ高岡": 25,
+    "ダイナム金町南口店": 25,
+    "ニューアサヒ長野青木島店": 25,
+    "マルハン松本店": 25,
+    "キング観光サウザンド今池1号店": 25,
+    "楽園池袋店グリーンサイド": 24,
+    "キコーナ川西久代店": 24,
+    "マルハン仙台苦竹店": 23,
+    "フェイス850佐賀": 23,
+    "パラッツォ船橋店": 23,
+    "マルハン佐賀店実績": 23,
+    "マルハンメガシティ伊勢崎": 22,
+    "プレイランドキャッスル東郷店": 22,
+    "ゾーン行橋1000": 22,
+    "エクスアリーナ東京": 22,
+    "GOGOアリーナ天神": 21,
+    "キング観光サウザンド名古屋駅柳橋店": 21,
+    "SUPER CONCORDE 市野": 21,
+    "ワンダーランドODO": 21,
+    "グランキコーナ松原店": 20,
+    "マルハン旭川永山店": 20,
+    "グランドホール港南店": 19,
+    "キコーナ府中": 19,
+    "ワンダーランド1188鹿児島新栄店": 19,
+    "マルハン甲府店": 19,
+    "マルハンメガシティ八千代緑が丘": 18,
+    "マルハン袋井店": 18,
+    "楽園柏店": 18,
+    "マルハンアプリはこちら": 18,
+    "玉ノ助【パーラーダジュール公式】": 17,
+    "SuperD'station39福重店": 17,
+    "ＡＢＣ豊川店": 17,
+    "マルハン仙台名坊店": 17,
+    "京都駅前ラッキーパチンコ店": 17,
+    "メガフェイス930朝倉": 17,
+    "エクスアリーナ松戸": 16,
+    "楽園蒲田店": 16,
+    "パラディソ古川ドルフィン館": 16,
+    "やすだ八潮店": 16,
+    "マルハン青梅新町店【イイじゃん!】": 16,
+    "ユーコーラッキー37太宰府店": 16,
+    "ダイナム滋賀彦根店～Since2025.7.18～": 16,
+    "キング塩尻店": 16,
+    "キコーナ松戸": 16,
+    "ビックマーチひたちなか店": 16,
+    "サラリーマン店長メガシティ静岡": 16,
+    "マルハン入間店 パワ店イッチー": 16,
+    "テキサス段原店": 15,
+    "ビックマーチ河和田東店": 15,
+    "ベガビック1130豊川店": 15,
+    "エムディー目黒店": 15,
+    "ーク出水店": 15,
+    "T-MAX新栄店": 15,
+    "マルハンメガシティ静岡": 15,
+    "SuperD'station39女神店": 14,
+    "楽園溝の口店": 14,
+    "テキサス656山口店": 14,
+    "ＢＩＧディッパー京都駅前店": 14,
+    "ライブガーデン鹿沼グランドシティ": 14,
+    "楽園相模原店": 14,
+    "M&K岡崎店": 13,
+    "SUPER COSMO PREMIUM大東店": 13,
+    "キャッスル記念橋南店": 13,
+    "クラブハウス本店": 13,
+    "ビックマーチ藤代店@店舗の仲間たち": 13,
+    "マルハン仙台新港店": 13,
+    "スーパーD'ステーション39佐々インター店": 13,
+    "メガガイア調布 メガバヤシ店長": 13,
+    "店長あらた　マルハンメガシティ長野": 12,
+    "ディーボ小坂店【公式】アカウント": 12,
+    "ワンダーランド1188福岡東店": 12,
+    "マルハン加島": 12,
+    "10時開店": 12,
+    "コンコルド浜松木戸店": 12,
+    "スーパーD'ステーション39福岡本店": 12,
+    "マルハン南宮崎店": 11,
+    "やすだひばりヶ丘店": 11,
+    "D’station39長与店": 11,
+    "ダイナム北斗七重浜店": 11,
+    "玉屋∞本店": 11,
+    "ダイナム岐阜高山店": 11,
+    "船橋店": 11,
+    "パラッツォ大阪三国店": 11,
+    "D'station浜野店": 11,
+    "マルハン草薙アピア店 店長ひろゆき": 11,
+    "ダイナム（自動発掘）": 11,
+    "新！ガーデン川口安行": 10,
+    "新ガーデン北戸田駅前": 10,
+    "ダイナム岡山倉敷中島店": 10,
+    "マルハン名取店": 10,
+    "ワンダーランド武雄店": 10,
+    "ｽｰﾊﾟｰD'ｽﾃｰｼｮﾝ高崎本店": 10,
+    "ユーコーラッキー37辻堂店": 10,
+    "パラッツォ三郷中央店": 10,
+    "スタジアム2001八女店": 10,
+    "駅前店": 10,
+    "楽園上新屋": 10,
+    "天王寺ホール本館": 10,
+    "GOLD CONCORDE富士": 10,
+    "店長の左肘ツヨシ": 10,
+    "エナジー@e・Zone1111": 10,
+    "キコーナ守口": 10,
+    "グランド元山": 9,
+    "甲府昭和店": 9,
+    "マルハン下松店": 9,
+    "サンドラ大塚店": 9,
+    "りっちらんど上尾": 9,
+    "AI店長/マルハン相模原店": 9,
+    "DIVO知寄店": 9,
+    "キコーナ海老名店 中の人": 9,
+    "フォーティ・サミット": 9,
+    "スーパーホール天王寺店": 9,
+    "マルハン黒磯店": 9,
+    "スーパーD'ステーション39大分本店": 9,
+    "楽園立川店": 9,
+    "マルハン太田新道町店": 9,
+    "パラッツォ志村店": 8,
+    "ミリオン宇多津店": 8,
+    "サンシャイン弥生": 8,
+    "ZENT可児店": 8,
+    "ダイナム武生店": 8,
+    "天国朝生田店1020": 8,
+    "Ｐスパーク": 8,
+    "パチンコの玉屋∞新宮": 8,
+    "ピーアーク竹の塚": 8,
+    "ミクちゃんガイア尼崎店": 8,
+    "ユーコーラッキー長崎駅前店☆": 8,
+    "大安寺マルハチ": 8,
+    "ジュラク王子店": 8,
+    "ダイナム山形天童店": 8,
+    "ニラク笠間店": 8,
+    "MGM鈴鹿店": 8,
+    "キクヤ長良店": 8,
+    "光サウザンド桑名本店": 8,
+    "マルハン阿見店": 8,
+    "メガフェイス1000糸島": 8,
+    "マルハン千葉北店": 8,
+    "マルハン亀有店 中の人・亀にゃん": 8,
+    "キング観光金山店": 8,
+    "キング観光サウザンド生桑店": 8,
+    "アイランド足利店": 8,
+    "ビックマーチつくば学園の森店スタッフ": 8,
+    "メガフェイス1500宗像": 8,
+    "フェイス950高須": 8,
+    "楽園南越谷店": 8,
+    "コンコルド清水大曲店": 8,
+    "１２３＋N新市街店": 8,
+    "キャッスル高浜": 7,
+    "メガガイア柳井": 7,
+    "ヴィーナスギャラリー清川店": 7,
+    "MJアリーナ井尻店": 7,
+    "MJアリーナ箱崎店": 7,
+    "ダイナム栃木大田原店": 7,
+    "ダイナム福岡久留米店": 7,
+    "ビックマーチ八斗島店": 7,
+    "プラザ本店Ⅱ": 7,
+    "ウイングあすと長町店": 7,
+    "デマッセ梅津店・ライト館": 7,
+    "綾瀬上土棚店": 7,
+    "９９９（スリーナイン）": 7,
+    "大阪No.1店長を目指す(キングオブキングス1007大阪": 7,
+    "京橋会館＆GENESIS": 7,
+    "ワンダーランド1177谷山店": 7,
+    "パラッツォ葛西": 7,
+    "マルハンメガシティ前橋インター": 7,
+    "123+N和歌山本店": 7,
+    "ビックマーチ伊勢崎店": 7,
+    "ABC清水町長沢店": 7,
+    "祇園店": 7,
+    "ディーボ空港通店": 7,
+    "キャッスル小牧店": 7,
+    "がちゃぽん札幌新川店": 7,
+    "PSJBB店": 7,
+    "MJアリーナ空港店": 7,
+    "PSJ長府店": 7,
+    "ABC甲府上阿原店": 6,
+    "やすだ西池袋6号店": 6,
+    "マルハン裾野北店": 6,
+    "アロー志紀店": 6,
+    "BIGディッパー花小金井店": 6,
+    "ホームラン菰野店": 6,
+    "フジコー三島店": 6,
+    "ダイナム鹿児島上川内店": 6,
+    "サンシャインKYORAKU平針": 6,
+    "ZENT小坂店 NO.1店長": 6,
+    "グランドシップ": 6,
+    "やすだ幕張店": 6,
+    "アミューズ岩出店": 6,
+    "ビックつばめ須賀川店": 6,
+    "都城店": 6,
+    "メガガイア越谷大里店": 6,
+    "楽園 店長・アメ横店": 6,
+    "キング観光津店": 6,
+    "メガガイア青森中央 店長石川": 6,
+    "メガガイア岩国": 6,
+    "稚内大黒店": 6,
+    "スーパーD'ステーション39筑紫野店": 6,
+    "佐世保店": 6,
+    "サミット別府店": 5,
+    "キコーナ海老名店": 5,
+    "メッセ三鷹店": 5,
+    "マルハン沼津店": 5,
+    "マルハン清河寺": 5,
+    "店長マエダクラブイーグル千歳": 5,
+    "ビックつばめ矢野目店": 5,
+    "ビックマーチ桐生店": 5,
+    "ビックつばめ錦店": 5,
+    "ダイナム富山砺波店": 5,
+    "ダイナム山梨笛吹店": 5,
+    "永楽本店": 5,
+    "PSJ新宮店": 5,
+    "イチロク八代店": 5,
+    "中吉野店": 5,
+    "マルシェ赤羽店": 5,
+    "田原加治屋店": 5,
+    "マルハン鹿浜店": 5,
+    "ゼント豊橋藤沢店": 5,
+    "ビッグパンドラ井土ヶ谷店新館": 5,
+    "マルハン川崎桜本店": 5,
+    "マルハン吉田店": 5,
+    "ヒノマル辰巳店": 5,
+    "ワンダーランド柳川": 5,
+    "マルハン荒田島店": 5,
+    "マルハン草薙アピア店": 5,
+    "SAKURA有田店": 5,
+    "店長ショータロウ": 5,
+    "柏林台店": 5,
+    "D'ステーション神栖店": 5,
+    "やすだ朝霞店": 5,
+    "エムズガーデン": 5,
+    "記念橋南店": 5,
+    "プレゴ立川店": 5,
+    "カネマン奥州1111": 5,
+    "グランワールドカップ伊勢店": 5,
+    "アミューズ豊中店": 5,
+    "プレイランドキャッスル大曽根店": 5,
+    "タウン半田店": 5,
+    "ワンダーランド西新": 5,
+    "マルハン橿原北店 おっちー店長": 5,
+    "マルハン韮崎店": 5,
+    "ニラク郡山大町店": 5,
+    "ラカータ大宮駅前店": 5,
+    "八戸店": 5,
+    "メガガイア一宮1515 店長スギ": 5,
+    "ワンダーランド大分皆春店": 5,
+    "ラッキープラザ名古屋西インター七宝店": 5,
+    "ビックマーチ真岡店": 5,
+    "マルハン盛岡みたけ店": 5,
+    "マルハン川口店": 5,
+    "キング3久山店1700": 5,
+    "パーラーゾーン姪浜": 5,
+    "エクスアリーナ柏": 5,
+    "プレイランドキャッスル大垣店": 5,
+    "ダラム800": 5,
+    "ユーコーラッキー37筑後店": 4,
+    "ダイナム鹿児島指宿店": 4,
+    "クラブハウス庄内支店": 4,
+    "ミリオン1100朝霞店": 4,
+    "スーパードーム四日市店": 4,
+    "マルハン筑西店": 4,
+    "フェイス６６６神埼": 4,
+    "コンコルド御前崎店": 4,
+    "吉兆東名川崎店": 4,
+    "マルハン所沢店": 4,
+    "ライブガーデン上尾店": 4,
+    "ガーデン東大宮店＠がしみや　4/21(火)リニューアル": 4,
+    "ダイナム柴田町店ゆったり館": 4,
+    "キコーナ小田原扇町店": 4,
+    "ベガスベガス名掛丁店": 4,
+    "Zゾーン": 4,
+    "スタジアム2001徳島川内店": 4,
+    "マルハン亀有店_亀にゃん": 4,
+    "ABC浜北店【パチンコ＆スロット】": 4,
+    "ダイナム群馬藤岡店": 4,
+    "ホール長後店": 4,
+    "楽園渋谷道玄坂店": 4,
+    "ABC松本白板店": 4,
+    "ビックマーチ勝田": 4,
+    "マリナプローバ": 4,
+    "高岡店": 4,
+    "ダイナム鹿児島大口店": 4,
+    "羅木店": 4,
+    "r1十三駅東口店": 4,
+    "SuperD'station倉賀野店": 4,
+    "タムタム店長(メガシティ市原）": 4,
+    "門前仲町スターダスト": 4,
+    "ダイナム熊本長洲店": 4,
+    "ロイヤル沼ノ端店": 4,
+    "ワンダーランド　うきはバイパス店": 4,
+    "キング観光サウザンド栄東新町店": 4,
+    "ニューヨーク出水店": 4,
+    "ワンダーランド中津米山店": 4,
+    "ウイング石巻店": 4,
+    "メガ・ガディス JR船橋駅前店": 4,
+    "マルハン仙台泉店": 4,
+    "パチンコ玉屋宗像店": 4,
+    "キャッスル知多エリア旗艦店": 4,
+    "夢工房21 三川店": 4,
+    "弘前石渡店": 4,
+    "Durham S-1": 4,
+    "DSG WORLD豊田店": 4,
+    "ゾーン本城店　〜zoneグループ本店〜": 4,
+    "PIA津田沼": 4,
+    "ユーコーラッキー37ゆめパーク久留米店": 4,
+    "フェイス701巨勢": 4,
+    "テキサス岩国店": 4,
+    "パラッツォ馬橋駅前店": 4,
+    "プレイランドキャッスルワンダー店": 4,
+    "ユーコーラッキー37宇部店": 4,
+    "ダイエー鷲宮店": 4,
+    "ツインビクトリー益田店": 4,
+    "スロットテキサス段原店": 4,
+    "オーギヤタウン半田店": 4,
+    "333スリースリー": 4,
+    "ABC浜松森田町店": 4,
+    "D'ステーション39大村店": 4,
+    "ナショナル会館": 4,
+    "フルスイング店": 4,
+    "ダイナム御薗店": 3,
+    "サンキワールド児島店": 3,
+    "オリエントインペリアルホール｜青梅新町": 3,
+    "ピーアーク朝霞": 3,
+    "サンコー梅島店": 3,
+    "マルハン入間店": 3,
+    "でこぼこ店長": 3,
+    "ディーズクラブ河渡店": 3,
+    "つかさ月隈店（公式）": 3,
+    "つばめザ・ビーム": 3,
+    "ミリオンゴット": 3,
+    "J・PARK安謝店": 3,
+    "ダイナム栃木黒磯店": 3,
+    "キコーナ豊中走井": 3,
+    "SuperD'station前橋大利根店": 3,
+    "ニラク北本深井店": 3,
+    "みやき店": 3,
+    "草津店": 3,
+    "ガイア高萩安良川店": 3,
+    "AISEN 二見店": 3,
+    "ワンダーランド日出町店": 3,
+    "パワーステーション小栗店": 3,
+    "サンキワールド美作店": 3,
+    "ジャラン水元店": 3,
+    "YASUDA9（東池袋9号店）": 3,
+    "スーパーD'ステーション39日向店": 3,
+    "スーパーD'ステーション仙台泉店": 3,
+    "ゾーン苅田店": 3,
+    "ヒノマル横川店＠店長BBO「広島県唯一！? PS東京喰種": 3,
+    "スーパードーム高岡インター店": 3,
+    "玉屋室見店": 3,
+    "アスリーキャンバス中の人っぽい人in岡谷天竜店": 3,
+    "DSG ARENA 七尾店": 3,
+    "マリーナサンライズ": 3,
+    "ヴィーナスギャラリー福岡本店": 3,
+    "D'ステーション坂戸店": 3,
+    "ヴィーナスギャラリー大分Ⅰ店": 3,
+    "ニューアサヒ上田インター店": 3,
+    "グランキコーナ大阪本店": 3,
+    "ドキわくランド北山田店": 3,
+    "ABC中吉田店": 3,
+    "テンガイ戸島店": 3,
+    "ウエスタン環七南葛西店": 3,
+    "スーパーD'ステーション39諫早店": 3,
+    "ウイング松阪南店": 3,
+    "メガフェイス座間店": 3,
+    "ばめ白河店": 3,
+    "つかさ菊陽店": 3,
+    "MEGAコンコルド555西尾店": 3,
+    "ZENT稲沢店": 3,
+    "マルハン中原店": 3,
+    "メトロヒルズ": 3,
+    "ワンダーランド鹿島店": 3,
+    "ーチ栃木本店": 3,
+    "123松茂店": 3,
+    "ワンダーランド1177大分南店": 3,
+    "マルハン水戸けやき台店": 3,
+    "SLOT・CLUB　YUMEYA盛岡∞店": 3,
+    "夢限スロカス店長": 3,
+    "たち野うしく店": 3,
+    "キクヤ島店": 3,
+    "マルハン薔薇島店": 3,
+    "テンガイ唐津店": 3,
+    "SunLucky 茂原店": 3,
+    "よろこびの街 100万ドルアムアム店": 3,
+    "マルハン島田": 2,
+    "ジーワン二軒屋": 2,
+    "キコーナ相武台店": 2,
+    "浜町まるみつ店": 2,
+    "まるみつ長与店": 2,
+    "ビッグアップル.周南店": 2,
+    "マルハン亀有店": 2,
+    "SC夢屋豊橋佐藤店": 2,
+    "D'ステ渋川インター店": 2,
+    "グランドセピア": 2,
+    "メガセブン": 2,
+    "パーラーVOX": 2,
+    "楽園ハッピーロード大山店": 2,
+    "ダイナム兵庫たつの店ゆったり館": 2,
+    "アプロ1229": 2,
+    "ダイナム江北店": 2,
+    "ダイナム会津若松店": 2,
+    "ダイナム福岡頴田店": 2,
+    "ダムズ小出店": 2,
+    "ダイナム砂町銀座店": 2,
+    "ダイナム和歌山御坊店": 2,
+    "ヤング舞鶴店": 2,
+    "つかさ築地店": 2,
+    "ダイナム茨城下妻店": 2,
+    "マルハン八千代東店": 2,
+    "あおばさち": 2,
+    "はま店長": 2,
+    "ダイナム氷見店": 2,
+    "ダイナム北海道札幌東雁来店": 2,
+    "マルハン石岡店": 2,
+    "がちゃぽん苫小牧店": 2,
+    "DAITOYO　Prime": 2,
+    "コンコルド菊川店": 2,
+    "APULO篠ノ井店": 2,
+    "広陵店": 2,
+    "マルハン苫小牧駅前店": 2,
+    "ジール当知店": 2,
+    "ピーアーク三田": 2,
+    "むつ店": 2,
+    "やすだ大和36店": 2,
+    "サヒ甲府南店": 2,
+    "ニラク渋川白井店": 2,
+    "マルハン村松店": 2,
+    "やすだ東大宮店": 2,
+    "カネマンMplus　仮店長": 2,
+    "トポネ五条店": 2,
+    "スロット123田宮店": 2,
+    "ロクヨン店長イカキチ(ダイナム相模原店)": 2,
+    "DSG MEGA WORLD金沢": 2,
+    "ニューアサヒ上田店": 2,
+    "ガーデン北戸田駅前": 2,
+    "ドーム大和高田店": 2,
+    "宮城石巻店": 2,
+    "ベガスベガスやまとまち店": 2,
+    "MGM水戸店": 2,
+    "佐久店": 2,
+    "ガイアネクスト花見川": 2,
+    "APAN21小牧店": 2,
+    "チャンピオンBelz": 2,
+    "DSGメガワールド鯖江店": 2,
+    "スーパーD'ステーション入間店": 2,
+    "浜田店": 2,
+    "123+N橿原店": 2,
+    "マルハン高浜店": 2,
+    "キコーナ茨木彩都店": 2,
+    "浜泉店": 2,
+    "モナコパレス菊陽店": 2,
+    "KEIZラパーク金沢店": 2,
+    "ネオ富山店": 2,
+    "123+N新市街店　店長兼任エリア長。": 2,
+    "マックス福島北": 2,
+    "戸越ミナト 中の人・カモくん": 2,
+    "がちゃぽん戸畑店": 2,
+    "SKY CONCORDE富士宮": 2,
+    "ALIVE御幸店": 2,
+    "延田グループ岡山エリア最大設置店": 2,
+    "MEGAコンコルド1280稲沢店": 2,
+    "キコーナ豊中上津島店": 2,
+    "ダイナム岐阜関緑町店": 2,
+    "コンサートホール北千住": 2,
+    "ラッキープラザ1111弥富店": 2,
+    "パーラースーパーセブン新中野店": 2,
+    "メガサイバー新鎌ヶ谷店": 2,
+    "ユーコーラッキー福間店": 2,
+    "コンコルド静岡緑が丘店": 2,
+    "BOOM天神本店": 2,
+    "ビッグアップル.加古川店": 2,
+    "マルハンで運試し": 2,
+    "マルハン氏家店": 2,
+    "キクヤ千葉店": 2,
+    "PSJ古賀店": 2,
+    "D'ステーションWAKO鹿島店": 2,
+    "ZENT名古屋北店 ワイ店長": 2,
+    "１２３岩岡店": 2,
+    "MGM日立きらら": 2,
+    "店長の右肘ユータ": 2,
+    "イーグル9旭川店": 2,
+    "パチンコアラジン": 2,
+    "ガイア東三国店": 2,
+    "キコーナ": 2,
+    "やすだ戸田店": 2,
+    "ニラク羽生店": 2,
+    "ホームラン四日市店": 2,
+    "グランワールドカップ本巣店": 2,
+    "あおいいな@メガコン1177岡崎インター店": 2,
+    "グランワールドカップ米子店": 2,
+    "スロットまるみつ大橋店": 2,
+    "キコーナ平井店": 2,
+    "ピータイム津嘉山": 2,
+    "テンガイ与次郎店": 2,
+    "メガガイア明大前 店長サガラ": 2,
+    "トホール": 2,
+    "ウエスタン葛西店": 2,
+    "ガイアひたちなか店": 2,
+    "ABC富士宮万野原店": 2,
+    "ニラク武蔵村山伊奈平店": 2,
+    "16MGM勿来・錦店！東北1号店": 2,
+    "マルハン松飛台店": 2,
+    "キクヤ堺北店": 2,
+    "吹田店": 2,
+    "ワンダーランド百年橋店": 2,
+    "コスモジャパン西尾店": 2,
+    "パラッツォ藤沢南店": 2,
+    "やすだ清水町店": 2,
+    "ガイア竹原店": 2,
+    "ビックマーチ栃木本店": 2,
+    "D'station花園": 2,
+    "マルハン千葉ニュータウン店": 2,
+    "八斗島店": 2,
+    "ル本店": 2,
+    "まるみつ三日月店": 2,
+    "やすだ相模原店": 2,
+    "ZENT若林店": 2,
+    "ダイナム鹿児島伊集院店": 2,
+    "ダイナム児玉店": 2,
+    "ピーアーク相模大野": 2,
+    "マルハン鹿児島新港店": 2,
+    "吉兆川崎野川店": 2,
+    "ワンダーランド諫早店": 2,
+    "SLOT ZERO 山形店": 2,
+    "ザザシティ店": 2,
+    "ニラクいわき神谷店": 2,
+    "スーパー１円劇場 栃木店": 2,
+    "の宮店": 2,
+    "マルハン南アルプス店": 2,
+    "朝10時開店": 2,
+    "アプロ飯田店@team Colors": 2,
+    "ヴィーナスギャラリー別府I": 2,
+    "ABC磐田中泉店🦐⛲️": 2,
+    "スタジアム2001京都八幡店": 2,
+    "MGM阿久根": 2,
+    "本八幡UNO": 2,
+    "ンド加治木店": 2,
+    "キコーナ香里園店": 2,
+    "イチバン草津店": 2,
+    "イエスランド鹿屋店": 2,
+    "メガガイア岩槻店 店長ハギハラ": 2,
+    "スタジアム遠賀店": 2,
+    "ワンダーランド香椎Ⅱ": 2,
+    "コンコルド浜松雄踏店": 2,
+    "ヒノマル向ヶ丘遊園店": 2,
+    "楽園川崎店": 2,
+    "ガイア弘前スロット館": 2,
+    "ガーデンスロット上福岡": 2,
+    "新天地Dee1": 1,
+    "ゆかぴマルイ伊那": 1,
+    "スロット大将": 1,
+    "ガーデンプラス所沢店": 1,
+    "ダイナム佐賀大和店": 1,
+    "コボちゃん＠遊び工房 恵庭店": 1,
+    "ニラク郡山並木店": 1,
+    "マルハン橿原北店店": 1,
+    "すぎちゃん∞マルハン茂原店": 1,
+    "メガガーデン所沢スロット館": 1,
+    "コンコルド築地東店": 1,
+    "オメガ舞屋EAST&WEST": 1,
+    "ビータプローバ": 1,
+    "ラッキープラザ1050可児店": 1,
+    "るしふぁ": 1,
+    "ウイング蕨６００": 1,
+    "TOHO川越店": 1,
+    "トワーズ西八店": 1,
+    "ドキわくランド中河原駅前店": 1,
+    "ダイナム佐世保店": 1,
+    "プラチナム5-中の人-": 1,
+    "１２３天理店とあるWサブチーフの日常": 1,
+    "ダイアナ香里園店": 1,
+    "ウエスタン西葛西店": 1,
+    "(店舗名不明)": 1,
+    "柴田町店": 1,
+    "マルハン大牟田銀水店": 1,
+    "ワンダーランド佐世保白岳店": 1,
+    "ワールドカップ+1新倉吉店": 1,
+    "ージコンサートホール荒川店": 1,
+    "店長ダースー": 1,
+    "ーデン国場店": 1,
+    "ŧ‹”ŧ‹”食べますもぐ美ﾃﾝﾁｮ(店長) ꕤ in金古": 1,
+    "山田店長Ｖ3": 1,
+    "ダイナム滑川店～SINCE1995.4.8～": 1,
+    "ク1000仙台店": 1,
+    "ひばり新宮店": 1,
+    "播磨屋日本橋一丁目店": 1,
+    "明石店": 1,
+    "DASULLAR 津幡店": 1,
+    "マルハン": 1,
+    "VZONE柏店": 1,
+    "ダイナム茨城江戸崎店": 1,
+    "マルハン原山台店": 1,
+    "スロットシアター四海樓": 1,
+    "ひばり宮之城店": 1,
+    "将軍盛岡店": 1,
+    "オメガ千代原口2番館": 1,
+    "高知中村店": 1,
+    "ダイナム松任店": 1,
+    "Q-Bang! 西梅田店": 1,
+    "スーパーD'ステーション39大淀店": 1,
+    "BEAM HARA 333": 1,
+    "キング観光サウザンド近鉄四日市店": 1,
+    "キング観光サウザンド桑名サンシパーク店": 1,
+    "お砂糖店": 1,
+    "ガイア川崎スロット専門店": 1,
+    "ザ・ガーデン": 1,
+    "店長セキグチ": 1,
+    "フェイス1100瑞穂": 1,
+    "ダイナム滋賀湖北店〜Since2004.10.06〜": 1,
+    "ビックマーチ西川田店": 1,
+    "キング観光熊野店": 1,
+    "キコーナ阪神西宮店": 1,
+    "ABC富士今泉店": 1,
+    "ダイナム黒石店～SINCE1999.12.17～": 1,
+    "タイホウ刈谷小垣江店": 1,
+    "マルハン土浦店": 1,
+    "モナコパレスゴールド": 1,
+    "キューデンアネックス日暮里店": 1,
+    "フェスタ久山店": 1,
+    "パーラー祇園": 1,
+    "サンシャインKYORAKU植田": 1,
+    "パラディソ沖野店": 1,
+    "時津店": 1,
+    "MGM出水店": 1,
+    "夢屋大牟田店": 1,
+    "ング岩出店": 1,
+    "ニラク入間新光店": 1,
+    "タイホウ井ヶ谷店": 1,
+    "の台店": 1,
+    "まるみつ姶良店": 1,
+    "布志店": 1,
+    "マルハン古河店 ヒットミン店長": 1,
+    "ガーデン川口北原台": 1,
+    "ウイング岩出店【公式】8/1グランドリニューアルオープン": 1,
+    "ワンダーランド1188宮崎芳士店": 1,
+    "スイカ店長": 1,
+    "ASTY姶良店": 1,
+    "ニューヨーク×2臨海店": 1,
+    "ダイナム新潟東店": 1,
+    "メガフェイス880博多本店": 1,
+    "店長M": 1,
+    "パーラーＪ-遊 仙台": 1,
+    "ゆいち店長": 1,
+    "ワンダーランド770東合川店": 1,
+    "PIA厚木店【公式】4.21リニューアルオープン": 1,
+    "朝霞ウノUNO": 1,
+    "パサージュ830西港": 1,
+    "ダイナム出雲店": 1,
+    "新星タカモリ": 1,
+    "NIKO　NIKO　大和田店": 1,
+    "ビックつばめ高崎店": 1,
+    "ダイナム柴田町店 中の人・うえっちゃん": 1,
+    "GION1・1": 1,
+    "パチンコタイガー松森店": 1,
+    "ばめ会津若松店": 1,
+    "ダイナム二本松店": 1,
+    "フラミンゴ鎌ヶ谷店": 1,
+    "ランド聖蹟桜ヶ丘店": 1,
+    "ROYAL函館店": 1,
+    "もも小僧→ニューアサヒ千曲店": 1,
+    "ピーアーク千葉駅前店": 1,
+    "D'ステーション仙台東店": 1,
+    "パーラーJ-遊一関": 1,
+    "スーパーD’ステーション鴻巣店": 1,
+    "キングホール": 1,
+    "ホームランGOGO金沢店": 1,
+    "ウイング河芸店": 1,
+    "マルハン筑西店 店長オカダ": 1,
+    "アスカ秩父寺尾店": 1,
+    "ダイナム群馬桐生店": 1,
+    "ケイズプラザ大橋店": 1,
+    "ダイエー木更津店": 1,
+    "スーパーラッキー泉店": 1,
+    "イーバス：ニューアサヒ茅野本町店の店長やってる人": 1,
+    "フェイス700宮田本城": 1,
+    "まるみつ鶴崎店": 1,
+    "テンガイ・八女店": 1,
+    "USA鯖江店": 1,
+    "Nikko1300戸畑店": 1,
+    "キコーナサマー": 1,
+    "ベガビック京急蒲田店": 1,
+    "ベガビック1050多治見店": 1,
+    "ニュートーキョー若穂店": 1,
+    "つかさ田崎店": 1,
+    "ABC焼津三和店": 1,
+    "オメガ草津店": 1,
+    "清瀬UNO": 1,
+    "コンサートホール五代店": 1,
+    "ABC静岡寿町店": 1,
+    "ウイング桑名店": 1,
+    "ダイエー児玉店": 1,
+    "ワンダーランド香椎本館": 1,
+    "キング観光サウザンド長浜インター店": 1,
+    "ホームラン川越店": 1,
+    "ロイヤル波崎店～みんなの憩いの場": 1,
+    "ダイナム高知須崎店": 1,
+    "オアシス徳山店": 1,
+    "メガコン豊田店新店": 1,
+    "モナコの店長\"尾上\"": 1,
+    "だいちゃまるトコマル店長": 1,
+    "コンサートホール今泉": 1,
+    "八柱UNO": 1,
+    "尻北インター店": 1,
+    "やすだ稲毛駅前店": 1,
+    "DSGアリーナ春江店": 1,
+    "ニラク中野サンモール2号店": 1,
+    "まるみつ鹿屋店": 1,
+    "ミリオン鴨島店": 1,
+    "都八幡店": 1,
+    "ヒノマル用賀店": 1,
+    "コンサートホール志村": 1,
+    "玉屋GO＋筑前": 1,
+    "メガコンコルド1220名古屋みなと23号通り店": 1,
+    "ダイナム山形イオンタウン酒田店 店長": 1,
+    "群馬群馬町店": 1,
+    "ABC甲府アルプス通り店": 1,
+    "袖師店": 1,
+    "MGM大浦店": 1,
+    "スーパードーム砺波店": 1,
+    "ましろんトーヨー河原町店を広め隊": 1,
+    "MGM日南店": 1,
+    "レス小林店": 1,
+    "ベガスベガス大東店": 1,
+    "上越インター店": 1,
+    "つかさ神埼店": 1,
+    "川細田店": 1,
+    "パーラー太陽富良野店": 1,
+    "ZENT上地店": 1,
+    "マルハン古河北店メガネ役職者": 1,
+    "スーパーD'ステーション大間々店": 1,
+    "ネクストニューヨークイレブン店": 1,
+    "くいーぷ東戸塚店": 1,
+    "キコーナ野田南店": 1,
+    "ハイパージアス立川": 1,
+    "まるみつｉｎ店": 1,
+    "周南店": 1,
+    "アミューズ三田店": 1,
+    "PSJ西新店": 1,
+    "セントラル塩釜店": 1,
+    "WINS一関": 1,
+    "アテナスロットワンCB300": 1,
+    "マルハン大山": 1,
+    "パチンコ大王高島平店": 1,
+    "ダイナム秋田臨海店": 1,
+    "レインボー": 1,
+    "MGM下妻店": 1,
+    "走れ！店長 コータロー": 1,
+    "モナコの店長\"藤井\"": 1,
+    "フェイス707幸袋": 1,
+    "ダイナム群馬群馬町店": 1,
+    "ビックつばめ郡山店": 1,
+    "プレイランド": 1,
+    "D'station旭店": 1,
+    "キコーナ和田山": 1,
+    "ABC伊東吉田店": 1,
+    "クァトロブーム鹿島　アオ店長": 1,
+    "レス高鍋店": 1,
+    "みとや神田西口店": 1,
+    "香里園店": 1,
+    "ジュピター厚原店(中の人達)": 1,
+    "つかさ777大牟田店公式": 1,
+    "ジョイステージ大洲店（JOY STAGE）": 1,
+    "マルハン茂原店": 1,
+    "スーパーコスモプレミアム堺店": 1,
+    "メガガイア土山店 中の人（新店長）": 1,
+    "玉屋666唐津": 1,
+    "キコーナ八柱店": 1,
+    "マルハン江別店": 1,
+    "キング観光サウザンド鈴鹿店": 1,
+    "武里店": 1,
+    "つかさ東バイパス店": 1,
+    "ドーム野田川店": 1,
+    "ガーデン東浦和": 1,
+    "BIG OPUS15都城店": 1,
+    "MGM東海店": 1,
+    "キコーナ茨木店": 1,
+    "ダイナム佐賀鹿島店": 1,
+    "アイオン豊田店": 1,
+    "ダイナム秋田店": 1,
+    "じょっぱり🍶店長": 1,
+    "KEIZ江南店": 1,
+    "ダイナム高知宿毛店🐩": 1,
+    "高知宿毛店": 1,
+    "ワンダーランド伊万里店": 1,
+    "ニューアサヒ茅野店": 1,
+    "る・それいゆ別府店　1月21日創業日": 1,
+    "ラッキープラザ900関店": 1,
+    "サイバー長浦店": 1,
+    "ダイナム宮城石巻店~SINCE 2014.03.29~": 1,
+    "ダイナム東村山店": 1,
+    "マルハン館林店": 1,
+    "MGM守谷ふれあい通り店": 1,
+    "ニュー今津屋船堀店（公式）": 1,
+    "JR吹田駅前店": 1,
+    "キューデンアネックス西新井店": 1,
+    "ABC富士弥生通り店": 1,
+    "ニラク平店": 1,
+    "イエスランド加治木店": 1,
+    "ミリオン金磯店": 1,
+    "ワンダーランド大川店": 1,
+    "QUICK7大須店": 1,
+    "虹のある街北本店": 1,
+    "スタジアム二俣川店": 1,
+    "ドーム砺波店": 1,
+    "BIG ROCKY北久米店": 1,
+    "メガフェイス1030伊都": 1,
+    "グランド本店": 1,
+    "夢屋天草店": 1,
+    "ワンダーランド小戸Ⅱ": 1,
+    "ジュピター707土浦店": 1,
+    "アプロ1松本梓店@team Numbers": 1,
+    "キング観光新宮店": 1,
+    "キコーナ萩島店": 1,
+    "小田急相模原UNO": 1,
+    "アイランド筑西店、10月始まる…": 1,
+    "マルハン上里店": 1,
+    "スーパーコスモプレミアム泉南店": 1,
+    "ル知多東海店で": 1,
+    "つかさ筑紫野店": 1,
+    "ダイナム富山上市店": 1,
+    "ダイナム愛媛西条店": 1,
+    "パラッツォ秋津店": 1,
+    "ビッグアップル.佐世保店": 1,
+    "アビバ関内店": 1,
+    "ダイナム茨城稲敷店": 1,
+    "D'ステーション39松浦店": 1,
+    "ダイナム山形店": 1,
+    "まるみつ浜線店": 1,
+    "パチンコ豊田コロナ": 1,
+    "ミリオン高円寺": 1,
+    "マルハン小山店": 1,
+    "マルハン室蘭店": 1,
+    "ダイナム茨城古河東店": 1,
+    "飯田店": 1,
+    "【公式】BIGディッパー大久保店": 1,
+    "プレイランドキャッスル知多店": 1,
+    "鶴見UNO": 1,
+    "トワーズ厚木店": 1,
+    "マルハン鹿沼店": 1,
+    "遊び工房恵庭店 中の人・コボちゃん": 1,
+    "ダイナム栃木岩舟店": 1,
+    "アイランド佐野店": 1,
+    "やすだ前橋店 げんしろう店長": 1,
+    "D'STATION新小岩店": 1,
+    "メッセ昭島店": 1,
+    "マルハン前橋西片貝店": 1,
+    "ダイナム福島郡山店〜Since.2009.09.19〜": 1,
+    "ベガスベガス釧路店": 1,
+    "パチンコ大学A館": 1,
+    "ZENT住吉店": 1,
+    "ダイナム千葉館山店": 1,
+    "ZENT刈谷店": 1,
+    "みとや大森町店": 1,
+    "BM瀬田店": 1,
+    "上福岡UNO": 1,
+    "ニュートーキョー柳原店": 1,
+    "USA開発店": 1,
+    "マルハン札幌北店": 1,
+    "メルヘンワールド涌谷店": 1,
+    "吉兆横浜西寺尾店": 1,
+    "ABC掛川細田店": 1,
+    "苫小牧店": 1,
+    "モナコパレス1000宮崎駅前店": 1,
+    "一の宮店": 1,
+    "ダイちゃんマンブルー/ビックつばめ平店": 1,
+    "ガス北山形店": 1,
+    "スーパーコスモプレミアム香芝店": 1,
+    "KEIZ大高店": 1,
+    "ダイナム茨城日立北店": 1,
+    "ゼント企画ありがとう": 1,
+    "メガガイア小牧店": 1,
+    "ジアス南大沢": 1,
+    "スロットキコーナ三宮店 中の人": 1,
+    "キコーナ西田辺店": 1,
+    "ダイナム・シン四街道千葉本店": 1,
+    "パーラー太陽デュオ店": 1,
+    "コルド1155日進長久手店": 1,
+    "ＡＰＡＮＣＬＵＢ弘法通り店": 1,
+    "ダイナム福岡嘉麻店": 1,
+    "有楽東浜店": 1,
+    "ダイナム兵庫篠山店": 1,
+    "ウイング金場店": 1,
+    "グランワールドカップ鳥取駅前店": 1,
+    "館吉川店": 1,
+    "マルハン上牧店": 1,
+    "スーパーコスモプレミアム柏原店": 1,
+    "ウイング利府店": 1,
+    "オーギヤ磐田店": 1,
+    "つかさ築地店（公式）": 1,
+    "ニラクひたちなか店": 1,
+    "キコーナ草加店": 1,
+    "浜線店": 1,
+    "マルハン福久店": 1,
+    "KEIZ尾張旭店": 1,
+    "多賀城ひまわり": 1,
+    "新！ガーデン八潮": 1,
+    "ニューヨーク": 1,
+    "イエスランド吉田店": 1,
+    "ニラク下館店": 1,
+    "マルハン佐世保店": 1,
+    "マルハン高城店": 1,
+    "ベガスベガス鉄砲町店": 1,
+    "ジュピター三方原店": 1,
+    "ウイング玉城店": 1,
+    "ド1155日進長久手店様】PR": 1,
+    "ガーデンチャンピオンシップ": 1,
+    "弘前安原店": 1,
+    "キコーナ四條畷店": 1,
+    "ヒ長野稲葉店": 1,
+    "マルハン都城": 1,
+    "ダイナム和歌山橋本店": 1,
+    "やすだ柏店": 1,
+    "MGM国領店": 1,
+    "マルハン浜田店": 1,
+    "マルハン都城店": 1,
+    "トワーズ麻溝台店": 1,
+    "アトランティスアイゼン姫路": 1,
+    "DELUXE 7西横浜店": 1,
+    "アラジン白河店": 1,
+    "指宿店": 1,
+    "ル大垣店": 1,
+    "メガネ猿🐵ニューアサヒ伊那店": 1,
+    "スーパーコスモプレミアム茨木インター店": 1,
+    "トップワン八日市店": 1
+  },
+  "store_id_coverage": {
+    "records_with_store_id": 5226,
+    "records_without_store_id": 862,
+    "canonical_store_ids": 711
+  }
+}
