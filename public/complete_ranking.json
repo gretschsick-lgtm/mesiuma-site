@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T16:56:05+09:00",
+  "generated_at": "2026-12-14T18:28:58+09:00",
   "monthly": [
     {
       "month": "2026-12",
       "label": "2026年12月",
-      "total_count": 275,
+      "total_count": 276,
       "stores": [
         {
           "rank": 1,
@@ -1555,7 +1555,7 @@
         "count": 23
       }
     ],
-    "total_count": 6086
+    "total_count": 6087
   },
   "store_complete_counts": {
     "ARROW浪速店": 125,
@@ -1683,6 +1683,7 @@
     "ダイナム北斗七重浜店": 11,
     "玉屋∞本店": 11,
     "ダイナム岐阜高山店": 11,
+    "船橋店": 11,
     "パラッツォ大阪三国店": 11,
     "D'station浜野店": 11,
     "マルハン草薙アピア店 店長ひろゆき": 11,
@@ -1697,7 +1698,6 @@
     "パラッツォ三郷中央店": 10,
     "スタジアム2001八女店": 10,
     "駅前店": 10,
-    "船橋店": 10,
     "楽園上新屋": 10,
     "天王寺ホール本館": 10,
     "GOLD CONCORDE富士": 10,
@@ -2527,7 +2527,7 @@
     "トップワン八日市店": 1
   },
   "store_id_coverage": {
-    "records_with_store_id": 5224,
+    "records_with_store_id": 5225,
     "records_without_store_id": 862,
     "canonical_store_ids": 711
   }
