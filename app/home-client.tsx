@@ -836,6 +836,7 @@ export default function Page() {
               {[
                 { href: "/",          label: "ホーム",       icon: "🏠", active: true },
                 { href: "/torisai",   label: "取材",         icon: "📡", active: false },
+                { href: "/calendar",  label: "カレンダー",   icon: "📅", active: false },
                 { href: "/stores",    label: "ホール",       icon: "🔍", active: false },
                 { href: "/blog",      label: "ブログ",       icon: "📝", active: false },
               ].map(({ href, label, icon, active }) => (
@@ -866,6 +867,7 @@ export default function Page() {
               {[
                 { href: "/",         label: "イベント情報",   sub: "取材来店、勝率など", icon: "🏪", active: true },
                 { href: "/torisai", label: "店舗取材",       sub: "メディア取材一覧",   icon: "📡", active: false },
+                { href: "/calendar", label: "イベントカレンダー", sub: "日付・都道府県で検索", icon: "📅", active: false },
                 { href: "/stores",  label: "ホール検索",     sub: "全国1,000店舗以上",  icon: "🔍", active: false },
                 { href: "/blog",    label: "ブログ",         sub: "攻略、動画など",     icon: "📝", active: false },
               ].map(({ href, label, sub, icon, active }) => (

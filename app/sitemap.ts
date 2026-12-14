@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/stores`,         lastModified: now, changeFrequency: "daily",   priority: 0.8 },
     { url: `${SITE_URL}/torisai`,        lastModified: now, changeFrequency: "daily",   priority: 0.8 },
     { url: `${SITE_URL}/meshimazu`,      lastModified: now, changeFrequency: "weekly",  priority: 0.8 },
+    { url: `${SITE_URL}/calendar`,       lastModified: now, changeFrequency: "daily",   priority: 0.8 },
     { url: `${SITE_URL}/raiten`,         lastModified: now, changeFrequency: "daily",   priority: 0.7 },
     { url: `${SITE_URL}/blog`,           lastModified: now, changeFrequency: "weekly",  priority: 0.6 },
   ];
