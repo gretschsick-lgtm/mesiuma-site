@@ -1,5 +1,53 @@
 [
   {
+    "id": "e5c931c45d62",
+    "date": "2026-12-14",
+    "time": "15:08",
+    "store": "テキサス白島店",
+    "machine": "L革命機ヴァルヴレイヴ2",
+    "machine_type": "slot",
+    "slot_number": "",
+    "text": "こんにちは😊 テキサス白島店です(𓈒ʚ̴̶̷ ⩊ ɞ̴̶̷𓈒)  ホールから速報です‼️ 先ほど…  #ヴァルヴレイヴ2  コンプリート作動㊗️🎉 おめでとうございます!  まだまだ出そうな勢い😱 この後のお時間も お楽しみください😊  #コンプリート  #ヴァルヴレイヴ２",
+    "x_url": "https://x.com/texashakushima/status/2132356970606924267",
+    "store_handle": "texashakushima",
+    "store_x_url": "https://x.com/texashakushima",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-14T07:21:34Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZenQWIbEAADRrt?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HZenQW9asAAOyMG?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HZenQWRaUAAT0Sa?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZenQWIbEAADRrt?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000002",
+    "store_id": "dae931c16e"
+  },
+  {
+    "id": "1aa0f81284e3",
+    "date": "2026-12-14",
+    "time": "15:08",
+    "store": "テキサス白島店",
+    "machine": "L革命機ヴァルヴレイヴ2",
+    "machine_type": "slot",
+    "slot_number": "",
+    "text": "こんにちは😊 テキサス白島店です(𓈒ʚ̴̶̷ ⩊ ɞ̴̶̷𓈒)  ホールから速報です‼️ 先ほど…  #ヴァルヴレイヴ2  コンプリート作動㊗️🎉 おめでとうございます!  まだまだ出そうな勢い😱 この後のお時間も お楽しみください😊  #コンプリート  #ヴァルヴレイヴ２",
+    "x_url": "https://x.com/texashakushima/status/2132356970606924267",
+    "store_handle": "texashakushima",
+    "store_x_url": "https://x.com/texashakushima",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-14T07:21:34Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZenQWIbEAADRrt?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HZenQW9asAAOyMG?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HZenQWRaUAAT0Sa?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZenQWIbEAADRrt?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000002",
+    "store_id": "dae931c16e"
+  },
+  {
     "id": "647e57764ff6",
     "date": "2026-12-13",
     "time": "19:40",
@@ -20,6 +68,28 @@
     "image_url": "https://pbs.twimg.com/media/HZacCcuaQAAroS9?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000002",
     "store_id": "85ed302b85"
+  },
+  {
+    "id": "fd6c13e4db77",
+    "date": "2026-12-13",
+    "time": "18:57",
+    "store": "キクヤ穂積店",
+    "machine": "e牙狼12",
+    "machine_type": "pachinko",
+    "slot_number": "391",
+    "text": "【✨コンプリート✨】 こんばんは❗️ キクヤ穂積店です❗️  本日も コンプリート達成の お客様が 現れました‼️  391番台 e牙狼12　黄金騎士極限  コンプリート達成です🎉 おめでとうございます🎊",
+    "x_url": "https://x.com/hozumi1202/status/2132052172561076561",
+    "store_handle": "hozumi1202",
+    "store_x_url": "https://x.com/hozumi1202",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-14T07:23:02Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZaSHXYbIAI_dIZ?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZaSHXYbIAI_dIZ?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000029",
+    "store_id": "c800581abf"
   },
   {
     "id": "68e10b1c6a63",
@@ -64,6 +134,28 @@
     "image_url": "https://pbs.twimg.com/media/HZV45XmacAAcC9_?format=jpg&name=large",
     "machine_id": "ff193d7c-5528-42f1-a2dc-8c18400b4912",
     "store_id": "c58e968a17"
+  },
+  {
+    "id": "619f3257efbd",
+    "date": "2026-12-12",
+    "time": "22:11",
+    "store": "メガフェイス1300淀川",
+    "machine": "スロット ソードアート・オンラインⅡ",
+    "machine_type": "slot",
+    "slot_number": "454",
+    "text": "⚔️🔥コンプリート達成‼️🔥⚔️  ✨Lソードアート・オンラインⅡ✨  🎉㊗️454番台㊗️🎉 🔥コンプリート達成‼️🔥",
+    "x_url": "https://x.com/megaface_1300/status/2131738801852805277",
+    "store_handle": "megaface_1300",
+    "store_x_url": "https://x.com/megaface_1300",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-14T07:19:35Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZV1I0wb0AAsWwm?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZV1I0wb0AAsWwm?format=jpg&name=large",
+    "machine_id": "7f31c780-0a35-4301-ba71-a8d829fa79aa",
+    "store_id": "5b93315c4d"
   },
   {
     "id": "abc90caedf71",
@@ -262,6 +354,50 @@
     "image_url": "https://pbs.twimg.com/media/HZVP8ARbUAA0oyv?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000028",
     "store_id": "fe04efdcd0"
+  },
+  {
+    "id": "767bb9c7c405",
+    "date": "2026-12-12",
+    "time": "18:35",
+    "store": "マルハンメガシティ水戸赤塚",
+    "machine": "Lパチスロ からくりサーカス2",
+    "machine_type": "slot",
+    "slot_number": "443",
+    "text": "令和パチ年12月12日（土） Lからくりサーカス2　443番台  からも！コンプリート達成ッ✨✨✨ おめでとうございます😆🎉  #マルハンメガシティ水戸赤塚",
+    "x_url": "https://x.com/maruhanakatsuka/status/2131684360315355497",
+    "store_handle": "maruhanakatsuka",
+    "store_x_url": "https://x.com/maruhanakatsuka",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-14T07:22:39Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZVDgAiaUAA4xYz?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZVDgAiaUAA4xYz?format=jpg&name=large",
+    "machine_id": "50a8867c-f0f0-4e60-9274-06d1435ebf1a",
+    "store_id": "703d5e39e5"
+  },
+  {
+    "id": "7fe70e3cb2be",
+    "date": "2026-12-12",
+    "time": "18:18",
+    "store": "マルハンメガシティ水戸赤塚",
+    "machine": "L東京喰種",
+    "machine_type": "slot",
+    "slot_number": "811",
+    "text": "令和パチ年12月12日（土） L東京喰種　811番台  からコンプリート達成ッ✨ おめでとうございます😆🎉  #マルハンメガシティ水戸赤塚",
+    "x_url": "https://x.com/maruhanakatsuka/status/2131680120872239303",
+    "store_handle": "maruhanakatsuka",
+    "store_x_url": "https://x.com/maruhanakatsuka",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-14T07:22:39Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZU_rq3bgAAUTzC?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZU_rq3bgAAUTzC?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000006",
+    "store_id": "703d5e39e5"
   },
   {
     "id": "086148cb28cd",
@@ -1281,6 +1417,28 @@
     "store_id": "c4803f7b0e"
   },
   {
+    "id": "fe03345035b6",
+    "date": "2026-12-09",
+    "time": "17:46",
+    "store": "プレイランドキャッスル高浜店",
+    "machine": "L革命機ヴァルヴレイヴ2",
+    "machine_type": "slot",
+    "slot_number": "583",
+    "text": "【アソビの殿堂】から速報！ 革命機ヴァルヴレイヴ２ 【５８３番台】にて ≪コンプリート機能発動≫！ ※開放は明日予定となります。 今日２台目…(笑)💦  本日 ９日✖水曜日！ お仕事・ご予定終わったら 予定があっても無くても 是非お越しください！🙇🙇‍♀️🙇‍♂️",
+    "x_url": "https://x.com/Hara_Strong/status/2130584765225107683",
+    "store_handle": "hara_strong",
+    "store_x_url": "https://x.com/hara_strong",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-14T07:23:50Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZFbMTWaMAAxJr3?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZFbMTWaMAAxJr3?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000002",
+    "store_id": "4af5cc0d0b"
+  },
+  {
     "id": "198f96e6f07d",
     "date": "2026-12-09",
     "time": "15:56",
@@ -1615,6 +1773,29 @@
     "store_id": "082c2eac75"
   },
   {
+    "id": "255d182b6bb3",
+    "date": "2026-12-08",
+    "time": "17:33",
+    "store": "マルハン松本店",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "148",
+    "text": "速報です。 本日e牙狼12XX-MJ 148番台 #コンプリート  おめでとうございます。",
+    "x_url": "https://x.com/MTMmaruhan/status/2130219102048571551",
+    "store_handle": "mtmmaruhan",
+    "store_x_url": "https://x.com/mtmmaruhan",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-14T07:23:10Z",
+    "images": [
+      "https://pbs.twimg.com/media/HYcBIDKbUAABS4a?format=jpg&name=large",
+      "https://pbs.twimg.com/media/HYcBRaHbUAADoz-?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HYcBIDKbUAABS4a?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "5b20cfecf8"
+  },
+  {
     "id": "3b1445a3ed70",
     "date": "2026-12-08",
     "time": "17:30",
@@ -1659,6 +1840,28 @@
     "image_url": "https://pbs.twimg.com/media/HY_zybJbAAAd4BF?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000002",
     "store_id": "4af5cc0d0b"
+  },
+  {
+    "id": "e9ae7edcd77f",
+    "date": "2026-12-08",
+    "time": "15:15",
+    "store": "メガフェイス1450本山",
+    "machine": "e牙狼12黄金騎士極限",
+    "machine_type": "pachinko",
+    "slot_number": "774",
+    "text": "✨🚨コンプリート速報🚨✨  1⃣2⃣月8⃣日（火） 🌟７７４番台🌟 ⚔️e牙狼12黄金騎士極限⚔️  #コンプリート　達成です🎉  🎊おめでとうございます🎊  皆様のご来店お待ちしております😊  #メガフェイス1450本山 #e牙狼12黄金騎士極限",
+    "x_url": "https://x.com/megaface_1450/status/2130184348657946870",
+    "store_handle": "megaface_1450",
+    "store_x_url": "https://x.com/megaface_1450",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-14T07:20:31Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY_r4AFa8AAxzuY?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY_r4AFa8AAxzuY?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000028",
+    "store_id": "44b996496f"
   },
   {
     "id": "b857a4ecbd54",
@@ -1876,6 +2079,28 @@
     "image_url": "https://pbs.twimg.com/media/HYNELn2aAAAyH0X?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000028",
     "store_id": "5b20cfecf8"
+  },
+  {
+    "id": "f077b11e3fae",
+    "date": "2026-12-07",
+    "time": "22:08",
+    "store": "メガフェイス1070菊陽",
+    "machine": "L革命機ヴァルヴレイヴ2",
+    "machine_type": "slot",
+    "slot_number": "850",
+    "text": "✨️✨️✨️✨️✨️✨️✨️✨️✨️✨️✨️ 850番台 Lヴァルヴレイヴ2 コンプリート達成！！ #12月7日 #メガフェイス菊陽 ✨️✨️✨️✨️✨️✨️✨️✨️✨️✨️✨️",
+    "x_url": "https://x.com/MEGAFACE_1070/status/2129926095239835885",
+    "store_handle": "megaface_1070",
+    "store_x_url": "https://x.com/megaface_1070",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-14T07:21:26Z",
+    "images": [
+      "https://pbs.twimg.com/media/HY8EYldbgAETlsW?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HY8EYldbgAETlsW?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000002",
+    "store_id": "ac9e0c0f5d"
   },
   {
     "id": "a5910bc2312b",
