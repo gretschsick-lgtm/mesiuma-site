@@ -218,5 +218,27 @@
     "image_url": "https://pbs.twimg.com/media/HZVP8ARbUAA0oyv?format=jpg&name=large",
     "machine_id": "11111111-1111-1111-1111-000000000028",
     "store_id": "fe04efdcd0"
+  },
+  {
+    "id": "086148cb28cd",
+    "date": "2026-12-12",
+    "time": "16:36",
+    "store": "楽園相模原店",
+    "machine": "L革命機ヴァルヴレイヴ2",
+    "machine_type": "slot",
+    "slot_number": "1380",
+    "text": "こんばんは👏 楽園相模原店です‼️  先程、⏰16時26分⏰ 【1380番台】 【L革命機ヴァルヴレイヴ2】  コンプリート達成の為、遊技台を停止させていただきました‼️😝",
+    "x_url": "https://x.com/rakuen_sagami/status/2131654521554428098",
+    "store_handle": "rakuen_sagami",
+    "store_x_url": "https://x.com/rakuen_sagami",
+    "manager_x_url": "",
+    "source_account_type": "store_official",
+    "collected_at": "2026-12-14T05:46:51Z",
+    "images": [
+      "https://pbs.twimg.com/media/HZUoWllbIAAYTu9?format=jpg&name=large"
+    ],
+    "image_url": "https://pbs.twimg.com/media/HZUoWllbIAAYTu9?format=jpg&name=large",
+    "machine_id": "11111111-1111-1111-1111-000000000002",
+    "store_id": "c58e968a17"
   }
 ]
