@@ -1,9 +1,12 @@
 import { NextRequest, NextResponse } from "next/server";
+import { requireAdmin } from "@/lib/admin-auth";
 import { createAdminClient } from "@/lib/supabase";
 import { normalizeMachineName, addMachineMaster, addAlias } from "@/lib/machines";
 
 // GET /api/admin/machines — 機種マスタ一覧
 export async function GET(req: NextRequest) {
+  const denied = await requireAdmin(req);
+  if (denied) return denied;
   try {
     const { searchParams } = req.nextUrl;
     const type   = searchParams.get("type");   // "slot" | "pachinko"
@@ -36,6 +39,8 @@ export async function GET(req: NextRequest) {
 // body: { action: "add_machine", official_name, type, manufacturer?, release_date? }
 //       { action: "add_alias",   machine_id,    alias_name, confidence? }
 export async function POST(req: NextRequest) {
+  const denied = await requireAdmin(req);
+  if (denied) return denied;
   try {
     const body = await req.json();
     const action = body?.action as string;

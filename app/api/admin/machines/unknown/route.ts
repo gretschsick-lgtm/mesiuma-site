@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { requireAdmin } from "@/lib/admin-auth";
 import { createAdminClient } from "@/lib/supabase";
 import { getUnknownMachines, approveUnknownMachine } from "@/lib/machines";
 import type { UnknownMachine } from "@/lib/machines";
@@ -7,6 +8,8 @@ import type { UnknownMachine } from "@/lib/machines";
 // ?status=pending|approved|rejected|ignored (default: pending)
 // ?limit=100
 export async function GET(req: NextRequest) {
+  const denied = await requireAdmin(req);
+  if (denied) return denied;
   try {
     const { searchParams } = req.nextUrl;
     const statusParam = searchParams.get("status") ?? "pending";
@@ -33,6 +36,8 @@ export async function GET(req: NextRequest) {
 // body (棄却・無視):
 //   { action: "reject" | "ignore", id }
 export async function PATCH(req: NextRequest) {
+  const denied = await requireAdmin(req);
+  if (denied) return denied;
   try {
     const body = await req.json();
     const { action, id } = body;
